@@ -225,11 +225,20 @@ pub(crate) fn restore(game: &mut Game<'_>, conn: u32) {
 /// Once a tick: a table that is gone (broken, blown up) drops what it kept
 /// (Containers.dropContents in onRemove).
 pub(crate) fn watch(game: &mut Game<'_>) {
-    static LAST: std::sync::atomic::AtomicI64 = std::sync::atomic::AtomicI64::new(i64::MIN);
+    // Once a tick per dimension: game time is the same in every dimension, so keyed on it alone the
+    // first dimension to tick would starve the others (as universalgraves' was before 0.4.2).
+    static LAST: std::sync::Mutex<Vec<(&'static str, i64)>> = std::sync::Mutex::new(Vec::new());
     let now = game.world.game_time;
-    if LAST.swap(now, std::sync::atomic::Ordering::Relaxed) == now
-        || !TABLES.has(game, mod_api::Holder::Level).unwrap_or(false)
+    let dim = game.dim.id();
     {
+        let mut last = LAST.lock().unwrap_or_else(|e| e.into_inner());
+        match last.iter_mut().find(|(d, _)| *d == dim) {
+            Some((_, t)) if *t == now => return,
+            Some((_, t)) => *t = now,
+            None => last.push((dim, now)),
+        }
+    }
+    if !TABLES.has(game, mod_api::Holder::Level).unwrap_or(false) {
         return;
     }
     let mut tables = TABLES.get(game, mod_api::Holder::Level).ok().unwrap_or_default();

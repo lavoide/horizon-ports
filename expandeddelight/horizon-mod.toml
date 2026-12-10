@@ -5,7 +5,7 @@
 # recipe load, so this add-on is a code package and the other add-ons stay content packages.
 id = "expandeddelight"
 name = "Expanded Delight"
-version = "0.6.0"
+version = "0.6.1"
 description = "More Farmer's Delight crops and foods: asparagus, sweet potatoes, chili peppers, peanuts, cinnamon, salt, cheese, the juicer and the mortar and pestle."
 authors = ["ianm1647"]
 api = "0.2"
@@ -14,7 +14,7 @@ capabilities = ["registries"]
 
 [native]
 game = "26.3"
-horizon = "dd67b76ff23e28c6d8e21859df600d31572f81a0"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
 mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
 
 # The juicer, the cooking recipes and the crops' blocks run on Farmer's Delight's rules and recipe types.

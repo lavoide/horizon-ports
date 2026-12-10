@@ -9,16 +9,7 @@
       "entries": [
         {
           "condition": {
-            "term": {
-              "predicate": {
-                "enchantments": [
-                  {
-                    "enchantment": "minecraft:silk_touch"
-                  }
-                ]
-              },
-              "type": "minecraft:match_tool"
-            },
+            "term": "minecraft:tool/can_silk_touch",
             "type": "minecraft:inverted"
           },
           "modifier": [
@@ -34,16 +25,7 @@
       "rolls": 1
     },
     {
-      "condition": {
-        "predicate": {
-          "enchantments": [
-            {
-              "enchantment": "minecraft:silk_touch"
-            }
-          ]
-        },
-        "type": "minecraft:match_tool"
-      },
+      "condition": "minecraft:tool/can_silk_touch",
       "entries": [
         {
           "name": "clutter:sulphur_block",

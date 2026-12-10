@@ -3,7 +3,7 @@
 # else is the mod API (src/lib.rs): no game module and no mixin.
 id = "clutter"
 name = "Clutter"
-version = "0.2.2"
+version = "0.2.3"
 description = "Decorations by EmilSG: furniture you can sit on, candles, chandeliers and lamps that light up, curtains that open, cupboards, plushies, copper that weathers, silver and onyx, coral, plants and crops"
 authors = ["EmilSG"]
 api = "0.2"
@@ -12,5 +12,5 @@ capabilities = ["registries"]
 
 [native]
 game = "26.3"
-horizon = "dd67b76ff23e28c6d8e21859df600d31572f81a0"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
 mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

@@ -4,16 +4,7 @@
       "bonus_rolls": 0,
       "entries": [
         {
-          "condition": {
-            "predicate": {
-              "enchantments": [
-                {
-                  "enchantment": "minecraft:silk_touch"
-                }
-              ]
-            },
-            "type": "minecraft:match_tool"
-          },
+          "condition": "minecraft:tool/can_silk_touch",
           "name": "clutter:onyx_ore",
           "type": "minecraft:item"
         }
@@ -22,16 +13,7 @@
     },
     {
       "condition": {
-        "term": {
-          "predicate": {
-            "enchantments": [
-              {
-                "enchantment": "minecraft:silk_touch"
-              }
-            ]
-          },
-          "type": "minecraft:match_tool"
-        },
+        "term": "minecraft:tool/can_silk_touch",
         "type": "minecraft:inverted"
       },
       "entries": [

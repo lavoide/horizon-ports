@@ -9,16 +9,7 @@
                 "type": "minecraft:survives_explosion"
               },
               {
-                "term": {
-                  "predicate": {
-                    "enchantments": [
-                      {
-                        "enchantment": "minecraft:silk_touch"
-                      }
-                    ]
-                  },
-                  "type": "minecraft:match_tool"
-                },
+                "term": "minecraft:tool/can_silk_touch",
                 "type": "minecraft:inverted"
               }
             ],
@@ -37,16 +28,7 @@
             "type": "minecraft:survives_explosion"
           },
           {
-            "term": {
-              "predicate": {
-                "enchantments": [
-                  {
-                    "enchantment": "minecraft:silk_touch"
-                  }
-                ]
-              },
-              "type": "minecraft:match_tool"
-            },
+            "term": "minecraft:tool/can_silk_touch",
             "type": "minecraft:inverted"
           }
         ],
@@ -61,16 +43,7 @@
       "rolls": 8
     },
     {
-      "condition": {
-        "predicate": {
-          "enchantments": [
-            {
-              "enchantment": "minecraft:silk_touch"
-            }
-          ]
-        },
-        "type": "minecraft:match_tool"
-      },
+      "condition": "minecraft:tool/can_silk_touch",
       "entries": [
         {
           "name": "clutter:apple_food_box",
