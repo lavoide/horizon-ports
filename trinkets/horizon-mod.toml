@@ -10,7 +10,7 @@
 #   universalgraves).
 id = "trinkets"
 name = "Trinkets"
-version = "0.4.2"
+version = "0.4.3"
 description = "The player's extra equipment slots (Trinkets 3.7.2 by Emi, MIT)"
 authors = []
 api = "0.2"
@@ -18,9 +18,9 @@ side = "both"
 capabilities = ["registries"]
 
 [native]
-game = "26.3"
-horizon = "dd67b76ff23e28c6d8e21859df600d31572f81a0"
-mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
 id = "runtime"
