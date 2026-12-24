@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:lush_moss"
+    {
+      "id": "clutter:lush_moss",
+      "required": false
+    }
   ]
 }

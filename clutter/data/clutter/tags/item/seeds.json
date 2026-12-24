@@ -1,11 +1,26 @@
 {
   "replace": false,
   "values": [
-    "clutter:cotton_seeds",
-    "clutter:glowlily_seedling",
-    "clutter:hops_seeds",
-    "clutter:kiwi_seeds",
-    "clutter:thornbloom_seeds",
+    {
+      "id": "clutter:cotton_seeds",
+      "required": false
+    },
+    {
+      "id": "clutter:glowlily_seedling",
+      "required": false
+    },
+    {
+      "id": "clutter:hops_seeds",
+      "required": false
+    },
+    {
+      "id": "clutter:kiwi_seeds",
+      "required": false
+    },
+    {
+      "id": "clutter:thornbloom_seeds",
+      "required": false
+    },
     "minecraft:beetroot_seeds",
     "minecraft:melon_seeds",
     "minecraft:pumpkin_seeds",

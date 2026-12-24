@@ -1,16 +1,49 @@
 {
   "replace": false,
   "values": [
-    "clutter:acacia_shelf",
-    "clutter:birch_shelf",
-    "clutter:crimson_shelf",
-    "clutter:dark_oak_shelf",
-    "clutter:jungle_shelf",
-    "clutter:mangrove_shelf",
-    "clutter:oak_shelf",
-    "clutter:spruce_shelf",
-    "clutter:warped_shelf",
-    "clutter:bamboo_shelf",
-    "clutter:cherry_shelf"
+    {
+      "id": "clutter:acacia_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_shelf",
+      "required": false
+    }
   ]
 }

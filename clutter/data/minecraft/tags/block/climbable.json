@@ -1,11 +1,29 @@
 {
   "replace": false,
   "values": [
-    "clutter:red_wall_mushrooms",
-    "clutter:brown_wall_mushrooms",
-    "clutter:sculk_wall_mushrooms",
-    "clutter:crimson_wall_fungi",
-    "clutter:warped_wall_fungi",
-    "#clutter:trellises"
+    {
+      "id": "clutter:red_wall_mushrooms",
+      "required": false
+    },
+    {
+      "id": "clutter:brown_wall_mushrooms",
+      "required": false
+    },
+    {
+      "id": "clutter:sculk_wall_mushrooms",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_wall_fungi",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_wall_fungi",
+      "required": false
+    },
+    {
+      "id": "#clutter:trellises",
+      "required": false
+    }
   ]
 }

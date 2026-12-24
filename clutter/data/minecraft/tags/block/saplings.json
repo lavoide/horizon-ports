@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "clutter:kiwi_tree_sapling",
-    "clutter:redwood_sapling"
+    {
+      "id": "clutter:kiwi_tree_sapling",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_sapling",
+      "required": false
+    }
   ]
 }

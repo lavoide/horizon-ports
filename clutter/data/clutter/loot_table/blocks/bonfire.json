@@ -2,11 +2,11 @@
   "pools": [
     {
       "condition": {
-        "block": "clutter:bonfire",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "clutter:bonfire",
+        "state": {
           "block_shape": "center"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

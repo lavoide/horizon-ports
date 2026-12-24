@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:silver_door",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:silver_door",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:silver_door",
           "type": "minecraft:item"

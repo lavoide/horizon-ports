@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:floor_seating"
+    {
+      "id": "clutter:floor_seating",
+      "required": false
+    }
   ]
 }

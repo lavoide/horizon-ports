@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "clutter:kiwi_bird_egg",
-    "clutter:emperor_penguin_egg"
+    {
+      "id": "clutter:kiwi_bird_egg",
+      "required": false
+    },
+    {
+      "id": "clutter:emperor_penguin_egg",
+      "required": false
+    }
   ]
 }

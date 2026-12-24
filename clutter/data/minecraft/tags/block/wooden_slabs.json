@@ -1,28 +1,64 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_slab",
-    "clutter:redwood_mosaic_slab",
+    {
+      "id": "clutter:redwood_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_mosaic_slab",
+      "required": false
+    },
     "minecraft:oak_slab",
-    "clutter:oak_mosaic_slab",
+    {
+      "id": "clutter:oak_mosaic_slab",
+      "required": false
+    },
     "minecraft:birch_slab",
-    "clutter:birch_mosaic_slab",
+    {
+      "id": "clutter:birch_mosaic_slab",
+      "required": false
+    },
     "minecraft:jungle_slab",
-    "clutter:jungle_mosaic_slab",
+    {
+      "id": "clutter:jungle_mosaic_slab",
+      "required": false
+    },
     "minecraft:acacia_slab",
-    "clutter:acacia_mosaic_slab",
+    {
+      "id": "clutter:acacia_mosaic_slab",
+      "required": false
+    },
     "minecraft:spruce_slab",
-    "clutter:spruce_mosaic_slab",
+    {
+      "id": "clutter:spruce_mosaic_slab",
+      "required": false
+    },
     "minecraft:dark_oak_slab",
-    "clutter:dark_oak_mosaic_slab",
+    {
+      "id": "clutter:dark_oak_mosaic_slab",
+      "required": false
+    },
     "minecraft:mangrove_slab",
-    "clutter:mangrove_mosaic_slab",
+    {
+      "id": "clutter:mangrove_mosaic_slab",
+      "required": false
+    },
     "minecraft:crimson_slab",
-    "clutter:crimson_mosaic_slab",
+    {
+      "id": "clutter:crimson_mosaic_slab",
+      "required": false
+    },
     "minecraft:warped_slab",
-    "clutter:warped_mosaic_slab",
+    {
+      "id": "clutter:warped_mosaic_slab",
+      "required": false
+    },
     "minecraft:cherry_slab",
-    "clutter:cherry_mosaic_slab",
+    {
+      "id": "clutter:cherry_mosaic_slab",
+      "required": false
+    },
     "minecraft:bamboo_slab",
     "minecraft:bamboo_mosaic_slab"
   ]

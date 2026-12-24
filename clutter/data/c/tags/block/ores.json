@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "clutter:silver_ore",
-    "clutter:deepslate_silver_ore"
+    {
+      "id": "clutter:silver_ore",
+      "required": false
+    },
+    {
+      "id": "clutter:deepslate_silver_ore",
+      "required": false
+    }
   ]
 }

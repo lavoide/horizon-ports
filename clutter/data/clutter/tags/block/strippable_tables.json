@@ -1,29 +1,101 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_table",
-    "clutter:redwood_table",
-    "clutter:oak_table",
-    "clutter:oak_table",
-    "clutter:birch_table",
-    "clutter:birch_table",
-    "clutter:jungle_table",
-    "clutter:jungle_table",
-    "clutter:acacia_table",
-    "clutter:acacia_table",
-    "clutter:spruce_table",
-    "clutter:spruce_table",
-    "clutter:dark_oak_table",
-    "clutter:dark_oak_table",
-    "clutter:mangrove_table",
-    "clutter:mangrove_table",
-    "clutter:crimson_table",
-    "clutter:crimson_table",
-    "clutter:warped_table",
-    "clutter:warped_table",
-    "clutter:cherry_table",
-    "clutter:cherry_table",
-    "clutter:bamboo_table",
-    "clutter:bamboo_table"
+    {
+      "id": "clutter:redwood_table",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_table",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_table",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_table",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_table",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_table",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_table",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_table",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_table",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_table",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_table",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_table",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_table",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_table",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_table",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_table",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_table",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_table",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_table",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_table",
+      "required": false
+    }
   ]
 }

@@ -1,13 +1,37 @@
 {
   "replace": false,
   "values": [
-    "clutter:copper_door",
-    "clutter:exposed_copper_door",
-    "clutter:weathered_copper_door",
-    "clutter:oxidized_copper_door",
-    "clutter:waxed_copper_door",
-    "clutter:waxed_exposed_copper_door",
-    "clutter:waxed_weathered_copper_door",
-    "clutter:waxed_oxidized_copper_door"
+    {
+      "id": "clutter:copper_door",
+      "required": false
+    },
+    {
+      "id": "clutter:exposed_copper_door",
+      "required": false
+    },
+    {
+      "id": "clutter:weathered_copper_door",
+      "required": false
+    },
+    {
+      "id": "clutter:oxidized_copper_door",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_copper_door",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_exposed_copper_door",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_weathered_copper_door",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_oxidized_copper_door",
+      "required": false
+    }
   ]
 }

@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:giant_lily_pad",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:giant_lily_pad",
+            "state": {
               "lily_pad_directions": "south_west"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:giant_lily_pad",
           "type": "minecraft:item"

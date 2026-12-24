@@ -2,9 +2,21 @@
   "replace": false,
   "values": [
     "#minecraft:wooden_slabs",
-    "clutter:onyx_slab",
-    "clutter:polished_onyx_slab",
-    "clutter:black_onyx_slab",
-    "clutter:polished_black_onyx_slab"
+    {
+      "id": "clutter:onyx_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_onyx_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:black_onyx_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_black_onyx_slab",
+      "required": false
+    }
   ]
 }

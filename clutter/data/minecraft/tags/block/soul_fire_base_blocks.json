@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:sulphur_block"
+    {
+      "id": "clutter:sulphur_block",
+      "required": false
+    }
   ]
 }

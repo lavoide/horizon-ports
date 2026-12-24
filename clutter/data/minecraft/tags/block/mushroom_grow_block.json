@@ -1,10 +1,25 @@
 {
   "replace": false,
   "values": [
-    "clutter:overgrown_packed_mud",
-    "clutter:redwood_log",
-    "clutter:redwood_wood",
-    "clutter:stripped_redwood_log",
-    "clutter:stripped_redwood_wood"
+    {
+      "id": "clutter:overgrown_packed_mud",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_log",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_wood",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_redwood_log",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_redwood_wood",
+      "required": false
+    }
   ]
 }

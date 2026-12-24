@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:seahorse_bucket"
+    {
+      "id": "clutter:seahorse_bucket",
+      "required": false
+    }
   ]
 }

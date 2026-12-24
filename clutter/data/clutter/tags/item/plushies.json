@@ -1,15 +1,45 @@
 {
   "replace": false,
   "values": [
-    "clutter:sheep_plushie",
-    "clutter:cow_plushie",
-    "clutter:pig_plushie",
-    "clutter:squid_plushie",
-    "clutter:chicken_plushie",
-    "clutter:fox_plushie",
-    "clutter:snow_fox_plushie",
-    "clutter:ocelot_plushie",
-    "clutter:panda_plushie",
-    "clutter:ender_dragon_plushie"
+    {
+      "id": "clutter:sheep_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:cow_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:pig_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:squid_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:chicken_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:fox_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:snow_fox_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:ocelot_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:panda_plushie",
+      "required": false
+    },
+    {
+      "id": "clutter:ender_dragon_plushie",
+      "required": false
+    }
   ]
 }

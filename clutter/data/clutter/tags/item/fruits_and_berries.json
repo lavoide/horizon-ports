@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
-    "clutter:cherries",
+    {
+      "id": "clutter:cherries",
+      "required": false
+    },
     "minecraft:apple",
     "minecraft:melon_slice",
     "minecraft:glow_berries",

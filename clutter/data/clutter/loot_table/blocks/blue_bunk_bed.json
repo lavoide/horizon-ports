@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:blue_bunk_bed",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:blue_bunk_bed",
+            "state": {
               "part": "head"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:blue_bunk_bed",
           "type": "minecraft:item"

@@ -36,13 +36,37 @@
     "minecraft:copper_ore",
     "minecraft:deepslate_copper_ore",
     "minecraft:raw_copper_block",
-    "clutter:copper_trapdoor",
-    "clutter:exposed_copper_trapdoor",
-    "clutter:weathered_copper_trapdoor",
-    "clutter:oxidized_copper_trapdoor",
-    "clutter:waxed_copper_trapdoor",
-    "clutter:waxed_exposed_copper_trapdoor",
-    "clutter:waxed_weathered_copper_trapdoor",
-    "clutter:waxed_oxidized_copper_trapdoor"
+    {
+      "id": "clutter:copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:exposed_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:weathered_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:oxidized_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_exposed_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_weathered_copper_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_oxidized_copper_trapdoor",
+      "required": false
+    }
   ]
 }

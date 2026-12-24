@@ -5,11 +5,11 @@
       "condition": {
         "terms": [
           {
-            "block": "clutter:giant_fern",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:giant_fern",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": 1,
@@ -70,11 +70,11 @@
       "condition": {
         "terms": [
           {
-            "block": "clutter:giant_fern",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:giant_fern",
+            "state": {
               "half": "upper"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": -1,

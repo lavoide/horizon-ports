@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_fence"
+    {
+      "id": "clutter:redwood_fence",
+      "required": false
+    }
   ]
 }

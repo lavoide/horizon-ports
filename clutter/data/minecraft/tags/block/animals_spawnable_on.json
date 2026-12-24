@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:overgrown_packed_mud"
+    {
+      "id": "clutter:overgrown_packed_mud",
+      "required": false
+    }
   ]
 }

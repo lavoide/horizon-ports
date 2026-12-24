@@ -1,17 +1,53 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_wall_bookshelf",
-    "clutter:oak_wall_bookshelf",
-    "clutter:birch_wall_bookshelf",
-    "clutter:jungle_wall_bookshelf",
-    "clutter:acacia_wall_bookshelf",
-    "clutter:spruce_wall_bookshelf",
-    "clutter:dark_oak_wall_bookshelf",
-    "clutter:mangrove_wall_bookshelf",
-    "clutter:crimson_wall_bookshelf",
-    "clutter:warped_wall_bookshelf",
-    "clutter:cherry_wall_bookshelf",
-    "clutter:bamboo_wall_bookshelf"
+    {
+      "id": "clutter:redwood_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_wall_bookshelf",
+      "required": false
+    }
   ]
 }

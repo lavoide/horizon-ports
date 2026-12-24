@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:book_pile"
+    {
+      "id": "clutter:book_pile",
+      "required": false
+    }
   ]
 }

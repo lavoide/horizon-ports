@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:waxed_large_copper_chandelier",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:waxed_large_copper_chandelier",
+            "state": {
               "block_shape": "center"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:waxed_large_copper_chandelier",
           "type": "minecraft:item"

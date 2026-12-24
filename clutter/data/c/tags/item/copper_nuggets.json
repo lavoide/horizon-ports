@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
-    "clutter:copper_nugget",
+    {
+      "id": "clutter:copper_nugget",
+      "required": false
+    },
     "minecraft:copper_nugget"
   ]
 }

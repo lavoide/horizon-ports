@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "clutter:glowlily",
-    "clutter:thornbloom"
+    {
+      "id": "clutter:glowlily",
+      "required": false
+    },
+    {
+      "id": "clutter:thornbloom",
+      "required": false
+    }
   ]
 }

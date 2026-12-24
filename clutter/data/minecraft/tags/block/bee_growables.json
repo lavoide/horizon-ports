@@ -1,10 +1,25 @@
 {
   "replace": false,
   "values": [
-    "clutter:hops_crop",
-    "clutter:cotton_crop",
-    "clutter:thornbloom_crop",
-    "clutter:glowlily_crop",
-    "clutter:kiwi_crop"
+    {
+      "id": "clutter:hops_crop",
+      "required": false
+    },
+    {
+      "id": "clutter:cotton_crop",
+      "required": false
+    },
+    {
+      "id": "clutter:thornbloom_crop",
+      "required": false
+    },
+    {
+      "id": "clutter:glowlily_crop",
+      "required": false
+    },
+    {
+      "id": "clutter:kiwi_crop",
+      "required": false
+    }
   ]
 }

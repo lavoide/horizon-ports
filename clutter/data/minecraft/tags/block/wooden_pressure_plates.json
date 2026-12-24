@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_pressure_plate"
+    {
+      "id": "clutter:redwood_pressure_plate",
+      "required": false
+    }
   ]
 }

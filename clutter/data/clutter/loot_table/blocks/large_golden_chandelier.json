@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:large_golden_chandelier",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:large_golden_chandelier",
+            "state": {
               "block_shape": "center"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:large_golden_chandelier",
           "type": "minecraft:item"

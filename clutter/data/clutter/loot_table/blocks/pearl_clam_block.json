@@ -13,11 +13,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:pearl_clam_block",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:pearl_clam_block",
+            "state": {
               "has_pearl": "true"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:pearl",
           "type": "minecraft:item"

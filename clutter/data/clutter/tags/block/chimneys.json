@@ -1,21 +1,69 @@
 {
   "replace": false,
   "values": [
-    "clutter:cobblestone_chimney",
-    "clutter:brick_chimney",
-    "clutter:stone_brick_chimney",
-    "clutter:mossy_stone_brick_chimney",
-    "clutter:deepslate_brick_chimney",
-    "clutter:mud_brick_chimney",
-    "clutter:nether_brick_chimney",
-    "clutter:red_nether_brick_chimney",
-    "clutter:polished_blackstone_brick_chimney",
-    "clutter:end_stone_brick_chimney",
-    "clutter:deepslate_tile_chimney",
-    "clutter:andesite_chimney",
-    "clutter:diorite_chimney",
-    "clutter:granite_chimney",
-    "clutter:blackstone_chimney",
-    "clutter:purpur_chimney"
+    {
+      "id": "clutter:cobblestone_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:stone_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:mossy_stone_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:deepslate_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:mud_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:nether_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:red_nether_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_blackstone_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:end_stone_brick_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:deepslate_tile_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:andesite_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:diorite_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:granite_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:blackstone_chimney",
+      "required": false
+    },
+    {
+      "id": "clutter:purpur_chimney",
+      "required": false
+    }
   ]
 }

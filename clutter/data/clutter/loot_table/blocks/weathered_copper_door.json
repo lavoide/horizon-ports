@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:weathered_copper_door",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:weathered_copper_door",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:weathered_copper_door",
           "type": "minecraft:item"

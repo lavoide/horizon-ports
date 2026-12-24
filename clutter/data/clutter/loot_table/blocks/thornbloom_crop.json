@@ -10,11 +10,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:thornbloom_crop",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:thornbloom_crop",
+            "state": {
               "age": "7"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:thornbloom",
           "type": "minecraft:item"
@@ -22,11 +22,11 @@
         {
           "condition": {
             "term": {
-              "block": "clutter:thornbloom_crop",
-              "properties": {
+              "type": "minecraft:match_block",
+              "blocks": "clutter:thornbloom_crop",
+              "state": {
                 "age": "7"
-              },
-              "type": "minecraft:block_state_property"
+              }
             },
             "type": "minecraft:inverted"
           },

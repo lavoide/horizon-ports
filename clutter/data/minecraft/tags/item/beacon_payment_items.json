@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-    "clutter:silver_coin",
-    "clutter:golden_coin",
-    "clutter:silver_ingot",
-    "clutter:onyx"
+    {
+      "id": "clutter:silver_coin",
+      "required": false
+    },
+    {
+      "id": "clutter:golden_coin",
+      "required": false
+    },
+    {
+      "id": "clutter:silver_ingot",
+      "required": false
+    },
+    {
+      "id": "clutter:onyx",
+      "required": false
+    }
   ]
 }

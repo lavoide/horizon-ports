@@ -1,28 +1,64 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_stairs",
-    "clutter:redwood_mosaic_stairs",
+    {
+      "id": "clutter:redwood_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_mosaic_stairs",
+      "required": false
+    },
     "minecraft:oak_stairs",
-    "clutter:oak_mosaic_stairs",
+    {
+      "id": "clutter:oak_mosaic_stairs",
+      "required": false
+    },
     "minecraft:birch_stairs",
-    "clutter:birch_mosaic_stairs",
+    {
+      "id": "clutter:birch_mosaic_stairs",
+      "required": false
+    },
     "minecraft:jungle_stairs",
-    "clutter:jungle_mosaic_stairs",
+    {
+      "id": "clutter:jungle_mosaic_stairs",
+      "required": false
+    },
     "minecraft:acacia_stairs",
-    "clutter:acacia_mosaic_stairs",
+    {
+      "id": "clutter:acacia_mosaic_stairs",
+      "required": false
+    },
     "minecraft:spruce_stairs",
-    "clutter:spruce_mosaic_stairs",
+    {
+      "id": "clutter:spruce_mosaic_stairs",
+      "required": false
+    },
     "minecraft:dark_oak_stairs",
-    "clutter:dark_oak_mosaic_stairs",
+    {
+      "id": "clutter:dark_oak_mosaic_stairs",
+      "required": false
+    },
     "minecraft:mangrove_stairs",
-    "clutter:mangrove_mosaic_stairs",
+    {
+      "id": "clutter:mangrove_mosaic_stairs",
+      "required": false
+    },
     "minecraft:crimson_stairs",
-    "clutter:crimson_mosaic_stairs",
+    {
+      "id": "clutter:crimson_mosaic_stairs",
+      "required": false
+    },
     "minecraft:warped_stairs",
-    "clutter:warped_mosaic_stairs",
+    {
+      "id": "clutter:warped_mosaic_stairs",
+      "required": false
+    },
     "minecraft:cherry_stairs",
-    "clutter:cherry_mosaic_stairs",
+    {
+      "id": "clutter:cherry_mosaic_stairs",
+      "required": false
+    },
     "minecraft:bamboo_stairs",
     "minecraft:bamboo_mosaic_stairs"
   ]

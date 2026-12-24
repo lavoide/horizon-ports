@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-    "clutter:silver_helmet",
-    "clutter:silver_chestplate",
-    "clutter:silver_leggings",
-    "clutter:silver_boots"
+    {
+      "id": "clutter:silver_helmet",
+      "required": false
+    },
+    {
+      "id": "clutter:silver_chestplate",
+      "required": false
+    },
+    {
+      "id": "clutter:silver_leggings",
+      "required": false
+    },
+    {
+      "id": "clutter:silver_boots",
+      "required": false
+    }
   ]
 }

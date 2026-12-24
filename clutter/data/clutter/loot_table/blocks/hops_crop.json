@@ -7,11 +7,11 @@
   "pools": [
     {
       "condition": {
-        "block": "clutter:hops_crop",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "clutter:hops_crop",
+        "state": {
           "age": "7"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -41,11 +41,11 @@
           "children": [
             {
               "condition": {
-                "block": "clutter:hops_crop",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:hops_crop",
+                "state": {
                   "age": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "name": "clutter:hops",
               "type": "minecraft:item"
@@ -59,11 +59,11 @@
     {
       "bonus_rolls": 0,
       "condition": {
-        "block": "clutter:hops_crop",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "clutter:hops_crop",
+        "state": {
           "age": "7"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

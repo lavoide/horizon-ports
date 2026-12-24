@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:blue_lupine",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:blue_lupine",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:blue_lupine",
           "type": "minecraft:item"

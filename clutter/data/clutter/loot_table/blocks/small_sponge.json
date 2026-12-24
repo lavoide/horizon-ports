@@ -7,11 +7,11 @@
             {
               "condition": {
                 "term": {
-                  "block": "clutter:small_sponge",
-                  "properties": {
+                  "type": "minecraft:match_block",
+                  "blocks": "clutter:small_sponge",
+                  "state": {
                     "age": "3"
-                  },
-                  "type": "minecraft:block_state_property"
+                  }
                 },
                 "type": "minecraft:inverted"
               },
@@ -20,11 +20,11 @@
             },
             {
               "condition": {
-                "block": "clutter:small_sponge",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:small_sponge",
+                "state": {
                   "age": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": {
                 "max": 3,

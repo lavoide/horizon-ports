@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:cattails",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:cattails",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:cattails",
           "type": "minecraft:item"

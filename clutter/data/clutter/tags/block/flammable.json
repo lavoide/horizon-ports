@@ -1,181 +1,709 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_sapling",
-    "clutter:redwood_leaves",
-    "clutter:redwood_log",
-    "clutter:redwood_wood",
-    "clutter:stripped_redwood_log",
-    "clutter:stripped_redwood_wood",
-    "clutter:redwood_planks",
-    "clutter:redwood_stairs",
-    "clutter:redwood_slab",
-    "clutter:redwood_fence",
-    "clutter:redwood_fence_gate",
-    "clutter:redwood_button",
-    "clutter:redwood_pressure_plate",
-    "clutter:redwood_mosaic",
-    "clutter:redwood_mosaic_stairs",
-    "clutter:redwood_mosaic_slab",
-    "clutter:redwood_door",
-    "clutter:redwood_trapdoor",
-    "clutter:redwood_table",
-    "clutter:stripped_redwood_table",
-    "clutter:redwood_chair",
-    "clutter:stripped_redwood_chair",
-    "clutter:redwood_wall_cupboard",
-    "clutter:redwood_cupboard",
-    "clutter:redwood_bench",
-    "clutter:stripped_redwood_bench",
-    "clutter:redwood_shelf",
-    "clutter:redwood_trellis",
-    "clutter:redwood_short_bench",
-    "clutter:redwood_wall_bookshelf",
-    "clutter:redwood_window_sill",
-    "clutter:redwood_sign",
-    "clutter:redwood_wall_sign",
-    "clutter:redwood_hanging_sign",
-    "clutter:redwood_hanging_wall_sign",
-    "clutter:oak_mosaic",
-    "clutter:oak_mosaic_stairs",
-    "clutter:oak_mosaic_slab",
-    "clutter:oak_table",
-    "clutter:stripped_oak_table",
-    "clutter:oak_chair",
-    "clutter:stripped_oak_chair",
-    "clutter:oak_wall_cupboard",
-    "clutter:oak_cupboard",
-    "clutter:oak_bench",
-    "clutter:stripped_oak_bench",
-    "clutter:oak_shelf",
-    "clutter:oak_trellis",
-    "clutter:oak_short_bench",
-    "clutter:oak_wall_bookshelf",
-    "clutter:oak_window_sill",
-    "clutter:birch_mosaic",
-    "clutter:birch_mosaic_stairs",
-    "clutter:birch_mosaic_slab",
-    "clutter:birch_table",
-    "clutter:stripped_birch_table",
-    "clutter:birch_chair",
-    "clutter:stripped_birch_chair",
-    "clutter:birch_wall_cupboard",
-    "clutter:birch_cupboard",
-    "clutter:birch_bench",
-    "clutter:stripped_birch_bench",
-    "clutter:birch_shelf",
-    "clutter:birch_trellis",
-    "clutter:birch_short_bench",
-    "clutter:birch_wall_bookshelf",
-    "clutter:birch_window_sill",
-    "clutter:jungle_mosaic",
-    "clutter:jungle_mosaic_stairs",
-    "clutter:jungle_mosaic_slab",
-    "clutter:jungle_table",
-    "clutter:stripped_jungle_table",
-    "clutter:jungle_chair",
-    "clutter:stripped_jungle_chair",
-    "clutter:jungle_wall_cupboard",
-    "clutter:jungle_cupboard",
-    "clutter:jungle_bench",
-    "clutter:stripped_jungle_bench",
-    "clutter:jungle_shelf",
-    "clutter:jungle_trellis",
-    "clutter:jungle_short_bench",
-    "clutter:jungle_wall_bookshelf",
-    "clutter:jungle_window_sill",
-    "clutter:acacia_mosaic",
-    "clutter:acacia_mosaic_stairs",
-    "clutter:acacia_mosaic_slab",
-    "clutter:acacia_table",
-    "clutter:stripped_acacia_table",
-    "clutter:acacia_chair",
-    "clutter:stripped_acacia_chair",
-    "clutter:acacia_wall_cupboard",
-    "clutter:acacia_cupboard",
-    "clutter:acacia_bench",
-    "clutter:stripped_acacia_bench",
-    "clutter:acacia_shelf",
-    "clutter:acacia_trellis",
-    "clutter:acacia_short_bench",
-    "clutter:acacia_wall_bookshelf",
-    "clutter:acacia_window_sill",
-    "clutter:spruce_mosaic",
-    "clutter:spruce_mosaic_stairs",
-    "clutter:spruce_mosaic_slab",
-    "clutter:spruce_table",
-    "clutter:stripped_spruce_table",
-    "clutter:spruce_chair",
-    "clutter:stripped_spruce_chair",
-    "clutter:spruce_wall_cupboard",
-    "clutter:spruce_cupboard",
-    "clutter:spruce_bench",
-    "clutter:stripped_spruce_bench",
-    "clutter:spruce_shelf",
-    "clutter:spruce_trellis",
-    "clutter:spruce_short_bench",
-    "clutter:spruce_wall_bookshelf",
-    "clutter:spruce_window_sill",
-    "clutter:dark_oak_mosaic",
-    "clutter:dark_oak_mosaic_stairs",
-    "clutter:dark_oak_mosaic_slab",
-    "clutter:dark_oak_table",
-    "clutter:stripped_dark_oak_table",
-    "clutter:dark_oak_chair",
-    "clutter:stripped_dark_oak_chair",
-    "clutter:dark_oak_wall_cupboard",
-    "clutter:dark_oak_cupboard",
-    "clutter:dark_oak_bench",
-    "clutter:stripped_dark_oak_bench",
-    "clutter:dark_oak_shelf",
-    "clutter:dark_oak_trellis",
-    "clutter:dark_oak_short_bench",
-    "clutter:dark_oak_wall_bookshelf",
-    "clutter:dark_oak_window_sill",
-    "clutter:mangrove_mosaic",
-    "clutter:mangrove_mosaic_stairs",
-    "clutter:mangrove_mosaic_slab",
-    "clutter:mangrove_table",
-    "clutter:stripped_mangrove_table",
-    "clutter:mangrove_chair",
-    "clutter:stripped_mangrove_chair",
-    "clutter:mangrove_wall_cupboard",
-    "clutter:mangrove_cupboard",
-    "clutter:mangrove_bench",
-    "clutter:stripped_mangrove_bench",
-    "clutter:mangrove_shelf",
-    "clutter:mangrove_trellis",
-    "clutter:mangrove_short_bench",
-    "clutter:mangrove_wall_bookshelf",
-    "clutter:mangrove_window_sill",
-    "clutter:cherry_mosaic",
-    "clutter:cherry_mosaic_stairs",
-    "clutter:cherry_mosaic_slab",
-    "clutter:cherry_table",
-    "clutter:stripped_cherry_table",
-    "clutter:cherry_chair",
-    "clutter:stripped_cherry_chair",
-    "clutter:cherry_wall_cupboard",
-    "clutter:cherry_cupboard",
-    "clutter:cherry_bench",
-    "clutter:stripped_cherry_bench",
-    "clutter:cherry_shelf",
-    "clutter:cherry_trellis",
-    "clutter:cherry_short_bench",
-    "clutter:cherry_wall_bookshelf",
-    "clutter:cherry_window_sill",
-    "clutter:bamboo_table",
-    "clutter:bamboo_chair",
-    "clutter:bamboo_wall_cupboard",
-    "clutter:bamboo_cupboard",
-    "clutter:bamboo_bench",
-    "clutter:bamboo_shelf",
-    "clutter:bamboo_trellis",
-    "clutter:bamboo_short_bench",
-    "clutter:bamboo_wall_bookshelf",
-    "clutter:bamboo_window_sill",
-    "#clutter:armchairs",
-    "#clutter:food_boxes",
-    "#clutter:lamps"
+    {
+      "id": "clutter:redwood_sapling",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_leaves",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_log",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_wood",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_redwood_log",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_redwood_wood",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_planks",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_fence",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_fence_gate",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_button",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_door",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_trapdoor",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_redwood_table",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_redwood_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_redwood_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_sign",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_wall_sign",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_hanging_wall_sign",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_oak_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_birch_table",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_birch_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_birch_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_jungle_table",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_jungle_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_jungle_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_acacia_table",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_acacia_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_acacia_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_spruce_table",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_spruce_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_spruce_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_dark_oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_dark_oak_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_dark_oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_mangrove_table",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_mangrove_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_mangrove_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_mosaic",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_cherry_table",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_cherry_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_cherry_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_table",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_chair",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_wall_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_cupboard",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_shelf",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_short_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_wall_bookshelf",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_window_sill",
+      "required": false
+    },
+    {
+      "id": "#clutter:armchairs",
+      "required": false
+    },
+    {
+      "id": "#clutter:food_boxes",
+      "required": false
+    },
+    {
+      "id": "#clutter:lamps",
+      "required": false
+    }
   ]
 }

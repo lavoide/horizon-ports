@@ -1,17 +1,53 @@
 {
   "replace": false,
   "values": [
-    "clutter:stripped_redwood_table",
-    "clutter:stripped_oak_table",
-    "clutter:stripped_birch_table",
-    "clutter:stripped_jungle_table",
-    "clutter:stripped_acacia_table",
-    "clutter:stripped_spruce_table",
-    "clutter:stripped_dark_oak_table",
-    "clutter:stripped_mangrove_table",
-    "clutter:stripped_crimson_table",
-    "clutter:stripped_warped_table",
-    "clutter:stripped_cherry_table",
-    "#clutter:strippable_tables"
+    {
+      "id": "clutter:stripped_redwood_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_birch_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_jungle_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_acacia_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_spruce_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_dark_oak_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_mangrove_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_crimson_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_warped_table",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_cherry_table",
+      "required": false
+    },
+    {
+      "id": "#clutter:strippable_tables",
+      "required": false
+    }
   ]
 }

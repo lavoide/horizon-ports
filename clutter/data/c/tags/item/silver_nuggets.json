@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:silver_nugget"
+    {
+      "id": "clutter:silver_nugget",
+      "required": false
+    }
   ]
 }

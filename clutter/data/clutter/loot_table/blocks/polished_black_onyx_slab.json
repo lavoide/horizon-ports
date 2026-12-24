@@ -8,11 +8,11 @@
             {
               "add": false,
               "condition": {
-                "block": "clutter:polished_black_onyx_slab",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:polished_black_onyx_slab",
+                "state": {
                   "type": "double"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2.0,
               "type": "minecraft:set_count"

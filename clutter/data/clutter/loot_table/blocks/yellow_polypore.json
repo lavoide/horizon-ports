@@ -10,22 +10,22 @@
           "modifier": [
             {
               "condition": {
-                "block": "clutter:yellow_polypore",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:yellow_polypore",
+                "state": {
                   "count": "1"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 1,
               "type": "minecraft:set_count"
             },
             {
               "condition": {
-                "block": "clutter:yellow_polypore",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:yellow_polypore",
+                "state": {
                   "count": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2,
               "type": "minecraft:set_count"

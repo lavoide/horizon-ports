@@ -1,8 +1,17 @@
 {
   "replace": false,
   "values": [
-    "clutter:ripe_kiwi_leaves",
-    "clutter:kiwi_leaves",
-    "clutter:small_sponge"
+    {
+      "id": "clutter:ripe_kiwi_leaves",
+      "required": false
+    },
+    {
+      "id": "clutter:kiwi_leaves",
+      "required": false
+    },
+    {
+      "id": "clutter:small_sponge",
+      "required": false
+    }
   ]
 }

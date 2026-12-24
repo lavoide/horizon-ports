@@ -1,16 +1,49 @@
 {
   "replace": false,
   "values": [
-    "clutter:large_golden_chandelier",
-    "clutter:large_silver_chandelier",
-    "clutter:large_iron_chandelier",
-    "clutter:large_copper_chandelier",
-    "clutter:exposed_large_copper_chandelier",
-    "clutter:weathered_large_copper_chandelier",
-    "clutter:oxidized_large_copper_chandelier",
-    "clutter:waxed_large_copper_chandelier",
-    "clutter:waxed_exposed_large_copper_chandelier",
-    "clutter:waxed_weathered_large_copper_chandelier",
-    "clutter:waxed_oxidized_large_copper_chandelier"
+    {
+      "id": "clutter:large_golden_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:large_silver_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:large_iron_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:large_copper_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:exposed_large_copper_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:weathered_large_copper_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:oxidized_large_copper_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_large_copper_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_exposed_large_copper_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_weathered_large_copper_chandelier",
+      "required": false
+    },
+    {
+      "id": "clutter:waxed_oxidized_large_copper_chandelier",
+      "required": false
+    }
   ]
 }

@@ -1,8 +1,17 @@
 {
   "replace": false,
   "values": [
-    "clutter:kiwi_leaves",
-    "clutter:ripe_kiwi_leaves",
-    "clutter:redwood_leaves"
+    {
+      "id": "clutter:kiwi_leaves",
+      "required": false
+    },
+    {
+      "id": "clutter:ripe_kiwi_leaves",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_leaves",
+      "required": false
+    }
   ]
 }

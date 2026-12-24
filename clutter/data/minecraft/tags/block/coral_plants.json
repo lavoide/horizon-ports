@@ -1,16 +1,49 @@
 {
   "replace": false,
   "values": [
-    "clutter:cup_coral",
-    "clutter:ghost_coral",
-    "clutter:stone_coral",
-    "clutter:slate_coral",
-    "clutter:thorn_coral",
-    "clutter:cocoa_coral",
-    "clutter:passion_coral",
-    "clutter:toxic_coral",
-    "clutter:gem_coral",
-    "clutter:diamond_coral",
-    "clutter:anchor_coral"
+    {
+      "id": "clutter:cup_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:ghost_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:stone_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:slate_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:thorn_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:cocoa_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:passion_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:toxic_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:gem_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:diamond_coral",
+      "required": false
+    },
+    {
+      "id": "clutter:anchor_coral",
+      "required": false
+    }
   ]
 }

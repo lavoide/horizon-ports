@@ -17,11 +17,11 @@
     {
       "bonus_rolls": 0,
       "condition": {
-        "block": "clutter:thornbloom",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "clutter:thornbloom",
+        "state": {
           "age": "3"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -53,11 +53,11 @@
     {
       "bonus_rolls": 0,
       "condition": {
-        "block": "clutter:thornbloom",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "clutter:thornbloom",
+        "state": {
           "age": "2"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

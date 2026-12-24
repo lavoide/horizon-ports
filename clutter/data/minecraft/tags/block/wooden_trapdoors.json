@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_trapdoor",
+    {
+      "id": "clutter:redwood_trapdoor",
+      "required": false
+    },
     "minecraft:oak_trapdoor",
     "minecraft:birch_trapdoor",
     "minecraft:jungle_trapdoor",

@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:raw_silver"
+    {
+      "id": "clutter:raw_silver",
+      "required": false
+    }
   ]
 }

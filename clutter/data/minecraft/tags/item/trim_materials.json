@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "clutter:onyx",
-    "clutter:silver_ingot"
+    {
+      "id": "clutter:onyx",
+      "required": false
+    },
+    {
+      "id": "clutter:silver_ingot",
+      "required": false
+    }
   ]
 }

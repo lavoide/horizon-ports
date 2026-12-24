@@ -1,11 +1,29 @@
 {
   "replace": false,
   "values": [
-    "clutter:blue_lupine",
-    "clutter:magenta_lupine",
-    "clutter:purple_lupine",
-    "clutter:yellow_lupine",
-    "clutter:red_lupine",
-    "clutter:white_lupine"
+    {
+      "id": "clutter:blue_lupine",
+      "required": false
+    },
+    {
+      "id": "clutter:magenta_lupine",
+      "required": false
+    },
+    {
+      "id": "clutter:purple_lupine",
+      "required": false
+    },
+    {
+      "id": "clutter:yellow_lupine",
+      "required": false
+    },
+    {
+      "id": "clutter:red_lupine",
+      "required": false
+    },
+    {
+      "id": "clutter:white_lupine",
+      "required": false
+    }
   ]
 }

@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:tall_red_curtains",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:tall_red_curtains",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:tall_red_curtains",
           "type": "minecraft:item"

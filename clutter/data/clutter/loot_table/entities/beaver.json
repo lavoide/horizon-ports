@@ -9,9 +9,9 @@
         },
         {
           "expand": true,
-          "name": "minecraft:logs",
           "type": "minecraft:tag",
-          "weight": 4
+          "weight": 4,
+          "items": "#minecraft:logs"
         }
       ],
       "modifier": [

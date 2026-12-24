@@ -427,10 +427,10 @@ fn place(level: &dyn LevelHost, event: &StateForPlacementEvent<'_>) -> Option<Op
     }
     let ctx = event.context;
     let pos = bp(ctx.pos);
-    let looking = horizontal(ctx.yaw);
+    let looking = horizontal(place_yaw(ctx));
     let face = dir_name(ctx.face);
     if std::env::var_os("CLUTTER_DEBUG").is_some() {
-        eprintln!("[clutter] place {} at {pos:?} yaw {} face {face} looking {looking}", st.text(), ctx.yaw);
+        eprintln!("[clutter] place {} at {pos:?} yaw {} face {face} looking {looking}", st.text(), place_yaw(ctx));
     }
     let mut changed = false;
     // One more on a pile clicked with its item (canBeReplaced + getStateForPlacement).
@@ -1478,4 +1478,31 @@ mod tests {
             assert_eq!(chandelier_shape(chandelier_offset(s)), Some(s));
         }
     }
+}
+
+// Since Nightly c666da0 (2026-12-20) a placement's view is in `source`: a player's yaw, pitch and sneaking, or a
+// directional placer's direction (dispensers). These read it as UseOnContext/DirectionalPlaceContext do.
+#[allow(dead_code)]
+fn place_yaw(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { yaw, .. } => yaw,
+        mod_api::PlacementSource::Directional { direction } => match direction {
+            mod_api::Direction::South => 0.0, mod_api::Direction::West => 90.0, mod_api::Direction::East => 270.0,
+            _ => 180.0,
+        },
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_pitch(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { pitch, .. } => pitch,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Up } => -90.0,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Down } => 90.0,
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_sneaking(c: &mod_api::PlacementContext) -> bool {
+    matches!(c.source, mod_api::PlacementSource::Player { sneaking: true, .. })
 }

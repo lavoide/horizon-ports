@@ -1,16 +1,49 @@
 {
   "replace": false,
   "values": [
-    "clutter:cup_coral_fan",
-    "clutter:ghost_coral_fan",
-    "clutter:stone_coral_fan",
-    "clutter:slate_coral_fan",
-    "clutter:thorn_coral_fan",
-    "clutter:cocoa_coral_fan",
-    "clutter:passion_coral_fan",
-    "clutter:toxic_coral_fan",
-    "clutter:gem_coral_fan",
-    "clutter:diamond_coral_fan",
-    "clutter:anchor_coral_fan"
+    {
+      "id": "clutter:cup_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:ghost_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:stone_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:slate_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:thorn_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:cocoa_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:passion_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:toxic_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:gem_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:diamond_coral_fan",
+      "required": false
+    },
+    {
+      "id": "clutter:anchor_coral_fan",
+      "required": false
+    }
   ]
 }

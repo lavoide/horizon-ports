@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:clutter_recipe_book"
+    {
+      "id": "clutter:clutter_recipe_book",
+      "required": false
+    }
   ]
 }

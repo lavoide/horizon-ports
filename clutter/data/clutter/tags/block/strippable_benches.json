@@ -1,29 +1,101 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_bench",
-    "clutter:redwood_bench",
-    "clutter:oak_bench",
-    "clutter:oak_bench",
-    "clutter:birch_bench",
-    "clutter:birch_bench",
-    "clutter:jungle_bench",
-    "clutter:jungle_bench",
-    "clutter:acacia_bench",
-    "clutter:acacia_bench",
-    "clutter:spruce_bench",
-    "clutter:spruce_bench",
-    "clutter:dark_oak_bench",
-    "clutter:dark_oak_bench",
-    "clutter:mangrove_bench",
-    "clutter:mangrove_bench",
-    "clutter:crimson_bench",
-    "clutter:crimson_bench",
-    "clutter:warped_bench",
-    "clutter:warped_bench",
-    "clutter:cherry_bench",
-    "clutter:cherry_bench",
-    "clutter:bamboo_bench",
-    "clutter:bamboo_bench"
+    {
+      "id": "clutter:redwood_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:redwood_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_bench",
+      "required": false
+    }
   ]
 }

@@ -1,17 +1,53 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_trellis",
-    "clutter:oak_trellis",
-    "clutter:birch_trellis",
-    "clutter:jungle_trellis",
-    "clutter:acacia_trellis",
-    "clutter:spruce_trellis",
-    "clutter:dark_oak_trellis",
-    "clutter:mangrove_trellis",
-    "clutter:crimson_trellis",
-    "clutter:warped_trellis",
-    "clutter:cherry_trellis",
-    "clutter:bamboo_trellis"
+    {
+      "id": "clutter:redwood_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_trellis",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_trellis",
+      "required": false
+    }
   ]
 }

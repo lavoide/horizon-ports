@@ -7,11 +7,11 @@
   "pools": [
     {
       "condition": {
-        "block": "clutter:cotton_crop",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "clutter:cotton_crop",
+        "state": {
           "age": "7"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -41,11 +41,11 @@
           "children": [
             {
               "condition": {
-                "block": "clutter:cotton_crop",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:cotton_crop",
+                "state": {
                   "age": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "name": "clutter:cotton",
               "type": "minecraft:item"
@@ -63,11 +63,11 @@
     {
       "bonus_rolls": 0,
       "condition": {
-        "block": "clutter:cotton_crop",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "clutter:cotton_crop",
+        "state": {
           "age": "7"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

@@ -1,22 +1,73 @@
 {
   "replace": false,
   "values": [
-    "clutter:budding_onyx",
-    "clutter:onyx_block",
-    "clutter:onyx_slab",
-    "clutter:onyx_stairs",
-    "clutter:onyx_wall",
-    "clutter:polished_onyx",
-    "clutter:polished_onyx_slab",
-    "clutter:polished_onyx_stairs",
-    "clutter:polished_onyx_wall",
-    "clutter:black_onyx_block",
-    "clutter:black_onyx_slab",
-    "clutter:black_onyx_stairs",
-    "clutter:black_onyx_wall",
-    "clutter:polished_black_onyx",
-    "clutter:polished_black_onyx_slab",
-    "clutter:polished_black_onyx_stairs",
-    "clutter:polished_black_onyx_wall"
+    {
+      "id": "clutter:budding_onyx",
+      "required": false
+    },
+    {
+      "id": "clutter:onyx_block",
+      "required": false
+    },
+    {
+      "id": "clutter:onyx_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:onyx_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:onyx_wall",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_onyx",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_onyx_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_onyx_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_onyx_wall",
+      "required": false
+    },
+    {
+      "id": "clutter:black_onyx_block",
+      "required": false
+    },
+    {
+      "id": "clutter:black_onyx_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:black_onyx_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:black_onyx_wall",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_black_onyx",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_black_onyx_slab",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_black_onyx_stairs",
+      "required": false
+    },
+    {
+      "id": "clutter:polished_black_onyx_wall",
+      "required": false
+    }
   ]
 }

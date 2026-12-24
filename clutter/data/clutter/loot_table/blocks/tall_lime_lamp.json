@@ -8,11 +8,11 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:tall_lime_lamp",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:tall_lime_lamp",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "clutter:tall_lime_lamp",
           "type": "minecraft:item"

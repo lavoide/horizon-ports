@@ -11,33 +11,33 @@
           "modifier": [
             {
               "condition": {
-                "block": "clutter:tall_bottle",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:tall_bottle",
+                "state": {
                   "count": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2,
               "type": "minecraft:set_count"
             },
             {
               "condition": {
-                "block": "clutter:tall_bottle",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:tall_bottle",
+                "state": {
                   "count": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 3,
               "type": "minecraft:set_count"
             },
             {
               "condition": {
-                "block": "clutter:tall_bottle",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "clutter:tall_bottle",
+                "state": {
                   "count": "4"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 4,
               "type": "minecraft:set_count"

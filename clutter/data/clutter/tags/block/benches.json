@@ -1,17 +1,53 @@
 {
   "replace": false,
   "values": [
-    "clutter:stripped_redwood_bench",
-    "clutter:stripped_oak_bench",
-    "clutter:stripped_birch_bench",
-    "clutter:stripped_jungle_bench",
-    "clutter:stripped_acacia_bench",
-    "clutter:stripped_spruce_bench",
-    "clutter:stripped_dark_oak_bench",
-    "clutter:stripped_mangrove_bench",
-    "clutter:stripped_crimson_bench",
-    "clutter:stripped_warped_bench",
-    "clutter:stripped_cherry_bench",
-    "#clutter:strippable_benches"
+    {
+      "id": "clutter:stripped_redwood_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_birch_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_jungle_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_acacia_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_spruce_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_dark_oak_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_mangrove_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_crimson_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_warped_bench",
+      "required": false
+    },
+    {
+      "id": "clutter:stripped_cherry_bench",
+      "required": false
+    },
+    {
+      "id": "#clutter:strippable_benches",
+      "required": false
+    }
   ]
 }

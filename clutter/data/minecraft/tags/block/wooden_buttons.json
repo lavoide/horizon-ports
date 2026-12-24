@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_button"
+    {
+      "id": "clutter:redwood_button",
+      "required": false
+    }
   ]
 }

@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "clutter:sulphur_block",
-    "clutter:onyx_ore"
+    {
+      "id": "clutter:sulphur_block",
+      "required": false
+    },
+    {
+      "id": "clutter:onyx_ore",
+      "required": false
+    }
   ]
 }

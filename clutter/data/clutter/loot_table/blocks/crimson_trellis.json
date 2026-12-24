@@ -7,88 +7,88 @@
       "entries": [
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "vines"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:vine",
           "type": "minecraft:item"
         },
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "rose_bush"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:rose_bush",
           "type": "minecraft:item"
         },
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "peony"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:peony",
           "type": "minecraft:item"
         },
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "lilac"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:lilac",
           "type": "minecraft:item"
         },
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "cave_vines"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:glow_berries",
           "type": "minecraft:item"
         },
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "weeping_vines"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:weeping_vines",
           "type": "minecraft:item"
         },
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "twisting_vines"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:twisting_vines",
           "type": "minecraft:item"
         },
         {
           "condition": {
-            "block": "clutter:crimson_trellis",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "clutter:crimson_trellis",
+            "state": {
               "plant": "glow_lichen"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "minecraft:glow_lichen",
           "type": "minecraft:item"

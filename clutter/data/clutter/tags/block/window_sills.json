@@ -1,17 +1,53 @@
 {
   "replace": false,
   "values": [
-    "clutter:redwood_window_sill",
-    "clutter:oak_window_sill",
-    "clutter:birch_window_sill",
-    "clutter:jungle_window_sill",
-    "clutter:acacia_window_sill",
-    "clutter:spruce_window_sill",
-    "clutter:dark_oak_window_sill",
-    "clutter:mangrove_window_sill",
-    "clutter:crimson_window_sill",
-    "clutter:warped_window_sill",
-    "clutter:cherry_window_sill",
-    "clutter:bamboo_window_sill"
+    {
+      "id": "clutter:redwood_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:oak_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:birch_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:jungle_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:acacia_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:spruce_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:dark_oak_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:mangrove_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:crimson_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:warped_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:cherry_window_sill",
+      "required": false
+    },
+    {
+      "id": "clutter:bamboo_window_sill",
+      "required": false
+    }
   ]
 }

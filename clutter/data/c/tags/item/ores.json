@@ -1,10 +1,25 @@
 {
   "replace": false,
   "values": [
-    "clutter:silver_ore",
-    "clutter:deepslate_silver_ore",
-    "clutter:basalt_sulphur_ore",
-    "clutter:blackstone_sulphur_ore",
-    "clutter:onyx_ore"
+    {
+      "id": "clutter:silver_ore",
+      "required": false
+    },
+    {
+      "id": "clutter:deepslate_silver_ore",
+      "required": false
+    },
+    {
+      "id": "clutter:basalt_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "clutter:blackstone_sulphur_ore",
+      "required": false
+    },
+    {
+      "id": "clutter:onyx_ore",
+      "required": false
+    }
   ]
 }

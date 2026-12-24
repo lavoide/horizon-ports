@@ -1,37 +1,133 @@
 {
   "replace": false,
   "values": [
-    "clutter:white_lamp",
-    "clutter:light_gray_lamp",
-    "clutter:gray_lamp",
-    "clutter:black_lamp",
-    "clutter:brown_lamp",
-    "clutter:red_lamp",
-    "clutter:orange_lamp",
-    "clutter:yellow_lamp",
-    "clutter:lime_lamp",
-    "clutter:green_lamp",
-    "clutter:cyan_lamp",
-    "clutter:light_blue_lamp",
-    "clutter:blue_lamp",
-    "clutter:purple_lamp",
-    "clutter:magenta_lamp",
-    "clutter:pink_lamp",
-    "clutter:tall_white_lamp",
-    "clutter:tall_light_gray_lamp",
-    "clutter:tall_gray_lamp",
-    "clutter:tall_black_lamp",
-    "clutter:tall_brown_lamp",
-    "clutter:tall_red_lamp",
-    "clutter:tall_orange_lamp",
-    "clutter:tall_yellow_lamp",
-    "clutter:tall_lime_lamp",
-    "clutter:tall_green_lamp",
-    "clutter:tall_cyan_lamp",
-    "clutter:tall_light_blue_lamp",
-    "clutter:tall_blue_lamp",
-    "clutter:tall_purple_lamp",
-    "clutter:tall_magenta_lamp",
-    "clutter:tall_pink_lamp"
+    {
+      "id": "clutter:white_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:light_gray_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:gray_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:black_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:brown_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:red_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:orange_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:yellow_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:lime_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:green_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:cyan_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:light_blue_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:blue_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:purple_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:magenta_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:pink_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_white_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_light_gray_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_gray_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_black_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_brown_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_red_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_orange_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_yellow_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_lime_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_green_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_cyan_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_light_blue_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_blue_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_purple_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_magenta_lamp",
+      "required": false
+    },
+    {
+      "id": "clutter:tall_pink_lamp",
+      "required": false
+    }
   ]
 }
