@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:golden_knife"
+    {
+      "id": "farmersdelight:golden_knife",
+      "required": false
+    }
   ]
 }

@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "Paca de arroz",
   "block.farmersdelight.rice_bag": "Bolsa de arroz",
   "block.farmersdelight.straw_bale": "Paca de paja",
-
   "block.farmersdelight.canvas_sign": "Letrero de lienzo",
   "block.farmersdelight.white_canvas_sign": "Letrero de lienzo blanco",
   "block.farmersdelight.orange_canvas_sign": "Letrero de lienzo naranja",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "Letrero de lienzo verde",
   "block.farmersdelight.red_canvas_sign": "Letrero de lienzo rojo",
   "block.farmersdelight.black_canvas_sign": "Letrero de lienzo negro",
-
   "block.farmersdelight.hanging_canvas_sign": "Letrero colgante de lienzo",
   "block.farmersdelight.white_hanging_canvas_sign": "Letrero colgante de lienzo blanco",
   "block.farmersdelight.orange_hanging_canvas_sign": "Letrero colgante de lienzo naranja",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Letrero colgante de lienzo verde",
   "block.farmersdelight.red_hanging_canvas_sign": "Letrero colgante de lienzo rojo",
   "block.farmersdelight.black_hanging_canvas_sign": "Letrero colgante de lienzo negro",
-
   "block.farmersdelight.budding_tomatoes": "Planta de tomate en brote",
   "block.farmersdelight.tomatoes": "Planta de tomate",
   "block.farmersdelight.cabbages": "Repollo",
@@ -78,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "Cultivo de arroz alto",
   "block.farmersdelight.brown_mushroom_colony": "Colonia de hongos cafés",
   "block.farmersdelight.red_mushroom_colony": "Colonia de hongos rojos",
-
   "block.farmersdelight.sandy_shrub": "Arbusto arenoso",
   "block.farmersdelight.wild_cabbages": "Repollo silvestre",
   "block.farmersdelight.wild_tomatoes": "Planta de tomate silvestre",
@@ -87,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "Papa silvestre",
   "block.farmersdelight.wild_beetroots": "Betabel silvestre",
   "block.farmersdelight.wild_rice": "Arroz silvestre",
-
   "block.farmersdelight.apple_pie": "Pastel de manzana",
   "block.farmersdelight.sweet_berry_cheesecake": "Pastel de bayas dulces",
   "block.farmersdelight.chocolate_pie": "Pastel de chocolate",
-
   "item.farmersdelight.tomato": "Tomate",
   "item.farmersdelight.cabbage": "Repollo",
   "item.farmersdelight.onion": "Cebolla",
@@ -100,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "Semillas de tomate",
   "item.farmersdelight.rice_panicle": "Panícula de arroz",
   "item.farmersdelight.rotten_tomato": "Tomate podrido",
-
   "item.farmersdelight.straw": "Paja",
   "item.farmersdelight.canvas": "Lienzo",
   "item.farmersdelight.tree_bark": "Corteza de árbol",
-
   "item.farmersdelight.tomato_sauce": "Salsa de tomate",
   "item.farmersdelight.fried_egg": "Huevo estrellado",
   "item.farmersdelight.milk_bottle": "Botella de leche",
@@ -129,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Chuletas de cordero asadas",
   "item.farmersdelight.ham": "Jamón",
   "item.farmersdelight.smoked_ham": "Jamón ahumado",
-
   "item.farmersdelight.pie_crust": "Corteza de pastel",
   "item.farmersdelight.cake_slice": "Pedazo de pastel",
   "item.farmersdelight.apple_pie_slice": "Pedazo de pastel de manzana",
@@ -140,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "Galleta de miel",
   "item.farmersdelight.melon_popsicle": "Paleta de sandía",
   "item.farmersdelight.glow_berry_custard": "Batido de bayas brillantes",
-
   "item.farmersdelight.earthworm": "Lombriz",
-
   "item.farmersdelight.flint_knife": "Cuchillo de pedernal",
   "item.farmersdelight.iron_knife": "Cuchillo de hierro",
   "item.farmersdelight.golden_knife": "Cuchillo de oro",
   "item.farmersdelight.diamond_knife": "Cuchillo de diamante",
   "item.farmersdelight.netherite_knife": "Cuchillo de netherita",
-
   "item.farmersdelight.barbecue_stick": "Brocheta de carne asada",
   "item.farmersdelight.egg_sandwich": "Sándwich de huevo",
   "item.farmersdelight.chicken_sandwich": "Sándwich de pollo",
@@ -162,7 +150,6 @@
   "item.farmersdelight.cod_roll": "Rollo de bacalao",
   "item.farmersdelight.kelp_roll": "Rollo de algas",
   "item.farmersdelight.kelp_roll_slice": "Pedazo de rollo de algas",
-
   "item.farmersdelight.cooked_rice": "Arroz cocido",
   "item.farmersdelight.mixed_salad": "Ensalada mixta",
   "item.farmersdelight.nether_salad": "Ensalada del Nether",
@@ -175,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "Guisado de bacalao al horno",
   "item.farmersdelight.noodle_soup": "Sopa de fideos",
   "item.farmersdelight.bone_broth": "Caldo de hueso",
-
   "item.farmersdelight.bacon_and_eggs": "Huevos con tocino",
   "item.farmersdelight.pasta_with_meatballs": "Pasta con albóndigas",
   "item.farmersdelight.pasta_with_mutton_chop": "Pasta con chuletas de Cordero",
@@ -186,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "Pasta de tinta de calamar",
   "item.farmersdelight.grilled_salmon": "Salmón a la parrilla",
   "item.farmersdelight.mushroom_rice": "Arroz con hongos",
-
   "block.farmersdelight.roast_chicken_block": "Pollo asado",
   "item.farmersdelight.roast_chicken": "Plato de pollo asado",
   "block.farmersdelight.stuffed_pumpkin_block": "Calabaza rellena",
@@ -196,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "Pastel al pastor",
   "item.farmersdelight.shepherds_pie": "Plato de pastel al pastor",
   "block.farmersdelight.rice_roll_medley_block": "Mezcla de rollos de arroz",
-
   "item.farmersdelight.dog_food": "Comida para perro",
   "item.farmersdelight.horse_feed": "Comida para caballo",
-
   "entity.farmersdelight.rotten_tomato": "Tomate podrido",
-
   "effect.farmersdelight.nourishment": "Nutrición",
   "effect.farmersdelight.comfort": "Bienestar",
-
   "effect.farmersdelight.nourishment.description": "Evita el hambre, excepto cuando se utiliza la saturación para curar el daño.",
   "effect.farmersdelight.comfort.description": "Te da regeneración, sin importar cuanta hambre tengas.",
-
   "enchantment.farmersdelight.backstabbing": "Puñaladas",
   "enchantment.farmersdelight.backstabbing.desc": "Amplifica el daño al golpear a un objetivo por detrás.",
-
   "itemGroup.farmersdelight": "Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "Mostrando cocinables",
   "farmersdelight.container.cooking_pot": "Olla Para cocer",
   "farmersdelight.container.cooking_pot.served_on": "Servido en: %s",
@@ -220,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "Caliente",
   "farmersdelight.container.basket": "Canasta",
   "farmersdelight.container.cabinet": "Gabinete",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Vacía",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Contiene 1 porción de:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Contiene %s porciones de:",
@@ -229,10 +206,8 @@
   "farmersdelight.tooltip.milk_bottle": "Quita 1 efecto",
   "farmersdelight.tooltip.hot_cocoa": "Quita 1 efecto negativo",
   "farmersdelight.tooltip.melon_juice": "Brinda una pequeña curación al instante",
-
   "farmersdelight.advancement.root": "Farmer's Delight",
   "farmersdelight.advancement.root.desc": "¡Te espera un mundo de sabores!",
-
   "farmersdelight.advancement.craft_knife": "Caza y recolección",
   "farmersdelight.advancement.craft_knife.desc": "Crea un cuchillo para obtener más recursos de las plantas y animales.",
   "farmersdelight.advancement.harvest_straw": "Agarrándose a las pajas",
@@ -247,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Con una herramienta en la mano, usa una Tabla para cortar y obtén otros objetos.",
   "farmersdelight.advancement.obtain_netherite_knife": "Si no puedes soportar el calor...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Usa un lingote de netherita para mejorar tu cuchillo. Eso o sal de la cocina.",
-
   "farmersdelight.advancement.get_fd_seed": "Cultivos de lo salvaje",
   "farmersdelight.advancement.get_fd_seed.desc": "Se pueden encontrar cuatro cultivos nuevos en la naturaleza, en diversos climas... o tal vez en un cofre en algún lugar.",
   "farmersdelight.advancement.plant_rice": "Hechando raíces",
@@ -260,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Planta hongos en un bloque de tierra enriquecida bajo la oscuridad, observa cómo se forma una colonia y luego córtalos.",
   "farmersdelight.advancement.plant_all_crops": "Rotación de cultivos",
   "farmersdelight.advancement.plant_all_crops.desc": "Cultiva cada planta-comestible que te encuentres, como vegetales, frutas, hongos o raices!",
-
   "farmersdelight.advancement.place_campfire": "Hoguera encendida",
   "farmersdelight.advancement.place_campfire.desc": "Coloca una hoguera para mantenerte caliente por la noche.",
   "farmersdelight.advancement.use_skillet": "Cocina portátil",
@@ -277,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "Algunas comidas se sirven mejor en una mesa para compartirlas con los amigos. ¡Prepara esos platos!",
   "farmersdelight.advancement.master_chef": "Master Chef",
   "farmersdelight.advancement.master_chef.desc": "¡Come un plato de cada comida disponible!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Burbujas de olla hirviendo",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Cortes de cuchillo",
   "farmersdelight.subtitles.stove.crackle": "Crujidos de la parrilla",
@@ -288,7 +260,6 @@
   "farmersdelight.subtitles.tomato.pick": "Tomate estrellándose",
   "farmersdelight.subtitles.rotten_tomato.throw": "Tomate podrido arrojado",
   "farmersdelight.subtitles.rotten_tomato.hit": "Tomate podrido estrellándose",
-
   "farmersdelight.block.feast.use_container": "Necesitas un %s para comer esto.",
   "farmersdelight.block.rice.invalid_placement": "Este cultivo no sobrevivirá fuera de aguas poco profundas.",
   "farmersdelight.block.cutting_board.invalid_item": "No creo que esto se pueda cortar...",
@@ -297,10 +268,8 @@
   "farmersdelight.block.skillet.underwater": "No puede cocinar mientras está inundada...",
   "farmersdelight.item.skillet.how_to_cook": "¡Usa tu otra mano para sostener ingredientes!",
   "farmersdelight.item.skillet.underwater": "No se puede cocinar bajo del agua...",
-
   "death.attack.farmersdelight.stove": "%1$s fue cocinado a la perfección",
   "death.attack.farmersdelight.stove.player": "%1$s fue lanzado a la parrilla por el chef %2$s",
-
   "farmersdelight.jei.cooking": "Cocinando",
   "farmersdelight.jei.cutting": "Tabla de picar",
   "farmersdelight.jei.chance": "%1$s%% probabilidad",
@@ -308,7 +277,6 @@
   "farmersdelight.jei.decomposition.light": "Acelerado por la luz del sol",
   "farmersdelight.jei.decomposition.fluid": "Acelerado por el agua adyacente",
   "farmersdelight.jei.decomposition.accelerators": "Acelerado por activadores adyacentes (ver más abajo)",
-  
   "farmersdelight.jei.info.straw": "Una fibra vegetal seca utilizada en la artesanía. Se obtiene cortando cultivos y plantas herbáceas con un cuchillo.",
   "farmersdelight.jei.info.knife": "Los cuchillos son armas de combate cuerpo a cuerpo ligeras. Con ellos puedes recolectar paja de los pastos, además de que garantiza obtener los drops secundarios de los animales.",
   "farmersdelight.jei.info.ham": "Un gran corte de carne que viene de la pierna de un cerdo o de un hoglin. Necesitarás algo más ligero que una espada para poder conseguirlo...",
@@ -318,5 +286,7 @@
   "farmersdelight.jei.info.wild_onions": "Las cebollas pueden econtrarse de forma más común como una planta salvaje en climas templados, como llanuras y bosques.",
   "farmersdelight.jei.info.wild_potatoes": "Las papas pueden econtrarse de forma más común como una planta salvaje en climas fríos, como montañas y taiga.",
   "farmersdelight.jei.info.wild_tomatoes": "Los tomates pueden econtrarse de forma más común como una planta salvaje en climas áridos, como sabanas y desiertos.",
-  "farmersdelight.jei.info.wild_rice": "El arroz puede econtrarse de forma más común como una planta salvaje en en los estanques de tierras humedas, como pantanos y selvas."
+  "farmersdelight.jei.info.wild_rice": "El arroz puede econtrarse de forma más común como una planta salvaje en en los estanques de tierras humedas, como pantanos y selvas.",
+  "item.farmersdelight.brown_mushroom_colony": "Colonia de hongos cafés",
+  "item.farmersdelight.red_mushroom_colony": "Colonia de hongos rojos"
 }

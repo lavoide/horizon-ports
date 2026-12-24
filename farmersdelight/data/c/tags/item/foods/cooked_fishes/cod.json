@@ -1,6 +1,9 @@
 {
   "values": [
     "minecraft:cooked_cod",
-    "farmersdelight:cooked_cod_slice"
+    {
+      "id": "farmersdelight:cooked_cod_slice",
+      "required": false
+    }
   ]
 }

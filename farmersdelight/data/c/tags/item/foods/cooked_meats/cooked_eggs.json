@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:fried_egg"
+    {
+      "id": "farmersdelight:fried_egg",
+      "required": false
+    }
   ]
 }

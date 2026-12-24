@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:beetroot_crate"
+    {
+      "id": "farmersdelight:beetroot_crate",
+      "required": false
+    }
   ]
 }

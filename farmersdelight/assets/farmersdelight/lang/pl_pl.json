@@ -32,8 +32,7 @@
   "block.farmersdelight.onion_crate": "Skrzynka cebuli",
   "block.farmersdelight.rice_bale": "Bela ryżu",
   "block.farmersdelight.rice_bag": "Torba ryżu",
-  "block.farmersdelight.straw_bale": "Bela słomy", 
-  
+  "block.farmersdelight.straw_bale": "Bela słomy",
   "block.farmersdelight.canvas_sign": "Płócienna tabliczka",
   "block.farmersdelight.white_canvas_sign": "Biała płócienna tabliczka",
   "block.farmersdelight.orange_canvas_sign": "Pomarańczowa płócienna tabliczka",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "Zielona płócienna tabliczka",
   "block.farmersdelight.red_canvas_sign": "Czerwona płócienna tabliczka",
   "block.farmersdelight.black_canvas_sign": "Czarna płócienna tabliczka",
-
   "block.farmersdelight.hanging_canvas_sign": "Podwieszana płócienna tabliczka",
   "block.farmersdelight.white_hanging_canvas_sign": "Biała podwieszana płócienna tabliczka",
   "block.farmersdelight.orange_hanging_canvas_sign": "Pomarańczowa podwieszana płócienna tabliczka",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Zielona podwieszana płócienna tabliczka",
   "block.farmersdelight.red_hanging_canvas_sign": "Czerwona podwieszana płócienna tabliczka",
   "block.farmersdelight.black_hanging_canvas_sign": "Czarna podwieszana płócienna tabliczka",
-
   "block.farmersdelight.budding_tomatoes": "Kwitnące pnącze pomidora",
   "block.farmersdelight.tomatoes": "Pnącze pomidora",
   "block.farmersdelight.cabbages": "Kapusta",
@@ -78,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "Ryż",
   "block.farmersdelight.brown_mushroom_colony": "Kolonia borowików",
   "block.farmersdelight.red_mushroom_colony": "Kolonia muchomorów",
-
   "block.farmersdelight.sandy_shrub": "Piaszczysty krzew",
   "block.farmersdelight.wild_cabbages": "Dzika kapusta",
   "block.farmersdelight.wild_tomatoes": "Dziki pomidor",
@@ -87,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "Dzikie ziemniaki",
   "block.farmersdelight.wild_beetroots": "Dzikie buraki",
   "block.farmersdelight.wild_rice": "Dziki ryż",
-
   "block.farmersdelight.apple_pie": "Szarlotka",
   "block.farmersdelight.sweet_berry_cheesecake": "Sernik ze słodkimi jagodami",
   "block.farmersdelight.chocolate_pie": "Placek czekoladowy",
-
   "item.farmersdelight.tomato": "Pomidor",
   "item.farmersdelight.cabbage": "Kapusta",
   "item.farmersdelight.onion": "Cebula",
@@ -100,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "Nasiona pomidora",
   "item.farmersdelight.rice_panicle": "Wiecha ryżowa",
   "item.farmersdelight.rotten_tomato": "Zgniły pomidor",
-
   "item.farmersdelight.straw": "Słoma",
   "item.farmersdelight.canvas": "Płótno",
   "item.farmersdelight.tree_bark": "Kora drzewna",
-
   "item.farmersdelight.tomato_sauce": "Sos pomidorowy",
   "item.farmersdelight.fried_egg": "Smażone jajko",
   "item.farmersdelight.milk_bottle": "Butelka mleka",
@@ -129,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Pieczone kotleciki z baraniny",
   "item.farmersdelight.ham": "Szynka",
   "item.farmersdelight.smoked_ham": "Wędzona szynka",
-
   "item.farmersdelight.pie_crust": "Podstawa ciasta",
   "item.farmersdelight.cake_slice": "Kawałek ciasta",
   "item.farmersdelight.apple_pie_slice": "Kawałek szarlotki",
@@ -140,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "Ciastko miodowe",
   "item.farmersdelight.melon_popsicle": "Arbuzowe lody na patyku",
   "item.farmersdelight.glow_berry_custard": "Krem ze świecących jagód",
-
   "item.farmersdelight.earthworm": "Dżdżownica",
-
   "item.farmersdelight.flint_knife": "Krzemienny nóż",
   "item.farmersdelight.iron_knife": "Żelazny nóż",
   "item.farmersdelight.golden_knife": "Złoty nóż",
   "item.farmersdelight.diamond_knife": "Diamentowy nóż",
   "item.farmersdelight.netherite_knife": "Netherytowy nóż",
-
   "item.farmersdelight.barbecue_stick": "Szaszłyk",
   "item.farmersdelight.egg_sandwich": "Kanapka z jajkiem",
   "item.farmersdelight.chicken_sandwich": "Kanapka z kurczakiem",
@@ -162,7 +150,6 @@
   "item.farmersdelight.cod_roll": "Rolka dorszowa",
   "item.farmersdelight.kelp_roll": "Rolka wodorostowa",
   "item.farmersdelight.kelp_roll_slice": "Kawałek rolki wodorostowej",
-
   "item.farmersdelight.cooked_rice": "Gotowany ryż",
   "item.farmersdelight.mixed_salad": "Sałatka",
   "item.farmersdelight.nether_salad": "Netherowa sałatka",
@@ -175,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "Zupa z dorszem",
   "item.farmersdelight.noodle_soup": "Zupa z makaronem",
   "item.farmersdelight.bone_broth": "Bulion z kości",
-
   "item.farmersdelight.bacon_and_eggs": "Bekon z jajkami",
   "item.farmersdelight.pasta_with_meatballs": "Makaron z klopsikami",
   "item.farmersdelight.pasta_with_mutton_chop": "Makaron z baraniną",
@@ -186,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "Makaron z atramentem",
   "item.farmersdelight.grilled_salmon": "Grillowany łosoś",
   "item.farmersdelight.mushroom_rice": "Ryż z grzybami",
-
   "block.farmersdelight.roast_chicken_block": "Pieczony kurczak z warzywami",
   "item.farmersdelight.roast_chicken": "Porcja pieczonego kurczaka z warzywami",
   "block.farmersdelight.stuffed_pumpkin_block": "Nadziewana dynia",
@@ -196,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "Zapiekanka pasterska",
   "item.farmersdelight.shepherds_pie": "Porcja zapiekanki pasterskiej",
   "block.farmersdelight.rice_roll_medley_block": "Mieszanka rolek ryżowych",
-
   "item.farmersdelight.dog_food": "Psia karma",
   "item.farmersdelight.horse_feed": "Pasza dla koni",
-
   "entity.farmersdelight.rotten_tomato": "Zgniły pomidor",
-
   "effect.farmersdelight.nourishment": "Najedzenie",
   "effect.farmersdelight.comfort": "Komfort",
-  
   "effect.farmersdelight.nourishment.description": "Zapobiega spadaniu poziomu głodu kiedy nasycenie nie jest używane do leczenia obrażeń",
   "effect.farmersdelight.comfort.description": "Nadaje graczowi odporność na głód, spowolnienie i słabość",
-
   "enchantment.farmersdelight.backstabbing": "Dźganie w plecy",
   "enchantment.farmersdelight.backstabbing.desc": "Zwiększa obrażenia przy uderzeniu w cel od tyłu.",
-
   "itemGroup.farmersdelight": "Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "Pokazuje przepisy które można ugotować",
   "farmersdelight.container.cooking_pot": "Garnek",
   "farmersdelight.container.cooking_pot.served_on": "Sposób podania: %s",
@@ -220,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "Podgrzany",
   "farmersdelight.container.basket": "Koszyk",
   "farmersdelight.container.pantry": "Szafka",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Pusty",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Przechowuje 1 porcję:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Przechowuje %s porcji:",
@@ -229,10 +206,8 @@
   "farmersdelight.tooltip.dog_food.when_feeding": "Kiedy podana wilkowi:",
   "farmersdelight.tooltip.horse_feed.when_feeding": "Kiedy podana koniowi:",
   "farmersdelight.tooltip.melon_juice": "Niewielkie natychmiastowe leczenie",
-
   "farmersdelight.advancement.root": "Farmer's Delight",
   "farmersdelight.advancement.root.desc": "Świat smaków na Ciebie czeka!",
-
   "farmersdelight.advancement.craft_knife": "Poluj i zbieraj",
   "farmersdelight.advancement.craft_knife.desc": "Stwórz nóż, by zyskać więcej dóbr z roślin i zwierząt",
   "farmersdelight.advancement.harvest_straw": "Z butów Ci wystaje",
@@ -247,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Użyj deski do krojenia aby rozłożyć jakiś przedmiot na części",
   "farmersdelight.advancement.obtain_netherite_knife": "Kuchenne rewolucje",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Użyj sztabki netherytu, by ulepszyć swój nóż! W przeciwnym razie, wynocha z kuchni.",
-
   "farmersdelight.advancement.get_fd_seed": "Plony dziczy",
   "farmersdelight.advancement.get_fd_seed.desc": "Cztery nowe plony można znaleźć w różnych klimatach na całym świecie... lub w jakichś skrzyniach.",
   "farmersdelight.advancement.plant_rice": "Zanurz swe korzenie",
@@ -260,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Zetnij dojrzałą kolonię grzybów. Żeby tak wyrosły, potrzebują bardzo żyznej gleby...",
   "farmersdelight.advancement.plant_all_crops": "Płodozmian",
   "farmersdelight.advancement.plant_all_crops.desc": "Uprawiaj wszystkie owoce, warzywa, grzyby i korzenie, jakie możesz znaleźć!",
-
   "farmersdelight.advancement.place_campfire": "Rozpalone ognisko",
   "farmersdelight.advancement.place_campfire.desc": "Rozpal ognisko, by ugotować małe co nieco",
   "farmersdelight.advancement.use_skillet": "Przenośne gotowanie",
@@ -277,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "Niektóre posiłki najlepiej podawać na stole, aby podzielić się nimi z przyjaciółmi!",
   "farmersdelight.advancement.master_chef": "Mistrz kuchni",
   "farmersdelight.advancement.master_chef.desc": "Zjedz porcję każdego dostępnego dania!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Gotowanie w garnku",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Cięcie nożem",
   "farmersdelight.subtitles.stove.crackle": "Trzaska w kuchence",
@@ -288,17 +260,14 @@
   "farmersdelight.subtitles.tomato.pick": "Zrywanie pomidorów",
   "farmersdelight.subtitles.rotten_tomato.throw": "Zgniły pomidor leci",
   "farmersdelight.subtitles.rotten_tomato.hit": "Zgniły pomidor się rozpryskuje",
-    
   "farmersdelight.block.feast.use_container": "Aby to zjeść, potrzebujesz: %s",
   "farmersdelight.block.rice.invalid_placement": "Ta roślina nie przetrwa poza płytką wodą",
   "farmersdelight.block.cutting_board.invalid_item": "Tego przedmiotu nie można pociąć...",
   "farmersdelight.block.cutting_board.invalid_tool": "Spróbuj użyć innego narzędzia...",
   "farmersdelight.block.skillet.invalid_item": "Tego się nie da usmażyć...",
   "farmersdelight.item.skillet.how_to_cook": "Użyj drugiej ręki żeby trzymać składniki!",
-  
   "death.attack.farmersdelight.stove": "Gracz %1$s został usmażony do perfekcji",
   "death.attack.farmersdelight.stove.player": "Gracz %1$s został rzucony na ruszt przez %2$s, szefa kuchni",
-
   "farmersdelight.jei.cooking": "Gotowanie",
   "farmersdelight.jei.cutting": "Deska do krojenia",
   "farmersdelight.jei.chance": "%1$s%% szansy",
@@ -308,5 +277,7 @@
   "farmersdelight.jei.decomposition.accelerators": "Przyspieszony przez przyległe aktywatory (patrz poniżej)",
   "farmersdelight.jei.info.straw": "Suche włókno roślinne używane w konstruowaniu. Otrzymywana przez ścinanie traw i roślin nożem",
   "farmersdelight.jei.info.knife": "Noże są lekką bronią białą. Mogą zbierać słomę z traw, oraz gwarantują drugorzędne łupy ze zwierząt.",
-  "farmersdelight.jei.info.ham": "Duży kawałek mięsa z uda świni lub hoglina. Będziesz potrzebował czegoś lżejszego niż miecz by to uciąć..."
+  "farmersdelight.jei.info.ham": "Duży kawałek mięsa z uda świni lub hoglina. Będziesz potrzebował czegoś lżejszego niż miecz by to uciąć...",
+  "item.farmersdelight.brown_mushroom_colony": "Kolonia borowików",
+  "item.farmersdelight.red_mushroom_colony": "Kolonia muchomorów"
 }

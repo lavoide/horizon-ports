@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/cooked_fishes/salmon"
+    {
+      "id": "#c:foods/cooked_fishes/salmon",
+      "required": false
+    }
   ]
 }

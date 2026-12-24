@@ -1,6 +1,9 @@
 {
   "values": [
-    "#c:shields",
+    {
+      "id": "#c:shields",
+      "required": false
+    },
     {
       "id": "create:extendo_grip",
       "required": false

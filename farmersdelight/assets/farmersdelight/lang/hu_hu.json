@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "Rízsbála",
   "block.farmersdelight.rice_bag": "Rízses zsák",
   "block.farmersdelight.straw_bale": "Szalmabála",
-
   "block.farmersdelight.canvas_sign": "Vászontábla",
   "block.farmersdelight.white_canvas_sign": "Fehér vászontábla",
   "block.farmersdelight.orange_canvas_sign": "Narancssárga vászontábla",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "Zöld vászontábla",
   "block.farmersdelight.red_canvas_sign": "Vörös vászontábla",
   "block.farmersdelight.black_canvas_sign": "Fekete vászontábla",
-
   "block.farmersdelight.hanging_canvas_sign": "Vászon függőtábla",
   "block.farmersdelight.white_hanging_canvas_sign": "Fehér vászon függőtábla",
   "block.farmersdelight.orange_hanging_canvas_sign": "Narancssárga vászon függőtábla",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Zöld vászon függőtábla",
   "block.farmersdelight.red_hanging_canvas_sign": "Vörös vászon függőtábla",
   "block.farmersdelight.black_hanging_canvas_sign": "Fekete vászon függőtábla",
-
   "block.farmersdelight.budding_tomatoes": "Bimbozó paradicsomfürt",
   "block.farmersdelight.tomatoes": "Paradicsomfürt",
   "block.farmersdelight.cabbages": "Káposzta",
@@ -78,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "Rízstermés",
   "block.farmersdelight.brown_mushroom_colony": "Barna gombatelep",
   "block.farmersdelight.red_mushroom_colony": "Vörös gombatelep",
-
   "block.farmersdelight.sandy_shrub": "Homokos cserje",
   "block.farmersdelight.wild_cabbages": "Vadkáposzta",
   "block.farmersdelight.wild_tomatoes": "Paradicsom cserje",
@@ -87,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "Vadburgonya",
   "block.farmersdelight.wild_beetroots": "Tengeri cékla",
   "block.farmersdelight.wild_rice": "Vadrízs",
-
   "block.farmersdelight.apple_pie": "Almás pite",
   "block.farmersdelight.sweet_berry_cheesecake": "Édes bogyós sajttorta",
   "block.farmersdelight.chocolate_pie": "Csokis pite",
-
   "item.farmersdelight.tomato": "Paradicsom",
   "item.farmersdelight.cabbage": "Káposzta",
   "item.farmersdelight.onion": "Hagyma",
@@ -100,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "Paradicsommag",
   "item.farmersdelight.rice_panicle": "Rízskalász",
   "item.farmersdelight.rotten_tomato": "Rohadt paradicsom",
-
   "item.farmersdelight.straw": "Szalma",
   "item.farmersdelight.canvas": "Vászon",
   "item.farmersdelight.tree_bark": "Fakéreg",
-
   "item.farmersdelight.tomato_sauce": "Paradicsomszósz",
   "item.farmersdelight.fried_egg": "Tükörtojás",
   "item.farmersdelight.milk_bottle": "Tejesüveg",
@@ -129,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Főtt birkaszelet",
   "item.farmersdelight.ham": "Sonka",
   "item.farmersdelight.smoked_ham": "Füstölt sonka",
-
   "item.farmersdelight.pie_crust": "Pitetészta",
   "item.farmersdelight.cake_slice": "Tortaszelet",
   "item.farmersdelight.apple_pie_slice": "Almáspite-szelet",
@@ -140,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "Mézes süti",
   "item.farmersdelight.melon_popsicle": "Dinnyés nyalóka",
   "item.farmersdelight.glow_berry_custard": "Fényszedres puding",
-
   "item.farmersdelight.earthworm": "Földigiliszta",
-
   "item.farmersdelight.flint_knife": "Kovakókés",
   "item.farmersdelight.iron_knife": "Vaskés",
   "item.farmersdelight.golden_knife": "Aranykés",
   "item.farmersdelight.diamond_knife": "Gyémántkés",
   "item.farmersdelight.netherite_knife": "Netheritkés",
-
   "item.farmersdelight.barbecue_stick": "Bárbeque nyárs",
   "item.farmersdelight.egg_sandwich": "Tojásos szendvics",
   "item.farmersdelight.chicken_sandwich": "Csirkeszendvics",
@@ -162,7 +150,6 @@
   "item.farmersdelight.cod_roll": "Tőkehaltekercs",
   "item.farmersdelight.kelp_roll": "Hínártekercs",
   "item.farmersdelight.kelp_roll_slice": "Hínártekercsszelet",
-
   "item.farmersdelight.cooked_rice": "Főtt rízs",
   "item.farmersdelight.mixed_salad": "Vegyes saláta",
   "item.farmersdelight.nether_salad": "Nether saláta",
@@ -175,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "Sült tőkehal-pörkölt",
   "item.farmersdelight.noodle_soup": "Tészta leves",
   "item.farmersdelight.bone_broth": "Csontleves",
-
   "item.farmersdelight.bacon_and_eggs": "Szalonna és tojás",
   "item.farmersdelight.pasta_with_meatballs": "Tészta húsgombóccal",
   "item.farmersdelight.pasta_with_mutton_chop": "Tészta birkaszelettel",
@@ -186,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "Tintahalas tészta",
   "item.farmersdelight.grilled_salmon": "Grillezett lazac",
   "item.farmersdelight.mushroom_rice": "Gombás rízs",
-
   "block.farmersdelight.roast_chicken_block": "Sült csirke-tál",
   "item.farmersdelight.roast_chicken": "Sült csirke tálban",
   "block.farmersdelight.stuffed_pumpkin_block": "Töltött tök",
@@ -196,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "Pásztor pite",
   "item.farmersdelight.shepherds_pie": "Pásztor pite tálban",
   "block.farmersdelight.rice_roll_medley_block": "Vegyes rízstekercs",
-
   "item.farmersdelight.dog_food": "Kutyatáp",
   "item.farmersdelight.horse_feed": "Lóeledel",
-
   "entity.farmersdelight.rotten_tomato": "Romlott paradicsom",
-
   "effect.farmersdelight.nourishment": "Táplálék",
   "effect.farmersdelight.comfort": "Kényelem",
-
   "effect.farmersdelight.nourishment.description": "Megakadályozza az éhezést, kivéve, ha a telítettség csökkentésével gyógyítasz.",
   "effect.farmersdelight.comfort.description": "Természetes gyúgyulást biztosít, függetlenül attól, hogy mennyire vagy éhes.",
-
   "enchantment.farmersdelight.backstabbing": "Hátbaszúrás",
   "enchantment.farmersdelight.backstabbing.desc": "Növeli a sebzést, ha hátulról támadsz egy célpontra.",
-
   "itemGroup.farmersdelight": "Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "Főzhető",
   "farmersdelight.container.cooking_pot": "Kondér",
   "farmersdelight.container.cooking_pot.served_on": "Felszolgálva: %s",
@@ -220,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "Melegítve",
   "farmersdelight.container.basket": "Kosár",
   "farmersdelight.container.cabinet": "Szekrény",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Üres",
   "farmersdelight.tooltip.cooking_pot.single_serving": "1 adag:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "%s adag:",
@@ -229,10 +206,8 @@
   "farmersdelight.tooltip.milk_bottle": "1 hatás eltávolítása",
   "farmersdelight.tooltip.hot_cocoa": "1 káros hatás eltávolítása",
   "farmersdelight.tooltip.melon_juice": "Kisebb azonnali gyógyulás",
-
   "farmersdelight.advancement.root": "A gazda öröme",
   "farmersdelight.advancement.root.desc": "Egy ízletes világ vár rád!",
-
   "farmersdelight.advancement.craft_knife": "Vadászat és gyűjtögetés",
   "farmersdelight.advancement.craft_knife.desc": "Készíts egy kést, hogy extra dolgokat gyűjthess a növényekből és állatokból",
   "farmersdelight.advancement.harvest_straw": "Szalmaszálba kapaszkodás",
@@ -247,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Egy eszközzel a kezedben használd a Vágódeszkát, hogy egy tárgyat feldarabolj",
   "farmersdelight.advancement.obtain_netherite_knife": "Ha nem bírod a hőt...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Költs egy egész netherit rudat a kést fejlesztésére! Vagy gyere ki végre a konyhából.",
-
   "farmersdelight.advancement.get_fd_seed": "A vadon ízei",
   "farmersdelight.advancement.get_fd_seed.desc": "Négy új növény található a vadonban, többféle éghajlaton... vagy talán egy ládában valahol.",
   "farmersdelight.advancement.plant_rice": "A gyökereid elültetése",
@@ -260,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Nyírj le egy teljesen kifejlett gombatelepet. Ahhoz, hogy ilyenre nőjenek, nagyon gazdag talajra lesz szükséged...",
   "farmersdelight.advancement.plant_all_crops": "Vetésforgó",
   "farmersdelight.advancement.plant_all_crops.desc": "Ültess el minden étkezésre alkalmas növényt, mint például zöldségeket, gyümölcsöket, gombákat vagy gyökereket!",
-
   "farmersdelight.advancement.place_campfire": "Meggyújtott tűz",
   "farmersdelight.advancement.place_campfire.desc": "Helyezz le egy Tábortüzet, hogy főzz valamit",
   "farmersdelight.advancement.use_skillet": "Hordozható főzés",
@@ -277,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "Egyes ételek elég nagyok ahhoz, hogy lehelyezd őket és megoszd a barátaiddal!",
   "farmersdelight.advancement.master_chef": "Mester séf",
   "farmersdelight.advancement.master_chef.desc": "Egyél egy adagot minden ételből, amit csak tudsz!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Kondér forr",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Kés vág",
   "farmersdelight.subtitles.stove.crackle": "Tűzhely pattog",
@@ -288,7 +260,6 @@
   "farmersdelight.subtitles.tomato.pick": "Paradicsom pattan",
   "farmersdelight.subtitles.rotten_tomato.throw": "Rohadt paradicsom repül",
   "farmersdelight.subtitles.rotten_tomato.hit": "Rohadt paradicsom csattan",
-
   "farmersdelight.block.feast.use_container": "Egy %s szükséges az étkezéshez.",
   "farmersdelight.block.rice.invalid_placement": "Ez a növény nem marad életben a sekély vízen kívül.",
   "farmersdelight.block.cutting_board.invalid_item": "Ez nem tűnik vágásra alkalmasnak...",
@@ -297,10 +268,8 @@
   "farmersdelight.block.skillet.underwater": "Nem tudsz főzni elárasztva...",
   "farmersdelight.item.skillet.how_to_cook": "Használd a másik kezed, hogy tartsd az alapanyagokat!",
   "farmersdelight.item.skillet.underwater": "Nem tudsz főzni a víz alatt...",
-
   "death.attack.farmersdelight.stove": "%1$s tökéletesre lett grillezve",
   "death.attack.farmersdelight.stove.player": "%1$s -et feldobta a grillre %2$s séf",
-
   "farmersdelight.jei.cooking": "Főzés",
   "farmersdelight.jei.cutting": "Vágódeszka",
   "farmersdelight.jei.chance": "%1$s%% esély",
@@ -308,7 +277,6 @@
   "farmersdelight.jei.decomposition.light": "Napfény hatására gyorsul",
   "farmersdelight.jei.decomposition.fluid": "Víz hatására gyorsul",
   "farmersdelight.jei.decomposition.accelerators": "Aktivátorok hatására gyorsul (lsd. lejjebb)",
-
   "farmersdelight.jei.info.dough": "Búzát tésztává lehet alakítani egy vizes vödörrel. De ne aggódj, a vödör víze nem fogy el!",
   "farmersdelight.jei.info.straw": "Egy száraz növényi rost, amit késsel vághatsz le. Gabona és egyéb növények vágásával szerezheted meg.",
   "farmersdelight.jei.info.knife": "Egy könnyű közelharci fegyver, gyors csapásokkal és gyenge sebzéssel.\n\nFűből szalmát vághatsz vele, és garantált másodlagos dobásai vannak az állatoknak.",
@@ -319,5 +287,7 @@
   "farmersdelight.jei.info.wild_onions": "A hagyma vadon nő a mérsékelt területeken, mint például a síkságok és erdők.",
   "farmersdelight.jei.info.wild_potatoes": "A burgonya vadon nő a hideg területeken, mint például a hegyek és tajgák.",
   "farmersdelight.jei.info.wild_tomatoes": "A paradicsom vadon nő a meleg területeken, mint például a sivatagok és szavannák.",
-  "farmersdelight.jei.info.wild_rice": "A rizs vadon nő a vizes területeken, mint például a mocsarak és dzsungelek."
+  "farmersdelight.jei.info.wild_rice": "A rizs vadon nő a vizes területeken, mint például a mocsarak és dzsungelek.",
+  "item.farmersdelight.brown_mushroom_colony": "Barna gombatelep",
+  "item.farmersdelight.red_mushroom_colony": "Vörös gombatelep"
 }

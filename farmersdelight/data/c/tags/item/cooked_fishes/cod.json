@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/cooked_fishes/cod"
+    {
+      "id": "#c:foods/cooked_fishes/cod",
+      "required": false
+    }
   ]
 }

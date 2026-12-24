@@ -1,5 +1,8 @@
 {
   "values": [
-    "#farmersdelight:cabinets/wooden"
+    {
+      "id": "#farmersdelight:cabinets/wooden",
+      "required": false
+    }
   ]
 }

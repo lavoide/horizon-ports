@@ -2,11 +2,11 @@
   "pools": [
     {
       "condition": {
-        "block": "farmersdelight:stuffed_pumpkin_block",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:stuffed_pumpkin_block",
+        "state": {
           "servings": "4"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

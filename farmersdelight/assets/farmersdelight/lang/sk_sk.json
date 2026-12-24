@@ -30,7 +30,6 @@
   "block.farmersdelight.rice_bale": "Zväzok ryže",
   "block.farmersdelight.rice_bag": "Vreco ryže",
   "block.farmersdelight.straw_bale": "Zväzok slamy",
-  
   "block.farmersdelight.canvas_sign": "Ceduľa s plátnom",
   "block.farmersdelight.white_canvas_sign": "Ceduľa s bielym plátnom",
   "block.farmersdelight.orange_canvas_sign": "Ceduľa s oranžovým plátnom",
@@ -48,7 +47,6 @@
   "block.farmersdelight.green_canvas_sign": "Ceduľa so zeleným plátnom",
   "block.farmersdelight.red_canvas_sign": "Ceduľa s červeným plátnom",
   "block.farmersdelight.black_canvas_sign": "Ceduľa s čiernym plátnom",
-  
   "block.farmersdelight.budding_tomatoes": "Pučiace paradajkové liany",
   "block.farmersdelight.tomatoes": "Paradajkové liany",
   "block.farmersdelight.cabbages": "Kapusta",
@@ -57,7 +55,6 @@
   "block.farmersdelight.rice_panicles": "Rastliny ryže",
   "block.farmersdelight.brown_mushroom_colony": "Hríbová kolónia",
   "block.farmersdelight.red_mushroom_colony": "Muchotrávková kolónia",
-  
   "block.farmersdelight.sandy_shrub": "Piesčitý krík",
   "block.farmersdelight.wild_cabbages": "Divoká kapusta",
   "block.farmersdelight.wild_tomatoes": "Paradajkový krík",
@@ -66,11 +63,9 @@
   "block.farmersdelight.wild_potatoes": "Divoký zemiak",
   "block.farmersdelight.wild_beetroots": "Morská repa",
   "block.farmersdelight.wild_rice": "Divoká ryža",
-  
   "block.farmersdelight.apple_pie": "Jablkový koláč",
   "block.farmersdelight.sweet_berry_cheesecake": "Cheesecake zo sladkých bobulí",
   "block.farmersdelight.chocolate_pie": "Čokoládový koláč",
-  
   "item.farmersdelight.tomato": "Paradajka",
   "item.farmersdelight.cabbage": "Kapusta",
   "item.farmersdelight.onion": "Cibuľa",
@@ -79,11 +74,9 @@
   "item.farmersdelight.tomato_seeds": "Paradajkové semienka",
   "item.farmersdelight.rice_panicle": "Rastlina ryže",
   "item.farmersdelight.rotten_tomato": "Jedovatá paradajka",
-  
   "item.farmersdelight.straw": "Slama",
   "item.farmersdelight.canvas": "Plátno",
   "item.farmersdelight.tree_bark": "Kôra stromu",
-  
   "item.farmersdelight.tomato_sauce": "Paradajková omáčka",
   "item.farmersdelight.fried_egg": "Volské oko",
   "item.farmersdelight.milk_bottle": "Fľaša mlieka",
@@ -108,7 +101,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Pečená naporcovaná baranina",
   "item.farmersdelight.ham": "Šunka",
   "item.farmersdelight.smoked_ham": "Údená šunka",
-  
   "item.farmersdelight.pie_crust": "Koláčový základ",
   "item.farmersdelight.cake_slice": "Plátok koláča",
   "item.farmersdelight.apple_pie_slice": "Plátok jablkového koláča",
@@ -119,15 +111,12 @@
   "item.farmersdelight.honey_cookie": "Medová sušienka",
   "item.farmersdelight.melon_popsicle": "Melonový nanuk",
   "item.farmersdelight.glow_berry_custard": "Puding zo svietiacich bobulí",
-  
   "item.farmersdelight.earthworm": "Dážďovka",
-  
   "item.farmersdelight.flint_knife": "Pazúrikový nôž",
   "item.farmersdelight.iron_knife": "Železný nôž",
   "item.farmersdelight.golden_knife": "Zlatý nôž",
   "item.farmersdelight.diamond_knife": "Diamantový nôž",
   "item.farmersdelight.netherite_knife": "Netheritový nôž",
-  
   "item.farmersdelight.barbecue_stick": "Barbecue špíz",
   "item.farmersdelight.egg_sandwich": "Vajíčkový sendvič",
   "item.farmersdelight.chicken_sandwich": "Kurací sendvič",
@@ -141,7 +130,6 @@
   "item.farmersdelight.cod_roll": "Treskové rolky",
   "item.farmersdelight.kelp_roll": "Chaluhové rolky",
   "item.farmersdelight.kelp_roll_slice": "Plátok chaluhovej rolky",
-  
   "item.farmersdelight.cooked_rice": "Varená ryža",
   "item.farmersdelight.mixed_salad": "Zmixovaný šalát",
   "item.farmersdelight.nether_salad": "Netherový šalát",
@@ -154,7 +142,6 @@
   "item.farmersdelight.baked_cod_stew": "Pečená polievka z tresky",
   "item.farmersdelight.noodle_soup": "Rezancová polievka",
   "item.farmersdelight.bone_broth": "Vývar z kostí",
-  
   "item.farmersdelight.bacon_and_eggs": "Slanina a vajíčka",
   "item.farmersdelight.pasta_with_meatballs": "Cestoviny s mäsovými guľkami",
   "item.farmersdelight.pasta_with_mutton_chop": "Cestoviny s baraninou",
@@ -165,7 +152,6 @@
   "item.farmersdelight.squid_ink_pasta": "Cestoviny z atramentového váčku",
   "item.farmersdelight.grilled_salmon": "Grilovaný losos",
   "item.farmersdelight.mushroom_rice": "Hríbová ryža",
-  
   "block.farmersdelight.roast_chicken_block": "Zapečené kurča",
   "item.farmersdelight.roast_chicken": "Porcia zapečeného kurčaťa",
   "block.farmersdelight.stuffed_pumpkin_block": "Plnená tekvica",
@@ -175,23 +161,16 @@
   "block.farmersdelight.shepherds_pie_block": "Shepherdov koláč",
   "item.farmersdelight.shepherds_pie": "Porcia Shepherdovho koláča",
   "block.farmersdelight.rice_roll_medley_block": "Mix rýžových roliek",
-  
   "item.farmersdelight.dog_food": "Psie žrádlo",
   "item.farmersdelight.horse_feed": "Žrádlo pre koňa",
-
   "entity.farmersdelight.rotten_tomato": "Jedovatá paradajka",
-
   "effect.farmersdelight.nourishment": "Výživa",
   "effect.farmersdelight.comfort": "Saturácia",
-
   "effect.farmersdelight.nourishment.description": "Zabraňuje strate hladu, okrem prípadov, keď sa na liečenie poškodenia používa saturácia.",
   "effect.farmersdelight.comfort.description": "Poskytuje prirodzenú regeneráciu bez ohľadu na to, aký máte hlad.",
-  
   "enchantment.farmersdelight.backstabbing": "Útok zozadu",
   "enchantment.farmersdelight.backstabbing.desc": "Zosilňuje poškodenie pri zasiahnutí cieľa zozadu.",
-  
   "itemGroup.farmersdelight": "Potešenie farmára",
-  
   "farmersdelight.container.recipe_book.cookable": "Zobrazujú sa variteľné",
   "farmersdelight.container.cooking_pot": "Hrniec",
   "farmersdelight.container.cooking_pot.served_on": "Podávané na: %s",
@@ -199,7 +178,6 @@
   "farmersdelight.container.cooking_pot.heated": "Vyhrievané",
   "farmersdelight.container.basket": "Košík",
   "farmersdelight.container.cabinet": "Kabinet",
-  
   "farmersdelight.tooltip.cooking_pot.empty": "Prázdné",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Obsahuje 1 porciu:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Obsahuje %s porcie:",
@@ -208,10 +186,8 @@
   "farmersdelight.tooltip.milk_bottle": "Odstrání 1 efekt",
   "farmersdelight.tooltip.hot_cocoa": "Odstrání 1 škodlivý efekt",
   "farmersdelight.tooltip.melon_juice": "Instatné doplnenie malého množstva zdravia",
-  
   "farmersdelight.advancement.root": "Potešenie farmára",
   "farmersdelight.advancement.root.desc": "Čaká na vás svet chutí!",
-  
   "farmersdelight.advancement.craft_knife": "Lovu zdar!",
   "farmersdelight.advancement.craft_knife.desc": "Vyrobte si nôž, aby ste mohli zbierať extra tovar z rastlín a zvierat",
   "farmersdelight.advancement.harvest_straw": "Chyť sa slamky",
@@ -226,7 +202,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "S nástrojom v ruke použite denko na rozdelenie ingrediencie",
   "farmersdelight.advancement.obtain_netherite_knife": "Príliš teplo...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Použi celú netheritovú tehličku na vylepšenie noža, alebo vypadni z kuchyne!",
-
   "farmersdelight.advancement.get_fd_seed": "Divoké rastliny",
   "farmersdelight.advancement.get_fd_seed.desc": "V prírode môžeš nájsť až štyri nové plodiny v rôznych klimatickýh podmienkach.... alebo možno niekde v truhlici.",
   "farmersdelight.advancement.plant_rice": "Namáčanie koreňov",
@@ -239,7 +214,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Ostrihajte úplne zrelú kolóniu húb. Aby ste ich mohli takto pestovať, budete potrebovať veľmi bohatú pôdu...",
   "farmersdelight.advancement.plant_all_crops": "Rotácia plodín",
   "farmersdelight.advancement.plant_all_crops.desc": "Pestujte každú rastlinu súvisiacu s potravinami, ktorú nájdete, ako je zelenina, ovocie, huby alebo korene!",
-  
   "farmersdelight.advancement.place_campfire": "Vatra horí",
   "farmersdelight.advancement.place_campfire.desc": "Položte ohnisko, aby ste uvarili nejaké jedlo",
   "farmersdelight.advancement.use_skillet": "Prenosné varenie",
@@ -256,7 +230,6 @@
   "farmersdelight.advancement.place_feast.desc": "Niektoré jedlá sú dostatočne veľké na to, aby sa dali položiť a zdieľať s priateľmi!",
   "farmersdelight.advancement.master_chef": "Šéfkuchár",
   "farmersdelight.advancement.master_chef.desc": "Jedzte chod z každého dostupného jedla!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Voda vrie",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Nôž reže",
   "farmersdelight.subtitles.stove.crackle": "Sporák praská",
@@ -267,17 +240,14 @@
   "farmersdelight.subtitles.tomato.pick": "Stonka pradajky je rozrezaná",
   "farmersdelight.subtitles.rotten_tomato.throw": "Jedováta paradajka letí",
   "farmersdelight.subtitles.rotten_tomato.hit": "Jedovatá paradajka sa rozpučila",
-  
   "farmersdelight.block.feast.use_container": "Potrebuješ %s aby si to zjedol.",
   "farmersdelight.block.rice.invalid_placement": "Táto plodina mimo plytkej vody dlho neprežije.",
   "farmersdelight.block.cutting_board.invalid_item": "Toto sa nedá rozrezať...",
   "farmersdelight.block.cutting_board.invalid_tool": "Možno s iným nástrojom...",
   "farmersdelight.block.skillet.invalid_item": "Toto sa nedá uvariť...",
   "farmersdelight.item.skillet.how_to_cook": "Použi svoju druhú ruku na držanie ingrediencií!",
-  
   "death.attack.farmersdelight.stove": "%1$s bol perfektne ugrilovaný!",
   "death.attack.farmersdelight.stove.player": "%1$s bol hodený na gril kuchárom %2$s",
-  
   "farmersdelight.jei.cooking": "Varenie",
   "farmersdelight.jei.cutting": "Denko",
   "farmersdelight.jei.chance": "%1$s%% šanca",
@@ -287,6 +257,7 @@
   "farmersdelight.jei.decomposition.accelerators": "Zrýchlené susednými aktivátormi (pozri nižšie)",
   "farmersdelight.jei.info.straw": "Suché rastlinné vlákno používané pri výrobe. Získané rezaním trávnatých plodín a rastlín nožom.",
   "farmersdelight.jei.info.knife": "Nože sú ľahké zbrane na blízko. Dokážu zbierať slamu z tráv a zaručujú nejaké veci zo zvierat.",
-  "farmersdelight.jei.info.ham": "Veľký kus mäsa z prasaťa alebo Hoglinovho stehna. Na rozsekanie budete potrebovať niečo ľahšie ako meč..."
-  }
-  
+  "farmersdelight.jei.info.ham": "Veľký kus mäsa z prasaťa alebo Hoglinovho stehna. Na rozsekanie budete potrebovať niečo ľahšie ako meč...",
+  "item.farmersdelight.brown_mushroom_colony": "Hríbová kolónia",
+  "item.farmersdelight.red_mushroom_colony": "Muchotrávková kolónia"
+}

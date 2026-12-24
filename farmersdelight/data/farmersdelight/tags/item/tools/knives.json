@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:tools/knives"
+    {
+      "id": "#c:tools/knives",
+      "required": false
+    }
   ]
 }

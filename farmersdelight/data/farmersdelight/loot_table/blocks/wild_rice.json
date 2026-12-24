@@ -4,11 +4,11 @@
       "condition": {
         "terms": [
           {
-            "block": "farmersdelight:wild_rice",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "farmersdelight:wild_rice",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": 1,
@@ -31,7 +31,7 @@
             {
               "condition": {
                 "predicate": {
-                  "tag": "c:shears"
+                  "items": "#c:shears"
                 },
                 "type": "minecraft:match_tool"
               },
@@ -55,11 +55,11 @@
       "condition": {
         "terms": [
           {
-            "block": "farmersdelight:wild_rice",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "farmersdelight:wild_rice",
+            "state": {
               "half": "upper"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": -1,
@@ -82,7 +82,7 @@
             {
               "condition": {
                 "predicate": {
-                  "tag": "c:shears"
+                  "items": "#c:shears"
                 },
                 "type": "minecraft:match_tool"
               },

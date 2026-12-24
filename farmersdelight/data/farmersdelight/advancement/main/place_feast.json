@@ -1,0 +1,75 @@
+{
+  "parent": "farmersdelight:main/eat_nourishing_food",
+  "criteria": {
+    "honey_glazed_ham": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:honey_glazed_ham_block"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "rice_roll_medley": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:rice_roll_medley_block"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "roast_chicken": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:roast_chicken_block"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "shepherds_pie": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:shepherds_pie_block"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "stuffed_pumpkin": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:stuffed_pumpkin_block"
+        }
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "farmersdelight.advancement.place_feast.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "farmersdelight:roast_chicken_block"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "farmersdelight.advancement.place_feast"
+    }
+  },
+  "requirements": [
+    [
+      "roast_chicken",
+      "stuffed_pumpkin",
+      "honey_glazed_ham",
+      "shepherds_pie",
+      "rice_roll_medley"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

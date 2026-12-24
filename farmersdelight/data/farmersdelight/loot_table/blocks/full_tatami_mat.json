@@ -7,11 +7,11 @@
       "entries": [
         {
           "condition": {
-            "block": "farmersdelight:full_tatami_mat",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "farmersdelight:full_tatami_mat",
+            "state": {
               "part": "head"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           "name": "farmersdelight:full_tatami_mat",
           "type": "minecraft:item"

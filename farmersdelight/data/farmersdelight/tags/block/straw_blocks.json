@@ -1,11 +1,32 @@
 {
   "values": [
-    "farmersdelight:rice_bag",
-    "farmersdelight:rope",
-    "farmersdelight:safety_net",
-    "farmersdelight:canvas_rug",
-    "farmersdelight:tatami",
-    "farmersdelight:full_tatami_mat",
-    "farmersdelight:half_tatami_mat"
+    {
+      "id": "farmersdelight:rice_bag",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rope",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:safety_net",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:canvas_rug",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tatami",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:full_tatami_mat",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:half_tatami_mat",
+      "required": false
+    }
   ]
 }

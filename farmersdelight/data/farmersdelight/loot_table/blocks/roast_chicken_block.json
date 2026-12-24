@@ -2,11 +2,11 @@
   "pools": [
     {
       "condition": {
-        "block": "farmersdelight:roast_chicken_block",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:roast_chicken_block",
+        "state": {
           "servings": "4"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -20,11 +20,11 @@
     {
       "condition": {
         "term": {
-          "block": "farmersdelight:roast_chicken_block",
-          "properties": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:roast_chicken_block",
+          "state": {
             "servings": "4"
-          },
-          "type": "minecraft:block_state_property"
+          }
         },
         "type": "minecraft:inverted"
       },
@@ -40,11 +40,11 @@
     {
       "condition": {
         "term": {
-          "block": "farmersdelight:roast_chicken_block",
-          "properties": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:roast_chicken_block",
+          "state": {
             "servings": "4"
-          },
-          "type": "minecraft:block_state_property"
+          }
         },
         "type": "minecraft:inverted"
       },

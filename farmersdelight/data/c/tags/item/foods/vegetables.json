@@ -1,9 +1,24 @@
 {
   "values": [
-    "#c:foods/vegetables/beetroots",
-    "#c:foods/vegetables/carrots",
-    "#c:foods/vegetables/onions",
-    "#c:foods/vegetables/potatoes",
-    "#c:foods/vegetables/tomatoes"
+    {
+      "id": "#c:foods/vegetables/beetroots",
+      "required": false
+    },
+    {
+      "id": "#c:foods/vegetables/carrots",
+      "required": false
+    },
+    {
+      "id": "#c:foods/vegetables/onions",
+      "required": false
+    },
+    {
+      "id": "#c:foods/vegetables/potatoes",
+      "required": false
+    },
+    {
+      "id": "#c:foods/vegetables/tomatoes",
+      "required": false
+    }
   ]
 }

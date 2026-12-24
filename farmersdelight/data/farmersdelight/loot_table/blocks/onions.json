@@ -17,11 +17,11 @@
     },
     {
       "condition": {
-        "block": "farmersdelight:onions",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:onions",
+        "state": {
           "age": "7"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

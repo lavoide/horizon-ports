@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:salad_ingredients/cabbage"
+    {
+      "id": "#c:salad_ingredients/cabbage",
+      "required": false
+    }
   ]
 }

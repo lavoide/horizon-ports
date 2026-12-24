@@ -1,5 +1,8 @@
 {
   "values": [
-    "#farmersdelight:tools/knives"
+    {
+      "id": "#farmersdelight:tools/knives",
+      "required": false
+    }
   ]
 }

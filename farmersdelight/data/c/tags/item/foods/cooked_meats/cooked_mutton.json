@@ -1,6 +1,9 @@
 {
   "values": [
     "minecraft:cooked_mutton",
-    "farmersdelight:cooked_mutton_chops"
+    {
+      "id": "farmersdelight:cooked_mutton_chops",
+      "required": false
+    }
   ]
 }

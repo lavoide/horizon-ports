@@ -7,7 +7,7 @@
             {
               "condition": {
                 "predicate": {
-                  "tag": "c:shears"
+                  "items": "#c:shears"
                 },
                 "type": "minecraft:match_tool"
               },

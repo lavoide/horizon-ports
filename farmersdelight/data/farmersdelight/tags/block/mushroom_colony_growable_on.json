@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:rich_soil"
+    {
+      "id": "farmersdelight:rich_soil",
+      "required": false
+    }
   ]
 }

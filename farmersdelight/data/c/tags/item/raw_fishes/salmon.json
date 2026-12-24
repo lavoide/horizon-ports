@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/raw_fishes/salmon"
+    {
+      "id": "#c:foods/raw_fishes/salmon",
+      "required": false
+    }
   ]
 }

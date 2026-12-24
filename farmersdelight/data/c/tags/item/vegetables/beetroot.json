@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/vegetables/beetroots"
+    {
+      "id": "#c:foods/vegetables/beetroots",
+      "required": false
+    }
   ]
 }

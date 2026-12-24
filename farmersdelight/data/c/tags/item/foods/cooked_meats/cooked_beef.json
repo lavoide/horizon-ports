@@ -1,6 +1,9 @@
 {
   "values": [
     "minecraft:cooked_beef",
-    "farmersdelight:beef_patty"
+    {
+      "id": "farmersdelight:beef_patty",
+      "required": false
+    }
   ]
 }

@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:straw_bale"
+    {
+      "id": "farmersdelight:straw_bale",
+      "required": false
+    }
   ]
 }

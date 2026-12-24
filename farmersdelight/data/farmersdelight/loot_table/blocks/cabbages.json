@@ -11,11 +11,11 @@
           "children": [
             {
               "condition": {
-                "block": "farmersdelight:cabbages",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:cabbages",
+                "state": {
                   "age": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "name": "farmersdelight:cabbage",
               "type": "minecraft:item"
@@ -33,11 +33,11 @@
     },
     {
       "condition": {
-        "block": "farmersdelight:cabbages",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:cabbages",
+        "state": {
           "age": "7"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

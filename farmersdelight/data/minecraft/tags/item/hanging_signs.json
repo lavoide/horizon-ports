@@ -1,5 +1,8 @@
 {
   "values": [
-    "#farmersdelight:hanging_canvas_signs"
+    {
+      "id": "#farmersdelight:hanging_canvas_signs",
+      "required": false
+    }
   ]
 }

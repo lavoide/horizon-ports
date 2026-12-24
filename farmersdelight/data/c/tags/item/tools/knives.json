@@ -1,9 +1,24 @@
 {
   "values": [
-    "farmersdelight:flint_knife",
-    "farmersdelight:iron_knife",
-    "farmersdelight:diamond_knife",
-    "farmersdelight:golden_knife",
-    "farmersdelight:netherite_knife"
+    {
+      "id": "farmersdelight:flint_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:iron_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:diamond_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:golden_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:netherite_knife",
+      "required": false
+    }
   ]
 }

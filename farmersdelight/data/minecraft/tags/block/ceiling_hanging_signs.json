@@ -1,21 +1,72 @@
 {
   "values": [
-    "farmersdelight:hanging_canvas_sign",
-    "farmersdelight:white_hanging_canvas_sign",
-    "farmersdelight:orange_hanging_canvas_sign",
-    "farmersdelight:magenta_hanging_canvas_sign",
-    "farmersdelight:light_blue_hanging_canvas_sign",
-    "farmersdelight:yellow_hanging_canvas_sign",
-    "farmersdelight:lime_hanging_canvas_sign",
-    "farmersdelight:pink_hanging_canvas_sign",
-    "farmersdelight:gray_hanging_canvas_sign",
-    "farmersdelight:light_gray_hanging_canvas_sign",
-    "farmersdelight:cyan_hanging_canvas_sign",
-    "farmersdelight:purple_hanging_canvas_sign",
-    "farmersdelight:blue_hanging_canvas_sign",
-    "farmersdelight:brown_hanging_canvas_sign",
-    "farmersdelight:green_hanging_canvas_sign",
-    "farmersdelight:red_hanging_canvas_sign",
-    "farmersdelight:black_hanging_canvas_sign"
+    {
+      "id": "farmersdelight:hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:white_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:orange_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:magenta_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:light_blue_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:yellow_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:lime_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pink_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:gray_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:light_gray_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cyan_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:purple_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:blue_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:brown_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:green_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:red_hanging_canvas_sign",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:black_hanging_canvas_sign",
+      "required": false
+    }
   ]
 }

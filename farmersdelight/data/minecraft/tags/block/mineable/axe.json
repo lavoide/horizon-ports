@@ -1,25 +1,88 @@
 {
   "values": [
-    "farmersdelight:basket",
-    "farmersdelight:cutting_board",
-    "farmersdelight:carrot_crate",
-    "farmersdelight:potato_crate",
-    "farmersdelight:beetroot_crate",
-    "farmersdelight:cabbage_crate",
-    "farmersdelight:tomato_crate",
-    "farmersdelight:onion_crate",
-    "farmersdelight:oak_cabinet",
-    "farmersdelight:birch_cabinet",
-    "farmersdelight:spruce_cabinet",
-    "farmersdelight:jungle_cabinet",
-    "farmersdelight:acacia_cabinet",
-    "farmersdelight:dark_oak_cabinet",
-    "farmersdelight:mangrove_cabinet",
-    "farmersdelight:cherry_cabinet",
-    "farmersdelight:bamboo_cabinet",
-    "farmersdelight:crimson_cabinet",
-    "farmersdelight:warped_cabinet",
-    "farmersdelight:sandy_shrub",
-    "farmersdelight:stuffed_pumpkin_block"
+    {
+      "id": "farmersdelight:basket",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cutting_board",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:carrot_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:potato_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beetroot_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion_crate",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:birch_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:spruce_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:jungle_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:acacia_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dark_oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mangrove_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cherry_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bamboo_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:crimson_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:warped_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sandy_shrub",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_pumpkin_block",
+      "required": false
+    }
   ]
 }

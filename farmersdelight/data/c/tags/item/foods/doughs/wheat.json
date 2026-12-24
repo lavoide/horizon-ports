@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:dough"
+    {
+      "id": "#c:dough",
+      "required": false
+    }
   ]
 }

@@ -34,7 +34,6 @@
   "block.farmersdelight.rice_bale": "Fardo de Arroz",
   "block.farmersdelight.rice_bag": "Saco de Arroz",
   "block.farmersdelight.straw_bale": "Fardo de Palha",
-
   "block.farmersdelight.canvas_sign": "Placa de lona",
   "block.farmersdelight.white_canvas_sign": "Placa de lona branca",
   "block.farmersdelight.orange_canvas_sign": "Placa de lona laranja",
@@ -52,7 +51,6 @@
   "block.farmersdelight.green_canvas_sign": "Placa de lona verde",
   "block.farmersdelight.red_canvas_sign": "Placa de lona vermelha",
   "block.farmersdelight.black_canvas_sign": "Placa de lona preta",
-
   "block.farmersdelight.canvas_wall_sign": "Placa de lona de parede",
   "block.farmersdelight.white_canvas_wall_sign": "Placa de lona branca de parede",
   "block.farmersdelight.orange_canvas_wall_sign": "Placa de lona laranja de parede",
@@ -70,25 +68,6 @@
   "block.farmersdelight.green_canvas_wall_sign": "Placa de lona verde de parede",
   "block.farmersdelight.red_canvas_wall_sign": "Placa de lona vermelha de parede",
   "block.farmersdelight.black_canvas_wall_sign": "Placa de lona preta de parede",
-
-  "block.farmersdelight.canvas_wall_sign": "Placa de lona de parede",
-  "block.farmersdelight.white_canvas_wall_sign": "Placa de lona branca de parede",
-  "block.farmersdelight.orange_canvas_wall_sign": "Placa de lona laranja de parede",
-  "block.farmersdelight.magenta_canvas_wall_sign": "Placa de lona magenta de parede",
-  "block.farmersdelight.light_blue_canvas_wall_sign": "Placa de lona azul-clara de parede",
-  "block.farmersdelight.yellow_canvas_wall_sign": "Placa de lona amarela de parede",
-  "block.farmersdelight.lime_canvas_wall_sign": "Placa de lona verde-limão de parede",
-  "block.farmersdelight.pink_canvas_wall_sign": "Placa de lona rosa de parede",
-  "block.farmersdelight.gray_canvas_wall_sign": "Placa de lona cinza de parede",
-  "block.farmersdelight.light_gray_canvas_wall_sign": "Placa de lona cinza-clara de parede",
-  "block.farmersdelight.cyan_canvas_wall_sign": "Placa de lona ciano de parede",
-  "block.farmersdelight.purple_canvas_wall_sign": "Placa de lona roxa de parede",
-  "block.farmersdelight.blue_canvas_wall_sign": "Placa de lona azul de parede",
-  "block.farmersdelight.brown_canvas_wall_sign": "Placa de lona marrom de parede",
-  "block.farmersdelight.green_canvas_wall_sign": "Placa de lona verde de parede",
-  "block.farmersdelight.red_canvas_wall_sign": "Placa de lona vermelha de parede",
-  "block.farmersdelight.black_canvas_wall_sign": "Placa de lona preta de parede",
-
   "block.farmersdelight.hanging_canvas_sign": "Placa suspensa de lona",
   "block.farmersdelight.white_hanging_canvas_sign": "Placa suspensa de lona branca",
   "block.farmersdelight.orange_hanging_canvas_sign": "Placa suspensa de lona laranja",
@@ -106,7 +85,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Placa suspensa de lona verde",
   "block.farmersdelight.red_hanging_canvas_sign": "Placa suspensa de lona vermelha",
   "block.farmersdelight.black_hanging_canvas_sign": "Placa suspensa de lona preta",
-
   "block.farmersdelight.wall_hanging_canvas_sign": "Placa suspensa de lona de parede",
   "block.farmersdelight.white_wall_hanging_canvas_sign": "Placa suspensa de lona branca de parede",
   "block.farmersdelight.orange_wall_hanging_canvas_sign": "Placa suspensa de lona laranja de parede",
@@ -124,9 +102,6 @@
   "block.farmersdelight.green_wall_hanging_canvas_sign": "Placa suspensa de lona verde de parede",
   "block.farmersdelight.red_wall_hanging_canvas_sign": "Placa suspensa de lona vermelha de parede",
   "block.farmersdelight.black_wall_hanging_canvas_sign": "Placa suspensa de lona preta de parede",
-
-  "block.farmersdelight.budding_tomatoes": "Broto de tomate",
-  "block.farmersdelight.tomatoes": "Cipó de tomates",
   "block.farmersdelight.budding_tomatoes": "Broto de Tomate",
   "block.farmersdelight.tomatoes": "Cipó de Tomate",
   "block.farmersdelight.cabbages": "Repolho",
@@ -135,7 +110,6 @@
   "block.farmersdelight.rice_panicles": "Plantio de Arroz",
   "block.farmersdelight.brown_mushroom_colony": "Colônia de Cogumelos Marrons",
   "block.farmersdelight.red_mushroom_colony": "Colônia de Cogumelos Vermelhos",
-
   "block.farmersdelight.sandy_shrub": "Arbusto Arenoso",
   "block.farmersdelight.wild_cabbages": "Couve Silvestre",
   "block.farmersdelight.wild_tomatoes": "Tomates Rasteiros",
@@ -144,11 +118,9 @@
   "block.farmersdelight.wild_potatoes": "Batata Silvestre",
   "block.farmersdelight.wild_beetroots": "Beterraba Marítima",
   "block.farmersdelight.wild_rice": "Arroz Silvestre",
-
   "block.farmersdelight.apple_pie": "Torta de Maçã",
   "block.farmersdelight.sweet_berry_cheesecake": "Cheesecake de Bagas Doces",
   "block.farmersdelight.chocolate_pie": "Torta de Chocolate",
-
   "item.farmersdelight.tomato": "Tomate",
   "item.farmersdelight.cabbage": "Repolho",
   "item.farmersdelight.onion": "Cebola",
@@ -157,11 +129,9 @@
   "item.farmersdelight.tomato_seeds": "Sementes de Tomate",
   "item.farmersdelight.rice_panicle": "Panícula de Arroz",
   "item.farmersdelight.rotten_tomato": "Tomate Podre",
-
   "item.farmersdelight.straw": "Palha",
   "item.farmersdelight.canvas": "Lona",
   "item.farmersdelight.tree_bark": "Casca de Árvore",
-
   "item.farmersdelight.tomato_sauce": "Molho de Tomate",
   "item.farmersdelight.milk_bottle": "Frasco de Leite",
   "item.farmersdelight.hot_cocoa": "Chocolate Quente",
@@ -186,7 +156,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Costeletas de Carneiro Assadas",
   "item.farmersdelight.ham": "Presunto",
   "item.farmersdelight.smoked_ham": "Presunto Defumado",
-
   "item.farmersdelight.pie_crust": "Crosta de Torta",
   "item.farmersdelight.cake_slice": "Fatia de Bolo",
   "item.farmersdelight.apple_pie_slice": "Fatia de Torta de Maçã",
@@ -197,15 +166,12 @@
   "item.farmersdelight.honey_cookie": "Biscoito de Mel",
   "item.farmersdelight.melon_popsicle": "Picolé de Melancia",
   "item.farmersdelight.glow_berry_custard": "Creme de Bagas Brilhantes",
-
   "item.farmersdelight.earthworm": "Minhoca",
-
   "item.farmersdelight.flint_knife": "Faca de Sílex",
   "item.farmersdelight.iron_knife": "Faca de Ferro",
   "item.farmersdelight.golden_knife": "Faca de Ouro",
   "item.farmersdelight.diamond_knife": "Faca de Diamante",
   "item.farmersdelight.netherite_knife": "Faca de Netherita",
-
   "item.farmersdelight.barbecue_stick": "Churrasco no Palito",
   "item.farmersdelight.egg_sandwich": "Pão com Ovo",
   "item.farmersdelight.chicken_sandwich": "Sanduíche de Frango",
@@ -219,7 +185,6 @@
   "item.farmersdelight.cod_roll": "Rolinho de Bacalhau",
   "item.farmersdelight.kelp_roll": "Rolo de Alga",
   "item.farmersdelight.kelp_roll_slice": "Corte de Rolo de Alga",
-
   "item.farmersdelight.cooked_rice": "Arroz Cozido",
   "item.farmersdelight.mixed_salad": "Salada Mista",
   "item.farmersdelight.nether_salad": "Salada do Nether",
@@ -232,7 +197,6 @@
   "item.farmersdelight.baked_cod_stew": "Bacalhoada",
   "item.farmersdelight.noodle_soup": "Sopa de Macarrão",
   "item.farmersdelight.bone_broth": "Caldo de Osso",
-
   "item.farmersdelight.bacon_and_eggs": "Bacon e Ovos",
   "item.farmersdelight.pasta_with_meatballs": "Macarrão com Almôndegas",
   "item.farmersdelight.pasta_with_mutton_chop": "Macarrão com Costeleta",
@@ -243,7 +207,6 @@
   "item.farmersdelight.squid_ink_pasta": "Macarrão de Tinta de Lula",
   "item.farmersdelight.grilled_salmon": "Salmão Grelhado",
   "item.farmersdelight.mushroom_rice": "Arroz com Cogumelos",
-
   "block.farmersdelight.roast_chicken_block": "Frango Recheado",
   "item.farmersdelight.roast_chicken": "Porção de Frango Recheado",
   "block.farmersdelight.stuffed_pumpkin_block": "Abóbora Recheada",
@@ -253,23 +216,16 @@
   "block.farmersdelight.shepherds_pie_block": "Escondidinho de Cordeiro",
   "item.farmersdelight.shepherds_pie": "Porção de Escondidinho de Cordeiro",
   "block.farmersdelight.rice_roll_medley_block": "Seleção de Rolinhos de Arroz",
-
   "item.farmersdelight.dog_food": "Ração para Cães",
   "item.farmersdelight.horse_feed": "Alimento para Cavalos",
-
   "entity.farmersdelight.rotten_tomato": "Tomate Pdre",
-
   "effect.farmersdelight.nourishment": "Nutrição",
   "effect.farmersdelight.comfort": "Conforto",
-
   "effect.farmersdelight.nourishment.description": "Previne perda de fome, exceto quando puder curar-se com saturação.",
   "effect.farmersdelight.comfort.description": "Concede regeneração natural, não importa o quão faminto você estiver.",
-
   "enchantment.farmersdelight.backstabbing": "Punhalada nas costas",
   "enchantment.farmersdelight.backstabbing.desc": "Amplifica o dano ao atingir um alvo pelas costas.",
-
   "itemGroup.farmersdelight": "Delícias da Fazenda",
-
   "farmersdelight.container.recipe_book.cookable": "Cozinháveis",
   "farmersdelight.container.cooking_pot": "Panela",
   "farmersdelight.container.cooking_pot.served_on": "Servido em: %s",
@@ -277,7 +233,6 @@
   "farmersdelight.container.cooking_pot.heated": "Aquecida",
   "farmersdelight.container.basket": "Cesto",
   "farmersdelight.container.cabinet": "Armário",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Vazia",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Contém 1 porção de:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Contém %s porções de:",
@@ -286,10 +241,8 @@
   "farmersdelight.tooltip.milk_bottle": "Remove 1 efeito",
   "farmersdelight.tooltip.hot_cocoa": "Remove 1 efeito nocivo",
   "farmersdelight.tooltip.melon_juice": "Cura instantânea leve",
-
   "farmersdelight.advancement.root": "Delícias da Fazenda",
   "farmersdelight.advancement.root.desc": "Um mundo de sabor te espera!",
-
   "farmersdelight.advancement.craft_knife": "Caçar e colher",
   "farmersdelight.advancement.craft_knife.desc": "Crie uma Faca para pilhar mais matéria-prima de plantas e animais",
   "farmersdelight.advancement.harvest_straw": "Dando uma palhinha",
@@ -304,7 +257,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Com uma ferramenta em mãos, use uma tábua de corte para desconstruir um item",
   "farmersdelight.advancement.obtain_netherite_knife": "Se você não aguenta o calor...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Gaste uma barra inteira de Netherita para aprimorar sua faca! Ou saia da cozinha.",
-
   "farmersdelight.advancement.get_fd_seed": "Hortas da natureza",
   "farmersdelight.advancement.get_fd_seed.desc": "Quatro hortas novas podem ser encontradas na natureza, em vários climas... ou guardadas em um baú por aí.",
   "farmersdelight.advancement.plant_rice": "Molhando suas raízes",
@@ -317,7 +269,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Tesoure uma colônia madura de cogumelos. Para crescer uma assim, precisará de um solo bem rico...",
   "farmersdelight.advancement.plant_all_crops": "Rotação de culturas",
   "farmersdelight.advancement.plant_all_crops.desc": "Cultive todas as plantas comestíveis que achar, como vegetais, frutas, fungos e raízes!",
-
   "farmersdelight.advancement.place_campfire": "Bonfire Lit",
   "farmersdelight.advancement.place_campfire.desc": "Acenda uma Fogueira para cozinhar algumas comidas",
   "farmersdelight.advancement.use_skillet": "Cozinha portátil",
@@ -334,7 +285,6 @@
   "farmersdelight.advancement.place_feast.desc": "Certas refeições são grandes o suficiente para serem colocadas e dividas com amigos!",
   "farmersdelight.advancement.master_chef": "Mestre-cuca",
   "farmersdelight.advancement.master_chef.desc": "Coma uma porção de cada refeição disponível!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Panela fervendo",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Faca cortando",
   "farmersdelight.subtitles.stove.crackle": "Fogão crepitando",
@@ -345,7 +295,6 @@
   "farmersdelight.subtitles.tomato.pick": "Tomates colhidos",
   "farmersdelight.subtitles.rotten_tomato.throw": "Tomate podre lançado",
   "farmersdelight.subtitles.rotten_tomato.hit": "Tomate podre estoura",
-
   "farmersdelight.block.feast.use_container": "Você precisa de uma %s para comer isto.",
   "farmersdelight.block.rice.invalid_placement": "Esta planta não crescerá bem fora de água rasa.",
   "farmersdelight.block.cutting_board.invalid_item": "Isto não parece cortável...",
@@ -354,10 +303,8 @@
   "farmersdelight.block.skillet.underwater": "Não dá para cozinhar dentro d'água...",
   "farmersdelight.item.skillet.how_to_cook": "Use sua outra mão para segurar ingredientes!",
   "farmersdelight.item.skillet.underwater": "Não dá para cozinhar embaixo d'água...",
-
   "death.attack.farmersdelight.stove": "%1$s foi grelhado à perfeição",
   "death.attack.farmersdelight.stove.player": "%1$s foi jogado na grelha por Chef %2$s",
-
   "farmersdelight.jei.cooking": "Panela",
   "farmersdelight.jei.cutting": "Tábua de corte",
   "farmersdelight.jei.chance": "%1$s%% de chance",
@@ -365,7 +312,6 @@
   "farmersdelight.jei.decomposition.light": "Acelerado pela luz do sol",
   "farmersdelight.jei.decomposition.fluid": "Acelerado por água ao redor",
   "farmersdelight.jei.decomposition.accelerators": "Acelerado por ativadores ao redor (veja abaixo)",
-
   "farmersdelight.jei.info.dough": "Trigo pode ser convertido em massa usando um balde de água. Não se preocupe, a água do balde não será consumida!",
   "farmersdelight.jei.info.straw": "Uma fibra vegetal usada em criação. Obtida ao cortar plantas e hortas gramíneas com uma Faca.",
   "farmersdelight.jei.info.knife": "Uma arma leve, com ataques rápidos e dano mediano.\n\nElas podem colher Palha de plantas gramíneas, ou garantir itens secundários de animais.",
@@ -376,5 +322,7 @@
   "farmersdelight.jei.info.wild_onions": "Cebolas costumam ser encontradas como plantas silvestres em climas temperados, como planícies e florestas.",
   "farmersdelight.jei.info.wild_potatoes": "Batatas costumam ser encontradas como plantas silvestres em climas frios, como montanhas e taigas.",
   "farmersdelight.jei.info.wild_tomatoes": "Tomates costumam ser encontrados como plantas silvestres em climas áridos, como savanas e desertos.",
-  "farmersdelight.jei.info.wild_rice": "Arroz costuma ser encontrado como uma planta silvestre nas lagoas de climas úmidos, como pântanos e selvas."
+  "farmersdelight.jei.info.wild_rice": "Arroz costuma ser encontrado como uma planta silvestre nas lagoas de climas úmidos, como pântanos e selvas.",
+  "item.farmersdelight.brown_mushroom_colony": "Colônia de Cogumelos Marrons",
+  "item.farmersdelight.red_mushroom_colony": "Colônia de Cogumelos Vermelhos"
 }

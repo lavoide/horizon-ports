@@ -2,11 +2,11 @@
   "pools": [
     {
       "condition": {
-        "block": "farmersdelight:rice_roll_medley_block",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:rice_roll_medley_block",
+        "state": {
           "servings": "8"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -20,11 +20,11 @@
     {
       "condition": {
         "term": {
-          "block": "farmersdelight:rice_roll_medley_block",
-          "properties": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:rice_roll_medley_block",
+          "state": {
             "servings": "8"
-          },
-          "type": "minecraft:block_state_property"
+          }
         },
         "type": "minecraft:inverted"
       },

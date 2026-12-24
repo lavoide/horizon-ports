@@ -1,9 +1,21 @@
 {
   "values": [
-    "farmersdelight:budding_tomatoes",
-    "farmersdelight:cabbages",
-    "farmersdelight:onions",
-    "farmersdelight:tomatoes",
+    {
+      "id": "farmersdelight:budding_tomatoes",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbages",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onions",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomatoes",
+      "required": false
+    },
     "minecraft:beetroots",
     "minecraft:carrots",
     "minecraft:potatoes",

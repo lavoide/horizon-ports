@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:rope"
+    {
+      "id": "farmersdelight:rope",
+      "required": false
+    }
   ]
 }

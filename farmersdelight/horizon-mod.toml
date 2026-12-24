@@ -5,10 +5,12 @@
 # src/fd.rs holds the rules (the machines' block entities, ticks, slots, drawing and screens; the
 # blocks' right clicks; seeds, rope and tilling; the crops' and soils' random ticks, bone meal,
 # survival and placement; the foods' effects), and src/lib.rs reaches them through the mod API only
-# (parts and hooks; no game module or mixin since 0.5.0). It also serves the delight add-ons' blocks.
+# (parts and hooks; no game module or mixin since 0.5.0). It also serves the delight add-ons' blocks
+# (Nature's Delight's cabinets, shiitake colony and manakish since 0.5.2) and runs Farmer's Delight's loot
+# modifiers (straw and scavenging with a knife, its chest loot; 0.5.2).
 id = "farmersdelight"
 name = "Farmer's Delight"
-version = "0.5.1"
+version = "0.5.4"
 description = "Cooking, farming and food: stoves, cooking pots, skillets, cutting boards, crops and meals (Farmer's Delight 2.4.1 by vectorwing, MehVahdJukaar, MerchantPug)"
 authors = ["vectorwing", "MehVahdJukaar", "MerchantPug"]
 api = "0.2"
@@ -16,6 +18,6 @@ side = "both"
 capabilities = ["registries"]
 
 [native]
-game = "26.3"
-horizon = "dd67b76ff23e28c6d8e21859df600d31572f81a0"
-mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

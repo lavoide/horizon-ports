@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/breads/wheat"
+    {
+      "id": "#c:foods/breads/wheat",
+      "required": false
+    }
   ]
 }

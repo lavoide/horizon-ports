@@ -6,12 +6,7 @@
       },
       "entries": [
         {
-          "modifier": [
-            {
-              "source": "block_entity",
-              "type": "farmersdelight:copy_skillet"
-            }
-          ],
+          "modifier": [],
           "name": "farmersdelight:skillet",
           "type": "minecraft:item"
         }

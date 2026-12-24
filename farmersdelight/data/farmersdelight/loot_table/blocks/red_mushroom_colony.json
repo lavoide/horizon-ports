@@ -11,11 +11,11 @@
           "children": [
             {
               "condition": {
-                "block": "farmersdelight:red_mushroom_colony",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:red_mushroom_colony",
+                "state": {
                   "age": "0"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -28,11 +28,11 @@
             },
             {
               "condition": {
-                "block": "farmersdelight:red_mushroom_colony",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:red_mushroom_colony",
+                "state": {
                   "age": "1"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -45,11 +45,11 @@
             },
             {
               "condition": {
-                "block": "farmersdelight:red_mushroom_colony",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:red_mushroom_colony",
+                "state": {
                   "age": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -64,16 +64,16 @@
               "condition": {
                 "terms": [
                   {
-                    "block": "farmersdelight:red_mushroom_colony",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "farmersdelight:red_mushroom_colony",
+                    "state": {
                       "age": "3"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   {
                     "term": {
                       "predicate": {
-                        "tag": "c:shears"
+                        "items": "#c:shears"
                       },
                       "type": "minecraft:match_tool"
                     },
@@ -95,15 +95,15 @@
               "condition": {
                 "terms": [
                   {
-                    "block": "farmersdelight:red_mushroom_colony",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "farmersdelight:red_mushroom_colony",
+                    "state": {
                       "age": "3"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   {
                     "predicate": {
-                      "tag": "c:shears"
+                      "items": "#c:shears"
                     },
                     "type": "minecraft:match_tool"
                   }

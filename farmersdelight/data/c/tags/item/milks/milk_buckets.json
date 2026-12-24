@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:milk_buckets"
+    {
+      "id": "#c:milk_buckets",
+      "required": false
+    }
   ]
 }

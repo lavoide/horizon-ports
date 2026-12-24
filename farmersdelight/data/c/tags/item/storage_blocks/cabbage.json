@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:cabbage_crate"
+    {
+      "id": "farmersdelight:cabbage_crate",
+      "required": false
+    }
   ]
 }

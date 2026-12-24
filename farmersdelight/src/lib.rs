@@ -1,8 +1,8 @@
 //! farmersdelight: Farmer's Delight 2.4.1+refabricated (vectorwing, MehVahdJukaar, MerchantPug;
 //! MIT). One package: data/ and assets/ are the content mod mods/farmersdelight
 //! (tools/farmersdelight_port.py, block shapes fixed by tools/next_content_fix.py), and the rules
-//! are src/fd.rs. It also serves the delight add-ons' blocks (Ocean's, End's, Nether's and
-//! Expanded Delight), as before.
+//! are src/fd.rs. It also serves the delight add-ons' blocks (Ocean's, End's, Nether's,
+//! Expanded and, since 0.5.2, Nature's Delight), as before.
 //!
 //! Mod API only since 0.5.0 (SDK dd67b76): no game module, no mixin. Until 0.4.x the rules were a
 //! game module reached by 21 mixins; on dd67b76 the launcher can't compile mixins on most of those
@@ -67,6 +67,11 @@ fn types() -> Vec<(&'static str, Vec<String>, &'static str)> {
         ("basket", fd(&["basket"]), "farmersdelight"),
         ("cabinet", cabinets, "farmersdelight"),
         ("juicer", vec!["expandeddelight:juicer".into()], "expandeddelight"),
+        (
+            "natures_delight_cabinet",
+            fd::ND_WOODS.iter().map(|w| format!("natures_delight:{w}_cabinet")).collect(),
+            "natures_delight",
+        ),
         (
             "furnace",
             vec![
@@ -222,6 +227,7 @@ impl Hooks for Mod {
                     .iter()
                     .any(|p| p.namespaces().any(|n| n == ns))
         };
+        ND_LOADED.store(has("natures_delight"), std::sync::atomic::Ordering::Relaxed);
         for kind in RECIPE_TYPES {
             r.register_recipe_type(kind);
             r.register_raw_recipe_serializer(kind, kind);
@@ -340,10 +346,69 @@ impl Hooks for Mod {
     }
 }
 
+/// Whether Nature's Delight is in the game (set at registration, read when the loot tables load).
+static ND_LOADED: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+
+/// Farmer's Delight's own loot modifiers: the add_item tables tools/farmersdelight_port.py writes under
+/// `inject/` (straw with a knife, the knife's scavenging) and the add_loot_table chests (the fd_* tables).
+fn fd_loot(id: &str) -> Option<String> {
+    const BLOCKS: [&str; 5] = [
+        "minecraft:blocks/short_grass",
+        "minecraft:blocks/tall_grass",
+        "minecraft:blocks/wheat",
+        "farmersdelight:blocks/rice_panicles",
+        "farmersdelight:blocks/sandy_shrub",
+    ];
+    const ENTITIES: [&str; 14] = [
+        "cave_spider", "chicken", "cow", "donkey", "hoglin", "horse", "llama", "mooshroom", "mule", "pig", "rabbit",
+        "shulker", "spider", "trader_llama",
+    ];
+    const CHESTS: [&str; 14] = [
+        "abandoned_mineshaft", "bastion_hoglin_stable", "bastion_treasure", "end_city_treasure", "pillager_outpost",
+        "ruined_portal", "shipwreck_supply", "simple_dungeon", "village/village_butcher", "village/village_desert_house",
+        "village/village_plains_house", "village/village_savanna_house", "village/village_snowy_house",
+        "village/village_taiga_house",
+    ];
+    if BLOCKS.contains(&id) {
+        let (ns, path) = id.split_once(':')?;
+        let name = path.strip_prefix("blocks/")?;
+        return Some(if ns == "minecraft" { format!("farmersdelight:inject/blocks/{name}") } else { format!("farmersdelight:inject/blocks/{ns}/{name}") });
+    }
+    if let Some(e) = id.strip_prefix("minecraft:entities/").filter(|e| ENTITIES.contains(e)) {
+        return Some(format!("farmersdelight:inject/entities/{e}"));
+    }
+    let c = id.strip_prefix("minecraft:chests/").filter(|c| CHESTS.contains(c))?;
+    Some(format!("farmersdelight:chests/fd_{}", c.rsplit('/').next()?))
+}
+
+/// Nature's Delight's loot modifiers: straw from Nature's Spirit's grasses with a knife, its chest tables in Nature's
+/// Spirit's village chests.
+fn nd_loot(id: &str) -> Option<String> {
+    const GRASSES: [&str; 10] = [
+        "beach_grass", "frigid_grass", "melic_grass", "oat_grass", "scorched_grass", "tall_beach_grass",
+        "tall_frigid_grass", "tall_melic_grass", "tall_oat_grass", "tall_scorched_grass",
+    ];
+    if let Some(g) = id.strip_prefix("natures_spirit:blocks/").filter(|g| GRASSES.contains(g)) {
+        return Some(format!("natures_delight:inject/blocks/{g}"));
+    }
+    match id {
+        "natures_spirit:chests/village/village_coconut" => Some("natures_delight:chests/ns_village_coconut".into()),
+        "natures_spirit:chests/village/village_adobe_house" => Some("natures_delight:chests/ns_village_adobe_house".into()),
+        _ => None,
+    }
+}
+
 /// The add-ons' loot injections (Fabric LootTableEvents.MODIFY / REPLACE, Forge loot modifiers): a
 /// pool drawing the add-on's table, added to the vanilla table it extends. A missing add-on's table
 /// draws nothing.
 fn addon_loot(id: &str, table: &mut mod_api::serde_json::Value) {
+    let mut extra: Vec<String> = fd_loot(id).into_iter().chain(nd_loot(id)).collect();
+    // Nature's Delight's own desert turnip block table (it makes the block from 4 turnips, not 9).
+    if id == "natures_spirit:blocks/desert_turnip_block" && ND_LOADED.load(std::sync::atomic::Ordering::Relaxed) {
+        *table = json!({"type": "minecraft:block", "random_sequence": id, "pools": [
+            {"rolls": 1, "entries": [{"type": "minecraft:loot_table", "value": "natures_delight:replace/blocks/desert_turnip_block"}]}]});
+        return;
+    }
     let refs: &[&str] = match id {
         // OceansDelight.registerLootTable
         "minecraft:entities/squid" => &["oceansdelight:inject/entities/squid"],
@@ -375,7 +440,8 @@ fn addon_loot(id: &str, table: &mut mod_api::serde_json::Value) {
         "minecraft:entities/hoglin" => {
             *table = json!({"type": "minecraft:entity", "pools": [
                 {"rolls": 1, "entries": [{"type": "minecraft:loot_table", "value": "nethersdelight:replace/entities/hoglin"}]}]});
-            return;
+            // Farmer's Delight's knife scavenging (ham) still applies (Forge's global modifiers run after).
+            &[]
         }
         // NDCommonSetup: propelpearls in every bartering pool, weight 20.
         "minecraft:gameplay/piglin_bartering" => {
@@ -388,11 +454,15 @@ fn addon_loot(id: &str, table: &mut mod_api::serde_json::Value) {
             }
             return;
         }
-        _ => return,
+        _ => &[],
     };
+    extra.extend(refs.iter().map(|r| r.to_string()));
+    if extra.is_empty() {
+        return;
+    }
     let Some(t) = table.as_object_mut() else { return };
     let Some(pools) = t.entry("pools").or_insert_with(|| json!([])).as_array_mut() else { return };
-    for r in refs {
+    for r in extra {
         pools.push(json!({"rolls": 1, "entries": [{"type": "minecraft:loot_table", "value": r}]}));
     }
 }

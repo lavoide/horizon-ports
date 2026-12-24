@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "Күріш бамасы",
   "block.farmersdelight.rice_bag": "Күріш қабы",
   "block.farmersdelight.straw_bale": "Сабан бумасы",
-
   "block.farmersdelight.canvas_sign": "Кенеп маңдайша",
   "block.farmersdelight.white_canvas_sign": "Ақ кенеп маңдайша",
   "block.farmersdelight.orange_canvas_sign": "Сарғыш кенеп маңдайша",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "Жасыл кенеп маңдайша",
   "block.farmersdelight.red_canvas_sign": "Қызыл кенеп маңдайша",
   "block.farmersdelight.black_canvas_sign": "Қара кенеп маңдайша",
-
   "block.farmersdelight.hanging_canvas_sign": "Аспалы кенеп маңдайша",
   "block.farmersdelight.white_hanging_canvas_sign": "Ақ аспалы кенеп маңдайша",
   "block.farmersdelight.orange_hanging_canvas_sign": "Сарғыш аспалы кенеп маңдайша",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Жасыл аспалы кенеп маңдайша",
   "block.farmersdelight.red_hanging_canvas_sign": "Қызыл аспалы кенеп маңдайша",
   "block.farmersdelight.black_hanging_canvas_sign": "Қара аспалы кенеп маңдайша",
-
   "block.farmersdelight.budding_tomatoes": "Бүршіктеген қызанақ өсімдігі",
   "block.farmersdelight.tomatoes": "Қызанақ өсімдігі",
   "block.farmersdelight.cabbages": "Орамжапырақ",
@@ -78,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "Күріш масағы",
   "block.farmersdelight.brown_mushroom_colony": "Қоңыр саңырауқұлақ колониясы",
   "block.farmersdelight.red_mushroom_colony": "Қызыл саңырауқұлақ колониясы",
-
   "block.farmersdelight.sandy_shrub": "Құмды бұта",
   "block.farmersdelight.wild_cabbages": "Жабайы қырыққабат",
   "block.farmersdelight.wild_tomatoes": "Қызанақ бұтасы",
@@ -87,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "Жабайы картоп",
   "block.farmersdelight.wild_beetroots": "Теңіз қызылшасы",
   "block.farmersdelight.wild_rice": "Жабайы күріш",
-
   "block.farmersdelight.apple_pie": "Алма қаусырмасы",
   "block.farmersdelight.sweet_berry_cheesecake": "Тәтті жидек чизкейгі",
   "block.farmersdelight.chocolate_pie": "Шоколад қаусырмасы",
-
   "item.farmersdelight.tomato": "Қызанақ",
   "item.farmersdelight.cabbage": "Қырыққабат",
   "item.farmersdelight.onion": "Пияз",
@@ -100,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "Қызанақ дәні",
   "item.farmersdelight.rice_panicle": "Күріш масағы",
   "item.farmersdelight.rotten_tomato": "Шіріген қызанақ",
-
   "item.farmersdelight.straw": "Сабан",
   "item.farmersdelight.canvas": "Кенеп",
   "item.farmersdelight.tree_bark": "Ағаш қабығы",
-
   "item.farmersdelight.tomato_sauce": "Қызанақ тұздығы",
   "item.farmersdelight.fried_egg": "Қуырылған жұмыртқа",
   "item.farmersdelight.milk_bottle": "Сүт бөтелкесі",
@@ -129,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Піскен қой еті сүбесі",
   "item.farmersdelight.ham": "Шошқа жамбас еті",
   "item.farmersdelight.smoked_ham": "Сүрленген шошқа еті",
-
   "item.farmersdelight.pie_crust": "Қаусырма қамыры",
   "item.farmersdelight.cake_slice": "Торт тілімі",
   "item.farmersdelight.apple_pie_slice": "Алма қаусырма тілімі",
@@ -140,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "Бал піспенаны",
   "item.farmersdelight.melon_popsicle": "Қауын мұз кәмпиті",
   "item.farmersdelight.glow_berry_custard": "Жарқырауық жидек балқаймағы",
-
   "item.farmersdelight.earthworm": "Шылаушын",
-
   "item.farmersdelight.flint_knife": "Шақпақтас пышақ",
   "item.farmersdelight.iron_knife": "Темір пышақ",
   "item.farmersdelight.golden_knife": "Алтын пышақ",
   "item.farmersdelight.diamond_knife": "Алмас пышақ",
   "item.farmersdelight.netherite_knife": "Незерит пышақ",
-
   "item.farmersdelight.barbecue_stick": "Кәуап",
   "item.farmersdelight.egg_sandwich": "Жұмыртқалы сэндвич",
   "item.farmersdelight.chicken_sandwich": "Тауық сэндвич",
@@ -162,7 +150,6 @@
   "item.farmersdelight.cod_roll": "Сетінек орамасы",
   "item.farmersdelight.kelp_roll": "Ламинария орамасы",
   "item.farmersdelight.kelp_roll_slice": "Ламинария орама тілімі",
-
   "item.farmersdelight.cooked_rice": "Піскен күріш",
   "item.farmersdelight.mixed_salad": "Аралас салат",
   "item.farmersdelight.nether_salad": "Незер салаты",
@@ -175,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "Піскен албырт бұқтырмасы",
   "item.farmersdelight.noodle_soup": "Кеспе сорпа",
   "item.farmersdelight.bone_broth": "Сүйек сорпа",
-
   "item.farmersdelight.bacon_and_eggs": "Бекон мен жұмыртқа",
   "item.farmersdelight.pasta_with_meatballs": "Сиыр етімен кеспе",
   "item.farmersdelight.pasta_with_mutton_chop": "Қой етімен кеспе",
@@ -186,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "Кальмар сиясымен кеспе",
   "item.farmersdelight.grilled_salmon": "Қуырылған албырт",
   "item.farmersdelight.mushroom_rice": "Саңырауқұлақты күріш",
-
   "block.farmersdelight.roast_chicken_block": "Қуырылған тауық",
   "item.farmersdelight.roast_chicken": "Қуырылған тауық табағы",
   "block.farmersdelight.stuffed_pumpkin_block": "Асқабақ пісірмесі",
@@ -196,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "Ет қаусырмасы",
   "item.farmersdelight.shepherds_pie": "Ет қаусырма табағы",
   "block.farmersdelight.rice_roll_medley_block": "Түрлі күріш орамалары",
-
   "item.farmersdelight.dog_food": "Ит тамағы",
   "item.farmersdelight.horse_feed": "Жылқы жемі",
-
   "entity.farmersdelight.rotten_tomato": "Шіріген қызанақ",
-
   "effect.farmersdelight.nourishment": "Нәрлену",
   "effect.farmersdelight.comfort": "Жайлылық",
-
   "effect.farmersdelight.nourishment.description": "Зақымды емдеу кезі болмаса, ұзақ уақыт бойы қарның ашпайды.",
   "effect.farmersdelight.comfort.description": "Қаншалықты аш болсаң да, үнемі емделе аласың.",
-
   "enchantment.farmersdelight.backstabbing": "Сатқындық",
   "enchantment.farmersdelight.backstabbing.desc": "Мақсатты артынан шапқанда зақымды күшейтеді.",
-
   "itemGroup.farmersdelight": "Фермердің қуанышы",
-
   "farmersdelight.container.recipe_book.cookable": "Пісіруге қолжетімді",
   "farmersdelight.container.cooking_pot": "Қазан",
   "farmersdelight.container.cooking_pot.served_on": "Ыдыста: %s",
@@ -220,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "Қыздырылған",
   "farmersdelight.container.basket": "Себет",
   "farmersdelight.container.cabinet": "acaдал",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Бос",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Ішінде мынаның 1 порциясы бар:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Ішінде мынаның %s порциясы бар:",
@@ -229,10 +206,8 @@
   "farmersdelight.tooltip.milk_bottle": "1 әсерді тазартады",
   "farmersdelight.tooltip.hot_cocoa": "1 зиянды әсерді тазартады",
   "farmersdelight.tooltip.melon_juice": "Лезде кішкене емдейді",
-
   "farmersdelight.advancement.root": "Фермердің қуанышы",
   "farmersdelight.advancement.root.desc": "Дәм мен тұз әлемі сені күтіп тұр!",
-
   "farmersdelight.advancement.craft_knife": "Аңшылық пен терушілік",
   "farmersdelight.advancement.craft_knife.desc": "Өсімдіктер мен жануарлардан қосымша өнім алу үшін пышақ жаса",
   "farmersdelight.advancement.harvest_straw": "Сабанды жинау",
@@ -247,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Қолыңа құрал ұстап, заттарды турау үшін тақтайшаны қолдан",
   "farmersdelight.advancement.obtain_netherite_knife": "Ыстыққа шыдай алмасаң...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Пышақты жаңарту үшін бүтін незерит құймасын жұмса! Әйтпесе асүйді босат",
-
   "farmersdelight.advancement.get_fd_seed": "Жабайы дақылдар",
   "farmersdelight.advancement.get_fd_seed.desc": "Төрт жаңа дақылды жабайы ортада, түрлі климат аймақтарында табуға болады... не болмаса қайдағы бір сандықта табылып қалар",
   "farmersdelight.advancement.plant_rice": "Тамырыңды малтып",
@@ -260,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Саңырауқұлақтарды өте құнарлы топыраққа отырғызып, колония пайда болғанша күтіп, содан соң оны қырқып ал",
   "farmersdelight.advancement.plant_all_crops": "Бағбан",
   "farmersdelight.advancement.plant_all_crops.desc": "Көкөністер, жемістер, саңырауқұлақтар немесе тамырлар сияқты табылған барлық өсімдіктерді өсіріп көр!",
-
   "farmersdelight.advancement.place_campfire": "Шоқ жағу",
   "farmersdelight.advancement.place_campfire.desc": "Тамақ пісіру үшін ошақ қолдан",
   "farmersdelight.advancement.use_skillet": "Таза ауадағы тамақ",
@@ -277,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "Кейбір тағамдар соншалықты үлкен, оларды орналасту арқылы достармен бөлісе аласың!",
   "farmersdelight.advancement.master_chef": "Бармағынан бал тамған",
   "farmersdelight.advancement.master_chef.desc": "Барлық тағамның әрқайсысын жасап, дәмін татып көр бір!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Қазан қайнап жатыр",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Пышақ кесті",
   "farmersdelight.subtitles.stove.crackle": "Пеш шытырлады",
@@ -288,7 +260,6 @@
   "farmersdelight.subtitles.tomato.pick": "Қызанақ езілді",
   "farmersdelight.subtitles.rotten_tomato.throw": "Шіріген қызанақ ұшты",
   "farmersdelight.subtitles.rotten_tomato.hit": "Шіріген қызанақ шашырады",
-
   "farmersdelight.block.feast.use_container": "Мұны жеу үшін саған %s қажет.",
   "farmersdelight.block.rice.invalid_placement": "Бұл егін таяз судың сыртында басқа жерде өспейді.",
   "farmersdelight.block.cutting_board.invalid_item": "Мұны кесуге болмайтын сияқты...",
@@ -297,10 +268,8 @@
   "farmersdelight.block.skillet.underwater": "Су астында қалай пісірмекшісің?...",
   "farmersdelight.item.skillet.how_to_cook": "Екінші қолыңа ингредиенттерді ұста!",
   "farmersdelight.item.skillet.underwater": "Су астында пісіре алмайсың...",
-
   "death.attack.farmersdelight.stove": "%1$s қуырылып қалды",
   "death.attack.farmersdelight.stove.player": "Бас аспаз %2$s, %1$s -ды қуырып тастады",
-
   "farmersdelight.jei.cooking": "Пісіру",
   "farmersdelight.jei.cutting": "Турау",
   "farmersdelight.jei.chance": "Ықтималдылығы %1$s%%",
@@ -308,7 +277,6 @@
   "farmersdelight.jei.decomposition.light": "Күн сәулесі жеделдетеді",
   "farmersdelight.jei.decomposition.fluid": "Жанындағы су жеделдетеді",
   "farmersdelight.jei.decomposition.accelerators": "Белсендіргіш қолдану жеделдетеді (төменде қара)",
-
   "farmersdelight.jei.info.dough": "Бидайды су шелегімен қосып қамыр жасай аласың. Алаңдама, шелектегі су таусылмайды!",
   "farmersdelight.jei.info.straw": "Жасауда қолданылатын құрғақ өсімдік талшығы. Шөп дақылдар мен өсімдіктерден пышақпен кесу арқылы алынады.",
   "farmersdelight.jei.info.knife": "Жеңіл жақын шайқас қаруы, жылдам соққы береді және аз зақым келтіреді.\n\nПышақ шөптен сабан жинай алады және жануарлардан қосымша өнім түсуін кепілдейді.",
@@ -320,11 +288,9 @@
   "farmersdelight.jei.info.wild_potatoes": "Картопты суық жерлерде, мысалы таулар мен тайгада жабайы өсімдік түрінде жиі табуға болады.",
   "farmersdelight.jei.info.wild_tomatoes": "Қызанақты құрғақ жерлерде, мысалы шөлдер мен саваннада жабайы өсімдік түрінде жиі табуға болады.",
   "farmersdelight.jei.info.wild_rice": "Күрішті ылғалғы жерлердегі тоғанда, мысалы батпақтар мен джунглиде жабайы өсімдік түрінде жиі табуға болады.",
-
   "emi.category.farmersdelight.cooking": "Пісіру",
   "emi.category.farmersdelight.cutting": "Турау",
   "emi.category.farmersdelight.decomposition": "Ыдырау",
-
   "tag.item.c.crops.cabbage": "Қырыққабат дақылы",
   "tag.item.c.crops.grain": "Астық дақылдары",
   "tag.item.c.crops.onion": "Пияз дақылы",
@@ -376,7 +342,6 @@
   "tag.item.c.seeds.rice": "Күріш дәні",
   "tag.item.c.seeds.tomato": "Қызанақ дәні",
   "tag.item.c.tools.knives": "Пышақтар",
-
   "tag.item.c.bread.wheat": "Бидай нан",
   "tag.item.c.cooked_fishes.cod": "Піскен сетінек",
   "tag.item.c.cooked_fishes.salmon": "Піскен албырт",
@@ -393,7 +358,6 @@
   "tag.item.c.vegetables.onion": "Пияздар",
   "tag.item.c.vegetables.potato": "Картоптар",
   "tag.item.c.vegetables.tomato": "Қызанақтар",
-
   "tag.item.c.grains.rice": "Күріш дәні",
   "tag.item.c.grains.wheat": "Бидай дәні",
   "tag.item.c.milk.milk_bottle": "Сүт шелегі",
@@ -403,7 +367,6 @@
   "tag.item.c.foods.vegetables.onion": "Пияздар",
   "tag.item.c.foods.vegetables.potato": "Картоптар",
   "tag.item.c.foods.vegetables.tomato": "Қызанақтар",
-
   "tag.item.farmersdelight.cabbage_roll_ingredients": "Қырыққабат орамасы ингредиенттері",
   "tag.item.farmersdelight.cabinets": "acaдалдар",
   "tag.item.farmersdelight.cabinets.wooden": "Ағаш acaдалдар",
@@ -416,7 +379,6 @@
   "tag.item.farmersdelight.tools.knives": "Пышақтар",
   "tag.item.farmersdelight.wild_crops": "Жабайы дақылдар",
   "tag.item.farmersdelight.wolf_prey": "Қасқыр олжасы",
-
   "config.farmersdelight.client.nourishmentHungerOverlay": "Нәрлену аштық көрсеткіші",
   "config.farmersdelight.client.nourishmentHungerOverlay.description": "Нәрлену әсері болса, аштық шкаласы алтынмен жалтырау керек пе?",
   "config.farmersdelight.client.comfortHealthOverlay": "Жайлылық денсаулық көрсеткіші",
@@ -480,5 +442,7 @@
   "config.farmersdelight.red_mushroom_colonies.genRedMushroomColony": "Қызыл саңырауқұлақ колонияларын генерациялау",
   "config.farmersdelight.red_mushroom_colonies.genRedMushroomColony.description": "Саңырауқұлақ алқаптарында қызыл саңырауқұлақ колонияларын генерациялау",
   "config.farmersdelight.red_mushroom_colonies.chance": "Қызыл саңырауқұлақ колониялары ықтималдығы",
-  "config.farmersdelight.red_mushroom_colonies.chance.description": "Топтамалар генерациялау ықтималдығы. Кіші мән = жиірек."
+  "config.farmersdelight.red_mushroom_colonies.chance.description": "Топтамалар генерациялау ықтималдығы. Кіші мән = жиірек.",
+  "item.farmersdelight.brown_mushroom_colony": "Қоңыр саңырауқұлақ колониясы",
+  "item.farmersdelight.red_mushroom_colony": "Қызыл саңырауқұлақ колониясы"
 }

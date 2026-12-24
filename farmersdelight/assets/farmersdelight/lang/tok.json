@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "kulupu pi kasi telo kon",
   "block.farmersdelight.rice_bag": "kulupu pi sike mama moku",
   "block.farmersdelight.straw_bale": "kulupu pi palisa pan",
-
   "block.farmersdelight.canvas_sign": "lipu sitelen len",
   "block.farmersdelight.white_canvas_sign": "lipu sitelen len walo",
   "block.farmersdelight.orange_canvas_sign": "lipu sitelen len pi loje jelo",
@@ -68,7 +67,6 @@
   "block.farmersdelight.red_hanging_canvas_sign": "lipu sitelen sewi len loje",
   "block.farmersdelight.white_hanging_canvas_sign": "lipu sitelen sewi len walo",
   "block.farmersdelight.yellow_hanging_canvas_sign": "lipu sitelen sewi len jelo",
-
   "block.farmersdelight.budding_tomatoes": "kasi linja kili lili",
   "block.farmersdelight.tomatoes": "kasi linja kili",
   "block.farmersdelight.cabbages": "kasi lipu",
@@ -77,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "kasi telo kon",
   "block.farmersdelight.brown_mushroom_colony": "soko kulupu pi kule ma",
   "block.farmersdelight.red_mushroom_colony": "soko kulupu loje walo",
-
   "block.farmersdelight.sandy_shrub": "kasi ko",
   "block.farmersdelight.wild_cabbages": "kasi lipu lon ala tomo",
   "block.farmersdelight.wild_tomatoes": "kasi pi kili kinja lon ala tomo",
@@ -86,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "kili ma lon ala tomo",
   "block.farmersdelight.wild_beetroots": "kili ma loje lon poka telo",
   "block.farmersdelight.wild_rice": "kasi telo kon lon ala tomo",
-
   "block.farmersdelight.apple_pie": "pan pi kili loje",
   "block.farmersdelight.sweet_berry_cheesecake": "pan suwi pi kili suwi",
   "block.farmersdelight.chocolate_pie": "pan suwi pi kule ma",
-
   "item.farmersdelight.tomato": "kili linja",
   "item.farmersdelight.cabbage": "kasi lipu",
   "item.farmersdelight.onion": "kili sike lipu",
@@ -99,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "sike mama pi kili linja",
   "item.farmersdelight.rice_panicle": "kipisi pi kasi telo kon",
   "item.farmersdelight.rotten_tomato": "kili linja jaki",
-
   "item.farmersdelight.straw": "palisa pan",
   "item.farmersdelight.canvas": "len awen",
   "item.farmersdelight.tree_bark": "selo kasi",
-
   "item.farmersdelight.tomato_sauce": "telo pi kili linja",
   "item.farmersdelight.fried_egg": "sike mama seli",
   "item.farmersdelight.milk_bottle": "telo walo lon poki lili",
@@ -128,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "kipisi seli pi soweli len",
   "item.farmersdelight.ham": "moku pi noka soweli",
   "item.farmersdelight.smoked_ham": "moku seli pi noka soweli",
-
   "item.farmersdelight.pie_crust": "selo pi pan suwi",
   "item.farmersdelight.cake_slice": "kipisi pi pan suwi",
   "item.farmersdelight.apple_pie_slice": "kipisi pi pan kili",
@@ -139,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "pan suwi sike pi suwi pipi",
   "item.farmersdelight.melon_popsicle": "moku suwi lete pi kili suli laso",
   "item.farmersdelight.glow_berry_custard": "moku ko pi kili lili suno",
-
   "item.farmersdelight.earthworm": "pipi linja ma",
-
   "item.farmersdelight.flint_knife": "ilo kipisi moku pimeja",
   "item.farmersdelight.iron_knife": "ilo kipisi moku walo",
   "item.farmersdelight.golden_knife": "ilo kipisi moku jelo",
   "item.farmersdelight.diamond_knife": "ilo kipisi moku laso",
   "item.farmersdelight.netherite_knife": "ilo kipisi moku pi mani Netherite",
-
   "item.farmersdelight.barbecue_stick": "moku soweli mute lon palisa",
   "item.farmersdelight.egg_sandwich": "sike mama seli lon pan",
   "item.farmersdelight.chicken_sandwich": "moku waso lon pan",
@@ -161,7 +150,6 @@
   "item.farmersdelight.cod_roll": "sike mama moku lon kala walo",
   "item.farmersdelight.kelp_roll": "sike mama moku lon kasi telo seli",
   "item.farmersdelight.kelp_roll_slice": "kipisi pi sike mama moku lon kasi telo seli",
-
   "item.farmersdelight.cooked_rice": "sike mama moku seli",
   "item.farmersdelight.mixed_salad": "moku kili",
   "item.farmersdelight.nether_salad": "soko pi ma Nether lon poki moku",
@@ -174,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "telo moku pi kala walo",
   "item.farmersdelight.noodle_soup": "telo moku pi pan linja",
   "item.farmersdelight.bone_broth": "telo moku pi palisa sijelo",
-
   "item.farmersdelight.bacon_and_eggs": "kipisi pi soweli moku en sike mama",
   "item.farmersdelight.pasta_with_meatballs": "sike pi moku soweli lon pan linja",
   "item.farmersdelight.pasta_with_mutton_chop": "moku pi soweli len lon pan linja",
@@ -185,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "pan linja pi telo pimeja kala",
   "item.farmersdelight.grilled_salmon": "moku seli pona pi kala loje",
   "item.farmersdelight.mushroom_rice": "soko lon sike mama moku",
-
   "block.farmersdelight.roast_chicken_block": "moku waso seli pona",
   "item.farmersdelight.roast_chicken": "kipisi pi moku waso seli pona",
   "block.farmersdelight.stuffed_pumpkin_block": "moku mute lon kili suli loje",
@@ -195,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "pan soweli suli",
   "item.farmersdelight.shepherds_pie": "kipisi pi pan soweli suli",
   "block.farmersdelight.rice_roll_medley_block": "moku mute pi sike mama moku",
-
   "item.farmersdelight.dog_food": "moku tawa soweli pona",
   "item.farmersdelight.horse_feed": "moku tawa soweli tawa",
-  
   "entity.farmersdelight.rotten_tomato": "kasi linja jaki",
-
   "effect.farmersdelight.nourishment": "moku suli",
   "effect.farmersdelight.comfort": "pilin pona",
-
   "effect.farmersdelight.nourishment.description": "ni la, sijelo sina li pakala ala la sina wile ala e moku.",
   "effect.farmersdelight.comfort.description": "ni la, mute moku ale la sijelo sina li kama pona.",
-
   "enchantment.farmersdelight.backstabbing": "pakala monsi",
   "enchantment.farmersdelight.backstabbing.desc": "ni la, pakala lon monsi li pakala suli.",
-
   "itemGroup.farmersdelight": "ante Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "ijo tan poki seli telo",
   "farmersdelight.container.cooking_pot": "poki seli telo",
   "farmersdelight.container.cooking_pot.served_on": "ni o lon %s",
@@ -219,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "seli",
   "farmersdelight.container.basket": "poki palisa",
   "farmersdelight.container.cabinet": "poki lupa",
-
   "farmersdelight.tooltip.cooking_pot.empty": "poki ni li poki e ala",
   "farmersdelight.tooltip.cooking_pot.single_serving": "poki ni li poki e ni wan:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "poki ni li poki e ni %s:",
@@ -228,10 +206,8 @@
   "farmersdelight.tooltip.milk_bottle": "li weka e pilin wan",
   "farmersdelight.tooltip.hot_cocoa": "li weka e pilin ike wan",
   "farmersdelight.tooltip.melon_juice": "li pona lili e sijelo",
-
   "farmersdelight.advancement.root": "ante Farmer's Delight",
   "farmersdelight.advancement.root.desc": "pilin moku mute li lon a!",
-
   "farmersdelight.advancement.craft_knife": "alasa",
   "farmersdelight.advancement.craft_knife.desc": "o pali e ilo kipisi moku. kepeken ona la, jan li kama jo e ijo namako tan kasi, tan soweli.",
   "farmersdelight.advancement.harvest_straw": "palisa ma li pali sama!",
@@ -246,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "sina jo e ilo pona lon luka la, o pakala e ijo kepeken supa kipisi",
   "farmersdelight.advancement.obtain_netherite_knife": "seli li ike tawa sina la... ",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "o pona e ilo kipisi moku sina kepeken mani Netherite a! (ni ala la, o weka tan tomo moku)",
-
   "farmersdelight.advancement.get_fd_seed": "kasi moku lon ala tomo",
   "farmersdelight.advancement.get_fd_seed.desc": "kasi moku sin tu tu li lon ma pi tomo ala, li lon ma mute.. li lon poki.",
   "farmersdelight.advancement.plant_rice": "noka telo",
@@ -259,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "o kipisi e soko kulupu suli. sina kepeken ma moku pona la soko li ken kama ni..",
   "farmersdelight.advancement.plant_all_crops": "ante kasi",
   "farmersdelight.advancement.plant_all_crops.desc": "o mama e kili ma, e kili kasi, e soko, e noka kasi, e kasi moku ale!",
-
   "farmersdelight.advancement.place_campfire": "seli li kama!",
   "farmersdelight.advancement.place_campfire.desc": "o pana e seli palisa. ona li ken seli e moku.",
   "farmersdelight.advancement.use_skillet": "seli moku lon ale",
@@ -276,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "moku mute li ken leko li ken pana tawa jan ante!",
   "farmersdelight.advancement.master_chef": "jan moku sona",
   "farmersdelight.advancement.master_chef.desc": "o moku e moku ale tan ante ni!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "poki seli telo li kalama",
   "farmersdelight.subtitles.cutting_board.knife_cut": "ilo kipisi moku li kipisi",
   "farmersdelight.subtitles.stove.crackle": "supa pi seli moku li kalama",
@@ -287,17 +260,14 @@
   "farmersdelight.subtitles.tomato.pick": "kili linja li weka tan kasi linja",
   "farmersdelight.subtitles.rotten_tomato.throw": "jan li pana e kili linja jaki",
   "farmersdelight.subtitles.rotten_tomato.hit": "kili linja jaki li pakala",
-
   "farmersdelight.block.feast.use_container": "sina jo e %s la sina ken moku e ni.",
   "farmersdelight.block.rice.invalid_placement": "kasi ni li lon ala telo lili la ona li moli.",
   "farmersdelight.block.cutting_board.invalid_item": "sina ken ala kipisi e ni.",
   "farmersdelight.block.cutting_board.invalid_tool": "ilo ni la, sina ken ala kipisi e ni.",
   "farmersdelight.block.skillet.invalid_item": "sina ken ala seli moku e ni.",
   "farmersdelight.item.skillet.how_to_cook": "o luka e moku kepeken luka ante sina!",
-
   "death.attack.farmersdelight.stove": "supa pi seli moku li seli moku e %1$s",
   "death.attack.farmersdelight.stove.player": "jan moku %2$s li seli moku e %1$s",
-
   "farmersdelight.jei.cooking": "seli moku",
   "farmersdelight.jei.cutting": "supa kipisi",
   "farmersdelight.jei.chance": "ken %1$s%%",
@@ -314,5 +284,7 @@
   "farmersdelight.jei.info.wild_onions": "tenpo mute la, kili sike lipu pi tomo ala li lon ma pi seli meso, sama supa pi kasi lili anu ma kasi.",
   "farmersdelight.jei.info.wild_potatoes": "tenpo mute la, kili ma pi tomo ala li lon ma lete, sama nena suli anu ma pi kasi lete.",
   "farmersdelight.jei.info.wild_tomatoes": "tenpo mute la, kili linja pi tomo ala li lon ma pi telo lili, sama ma seli anu ma pi kasi seli.",
-  "farmersdelight.jei.info.wild_rice": "tenpo mute la, kasi telo kon pi tomo ala li lon telo lon ma pi telo mute sama ma pi telo jaki anu ma pi kasi suli."
+  "farmersdelight.jei.info.wild_rice": "tenpo mute la, kasi telo kon pi tomo ala li lon telo lon ma pi telo mute sama ma pi telo jaki anu ma pi kasi suli.",
+  "item.farmersdelight.brown_mushroom_colony": "soko kulupu pi kule ma",
+  "item.farmersdelight.red_mushroom_colony": "soko kulupu loje walo"
 }

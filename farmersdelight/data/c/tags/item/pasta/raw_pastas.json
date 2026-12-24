@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/pastas/raw_pastas"
+    {
+      "id": "#c:foods/pastas/raw_pastas",
+      "required": false
+    }
   ]
 }

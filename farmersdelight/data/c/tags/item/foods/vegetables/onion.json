@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/vegetables/onions"
+    {
+      "id": "#c:foods/vegetables/onions",
+      "required": false
+    }
   ]
 }

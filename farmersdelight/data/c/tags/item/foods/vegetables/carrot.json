@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/vegetables/carrots"
+    {
+      "id": "#c:foods/vegetables/carrots",
+      "required": false
+    }
   ]
 }

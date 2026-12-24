@@ -38,6 +38,8 @@ pub(crate) fn short(name: &str) -> Option<&str> {
         // The End Stove and the Blackstone Stove are stoves; the others keep their full names.
         "ends_delight:end_stove" | ND_STOVE => Some("stove"),
         _ if ADDON_BLOCKS.contains(&name) => Some(name),
+        // Nature's Delight's cabinets (one for each of Nature's Spirit's woods).
+        _ if name.starts_with("natures_delight:") && name.ends_with("_cabinet") => Some(name),
         _ => None,
     })
 }
@@ -61,6 +63,8 @@ pub(crate) const ADDON_BLOCKS: &[&str] = &[
     MORTAR,
     CINNAMON_LOG,
     CINNAMON_SAPLING,
+    SHIITAKE_COLONY,
+    MANAKISH,
     "nethersdelight:blackstone_furnace",
     "nethersdelight:nether_brick_smoker",
     "nethersdelight:blackstone_blast_furnace",
@@ -79,6 +83,21 @@ const JUICER: &str = "expandeddelight:juicer";
 const MORTAR: &str = "expandeddelight:mortar_and_pestle";
 const CINNAMON_LOG: &str = "expandeddelight:cinnamon_log";
 const CINNAMON_SAPLING: &str = "expandeddelight:cinnamon_sapling";
+/// 1.20's `mushroom_grow_block` (mycelium, podzol, nylium), renamed in 26.3.
+const MUSHROOM_GROUND: &str = "minecraft:overrides_mushroom_light_requirement";
+/// Nature's Delight: a MushroomColonyBlock of Nature's Spirit's shiitake, and a PieBlock of two bites.
+const SHIITAKE_COLONY: &str = "natures_delight:shiitake_mushroom_colony";
+const MANAKISH: &str = "natures_delight:manakish";
+/// NaturesDelightBlocksAndItems.registerBlocksAndItems: a cabinet for each of Nature's Spirit's woods.
+pub(crate) const ND_WOODS: [&str; 17] = [
+    "aspen", "cedar", "coconut", "cypress", "fir", "ghaf", "joshua", "larch", "mahogany", "maple", "olive",
+    "palo_verde", "redwood", "saxaul", "sugi", "willow", "wisteria",
+];
+/// Nature's Delight's additions to Farmer's Delight's block tags (it can't write FD's namespace here):
+/// `compost_activators` and `unaffected_by_rich_soil`.
+fn nd_compost_activator(id: &str) -> bool {
+    id == "natures_spirit:shiitake_mushroom" || id == SHIITAKE_COLONY
+}
 
 /// Nether's Delight's furnaces (`AbstractFurnaceBlockEntity`): the recipe type each cooks and
 /// its fuel's speed (the blast furnace and smoker burn fuel twice as fast).
@@ -114,6 +133,7 @@ pub(crate) fn rule_blocks() -> Vec<String> {
     v.extend(ADDON_BLOCKS.iter().map(|s| s.to_string()));
     v.push("ends_delight:end_stove".into());
     v.push(ND_STOVE.into());
+    v.extend(ND_WOODS.iter().map(|w| format!("natures_delight:{w}_cabinet")));
     v
 }
 
@@ -375,7 +395,7 @@ pub(crate) fn kind_of_entity(id: &str) -> Option<Kind> {
         "farmersdelight:skillet" => Kind::Skillet,
         "farmersdelight:cutting_board" => Kind::Board,
         "farmersdelight:basket" => Kind::Basket,
-        "farmersdelight:cabinet" => Kind::Cabinet,
+        "farmersdelight:cabinet" | "farmersdelight:natures_delight_cabinet" => Kind::Cabinet,
         _ => return None,
     })
 }
@@ -1339,7 +1359,7 @@ pub(crate) fn screen(block: &str) -> Option<mod_api::Screen> {
     let base = |slots: Vec<Option<[f32; 2]>>| mod_api::Screen {
         width: 176.0,
         height: 166.0,
-        slots,
+        slots: slots,
         inventory_y: 84.0,
         inventory_x: 8.0,
         own_labels: false,
@@ -1498,6 +1518,12 @@ pub(crate) fn right_click(cx: &mut Cx<'_>, at: [i32; 3]) -> Click {
     if sneak && hands_full {
         return Click::Pass;
     }
+    // RandomizableContainerBlockEntity.unpackLootTable: a cabinet or basket a structure placed with a loot table
+    // (Chef's Delight's houses) fills from it when first opened; the menu then opens as usual.
+    if matches!(kind_of_block(&name), Some(Kind::Cabinet | Kind::Basket)) {
+        unpack_loot(cx, at, 27);
+        return Click::Pass;
+    }
     let taken = match n {
         "stove" => stove_use(cx, at, held.as_ref()),
         CRIMSON_COLONY | WARPED_COLONY => colony_use(cx, at, n, held.as_ref()),
@@ -1514,7 +1540,7 @@ pub(crate) fn right_click(cx: &mut Cx<'_>, at: [i32; 3]) -> Click {
         "skillet" => skillet_use(cx, at, held.as_ref()),
         "cutting_board" => board_use(cx, at, held.as_ref()),
         "tomatoes" => tomato_use(cx, at),
-        "brown_mushroom_colony" | "red_mushroom_colony" => colony_use(cx, at, n, held.as_ref()),
+        "brown_mushroom_colony" | "red_mushroom_colony" | SHIITAKE_COLONY => colony_use(cx, at, n, held.as_ref()),
         _ if is_pie(n) => {
             pie_use(cx, at, n, held.as_ref());
             true
@@ -1526,6 +1552,33 @@ pub(crate) fn right_click(cx: &mut Cx<'_>, at: [i32; 3]) -> Click {
         _ => false,
     };
     answer(taken)
+}
+
+/// The block's loot table (`LootTable`, from a structure template) rolled into random empty slots, once: the declared
+/// container doesn't unpack it itself.
+fn unpack_loot(cx: &mut Cx<'_>, at: [i32; 3], slots: usize) {
+    let nbt = cx.be_nbt(at);
+    let Some(table) = nbt_str(&nbt, "LootTable") else { return };
+    let Some(be) = cx.be(at) else { return };
+    let mut rest = nbt.clone();
+    rest.remove(&"LootTable".into());
+    rest.remove(&"LootTableSeed".into());
+    let _ = be.replace_data(cx.host, rest);
+    let entity = cx.player.map(|p| p.entity());
+    let Ok(Some(stacks)) = cx.lv.roll_loot(cx.host, &table, centre(at), None, entity) else {
+        eprintln!("[farmersdelight] loot table {table} at {at:?}: nothing rolled");
+        return;
+    };
+    let items = cx.be_items(at, slots).unwrap_or_default();
+    let mut free: Vec<usize> = (0..slots).filter(|i| items.get(*i).is_none_or(Option::is_none)).collect();
+    for s in stacks {
+        if free.is_empty() {
+            break;
+        }
+        let k = cx.ri(free.len() as i32) as usize;
+        let slot = free.swap_remove(k.min(free.len() - 1));
+        cx.be_set_item(at, slot, Some(s));
+    }
 }
 
 /// `StoveBlock.use`: true when used (`PASS` is false).
@@ -1896,6 +1949,7 @@ fn colony_use(cx: &mut Cx<'_>, at: [i32; 3], n: &str, held: Option<&ItemStack>) 
     let mushroom = match n {
         CRIMSON_COLONY => "minecraft:crimson_fungus",
         WARPED_COLONY => "minecraft:warped_fungus",
+        SHIITAKE_COLONY => "natures_spirit:shiitake_mushroom",
         _ if n.starts_with("brown") => "minecraft:brown_mushroom",
         _ => "minecraft:red_mushroom",
     };
@@ -1909,7 +1963,12 @@ fn colony_use(cx: &mut Cx<'_>, at: [i32; 3], n: &str, held: Option<&ItemStack>) 
 }
 
 fn is_pie(n: &str) -> bool {
-    matches!(n, "apple_pie" | "sweet_berry_cheesecake" | "chocolate_pie" | "ends_delight:chorus_fruit_pie")
+    matches!(n, "apple_pie" | "sweet_berry_cheesecake" | "chocolate_pie" | "ends_delight:chorus_fruit_pie" | MANAKISH)
+}
+
+/// `PieBlock.getMaxBites` (ManakishBlock: 2).
+fn pie_bites(n: &str) -> i32 {
+    if n == MANAKISH { 2 } else { 4 }
 }
 
 /// `PieBlock.use`: a knife cuts a slice, anything else eats one.
@@ -1944,7 +2003,7 @@ fn pie_use(cx: &mut Cx<'_>, at: [i32; 3], n: &str, held: Option<&ItemStack>) {
         let modifier = if nutrition > 0 { saturation / (2.0 * nutrition as f32) } else { 0.0 };
         let _ = player.feed(cx.host, nutrition, modifier);
     }
-    if bites < 3 {
+    if bites < pie_bites(n) - 1 {
         cx.set_props(at, &[("bites", &(bites + 1).to_string())]);
     } else {
         cx.remove(at);
@@ -2150,6 +2209,7 @@ pub(crate) fn use_on_candidate(item: &str, block: &str) -> bool {
         || item.starts_with("expandeddelight:")
         || item.starts_with("nethersdelight:")
         || item.starts_with("ends_delight:")
+        || item == SHIITAKE_COLONY
         || block == "farmersdelight:rich_soil"
         || block == CINNAMON_LOG
 }
@@ -2211,6 +2271,28 @@ pub(crate) fn use_on(cx: &mut Cx<'_>, item: &ItemStack, at: [i32; 3], side: [i32
         cx.set_default(at, "farmersdelight:rich_soil_farmland", &[]);
         cx.play("minecraft:item.hoe.till", centre(at), 1.0, 1.0);
         cx.damage_held(1);
+        return true;
+    }
+    // MushroomColonyItem / FungusColonyItem: the colony's block item (its crop template's item would place the vanilla
+    // crop), fully grown on a ground it lives on.
+    if matches!(item_id.as_str(), "farmersdelight:brown_mushroom_colony" | "farmersdelight:red_mushroom_colony" | SHIITAKE_COLONY | CRIMSON_COLONY | WARPED_COLONY) {
+        let ground = name.as_str();
+        let ok = if item_id.starts_with("nethersdelight:") {
+            cx.block_tag_at("minecraft:nylium", at)
+                || cx.block_tag_at("minecraft:dirt", at)
+                || matches!(ground, "minecraft:mycelium" | "minecraft:soul_soil" | "minecraft:farmland" | RICH_SOUL_SOIL)
+        } else {
+            (cx.block_tag_at(MUSHROOM_GROUND, at) || cx.block_tag_at("minecraft:mushroom_grow_block", at))
+                || matches!(ground, "farmersdelight:rich_soil" | "farmersdelight:rich_soil_farmland")
+        };
+        if side != [0, 1, 0] || !ok || !cx.replaceable(above) {
+            return false;
+        }
+        if !cx.set_default(above, &item_id, &[("age", "3")]) {
+            return false;
+        }
+        cx.play("minecraft:block.fungus.place", centre(above), 1.0, 1.0);
+        cx.use_one();
         return true;
     }
     // ItemNameBlockItem seeds: on the top of farmland.
@@ -2561,6 +2643,7 @@ fn rich_boost(level: &mut dyn LevelWriteHost, dim: &str, pos: [i32; 3], skip_tal
     let above = off(pos, 0, 1, 0);
     let st = lst(level, above);
     if ltag(level, "farmersdelight:unaffected_by_rich_soil", above)
+        || st.id == SHIITAKE_COLONY
         || (skip_tall_flowers && ltag(level, "minecraft:tall_flowers", above))
         || st.is_air()
     {
@@ -2581,12 +2664,14 @@ pub(crate) fn random_tick(level: &mut dyn LevelWriteHost, dim: &str, pos: BlockP
         // RichSoilBlock.randomTick
         "rich_soil" => {
             let above = off(pos, 0, 1, 0);
-            if ltag(lvl, "farmersdelight:unaffected_by_rich_soil", above) {
+            if ltag(lvl, "farmersdelight:unaffected_by_rich_soil", above) || lst(lvl, above).id == SHIITAKE_COLONY {
                 return true;
             }
             let colony = match lst(lvl, above).id.as_str() {
                 "minecraft:brown_mushroom" => "farmersdelight:brown_mushroom_colony",
                 "minecraft:red_mushroom" => "farmersdelight:red_mushroom_colony",
+                // RichSoilBlockMixin (Nature's Delight)
+                "natures_spirit:shiitake_mushroom" => SHIITAKE_COLONY,
                 _ => {
                     rich_boost(level, dim, pos, false);
                     return true;
@@ -2631,7 +2716,7 @@ pub(crate) fn random_tick(level: &mut dyn LevelWriteHost, dim: &str, pos: BlockP
                 for dy in -1..=1 {
                     for dz in -1..=1 {
                         let p = off(pos, dx, dy, dz);
-                        if ltag(lvl, "farmersdelight:compost_activators", p) {
+                        if ltag(lvl, "farmersdelight:compost_activators", p) || nd_compost_activator(&lst(lvl, p).id) {
                             chance += 0.02;
                         }
                         if lst(lvl, p).is_water() {
@@ -2723,7 +2808,7 @@ pub(crate) fn random_tick(level: &mut dyn LevelWriteHost, dim: &str, pos: BlockP
             true
         }
         // MushroomColonyBlock.tick (its random tick); FungusColonyBlock.tick.
-        "brown_mushroom_colony" | "red_mushroom_colony" | CRIMSON_COLONY | WARPED_COLONY => {
+        "brown_mushroom_colony" | "red_mushroom_colony" | SHIITAKE_COLONY | CRIMSON_COLONY | WARPED_COLONY => {
             let age = st.int("age");
             let tag = if n.starts_with("nethersdelight:") { "nethersdelight:fungus_colony_growable_on" } else { "farmersdelight:mushroom_colony_growable_on" };
             if age < 3 && ltag(lvl, tag, off(pos, 0, -1, 0)) && lnext_int(level, 4) == 0 {
@@ -2899,7 +2984,7 @@ pub(crate) fn bonemeal_valid(level: &dyn LevelHost, pos: BlockPos, state: BlockS
     let n = short(&st.id)?;
     Some(match n {
         "budding_tomatoes" | SUCCULENT | CINNAMON_SAPLING => true,
-        "tomatoes" | "rice_panicles" | "brown_mushroom_colony" | "red_mushroom_colony" | CRIMSON_COLONY | WARPED_COLONY => st.int("age") < 3,
+        "tomatoes" | "rice_panicles" | "brown_mushroom_colony" | "red_mushroom_colony" | SHIITAKE_COLONY | CRIMSON_COLONY | WARPED_COLONY => st.int("age") < 3,
         // PropelplantCaneBlock.isValidBonemealTarget: the top cane, without its pearl.
         PROPELPLANT => st.bool("bud") && !st.bool("pearl"),
         "rice" => {
@@ -2958,7 +3043,7 @@ pub(crate) fn bonemeal_perform(level: &mut dyn LevelWriteHost, dim: &str, pos: B
             lset(level, p, &st.with("age", &grown.to_string()), 3);
         }
         PROPELPLANT => lset(level, p, &st.with("pearl", "true"), 2),
-        "brown_mushroom_colony" | "red_mushroom_colony" | CRIMSON_COLONY | WARPED_COLONY => {
+        "brown_mushroom_colony" | "red_mushroom_colony" | SHIITAKE_COLONY | CRIMSON_COLONY | WARPED_COLONY => {
             let grown = (age + lbetween(level, 1, 2)).min(3);
             lset(level, p, &st.with("age", &grown.to_string()), 2);
         }
@@ -3029,8 +3114,8 @@ pub(crate) fn can_survive(level: &dyn LevelHost, pos: BlockPos, state: BlockStat
         PROPELPLANT => Some((below_st.id == PROPELPLANT && !below_st.bool("pearl")) || propelplant_ground(level, below)),
         CRIMSON_COLONY | WARPED_COLONY => Some(fungus_ground(level, below)),
         MIMICARNATION => Some(mimicarnation_ground(level, below)),
-        "brown_mushroom_colony" | "red_mushroom_colony" => Some(
-            stag(level, "minecraft:mushroom_grow_block", below)
+        "brown_mushroom_colony" | "red_mushroom_colony" | SHIITAKE_COLONY => Some(
+            (stag(level, MUSHROOM_GROUND, below) || stag(level, "minecraft:mushroom_grow_block", below))
                 || below_st.id == "farmersdelight:rich_soil"
                 || below_st.id == "farmersdelight:rich_soil_farmland"
                 || (brightness(level, pos) < 13 && solid(level, below)),
@@ -3049,7 +3134,7 @@ pub(crate) fn may_place_on(level: &dyn LevelHost, state: BlockState, ground: Blo
         PROPELPLANT => Some(g == PROPELPLANT || propelplant_ground(level, ground)),
         CRIMSON_COLONY | WARPED_COLONY => Some(fungus_ground(level, ground)),
         MIMICARNATION => Some(mimicarnation_ground(level, ground)),
-        "brown_mushroom_colony" | "red_mushroom_colony" => Some(solid(level, ground)),
+        "brown_mushroom_colony" | "red_mushroom_colony" | SHIITAKE_COLONY => Some(solid(level, ground)),
         "tomatoes" | "budding_tomatoes" => Some(g == "minecraft:farmland" || g == "farmersdelight:rich_soil_farmland" || g == "farmersdelight:tomatoes"),
         _ => None,
     }
@@ -3063,7 +3148,7 @@ pub(crate) fn placement(level: &dyn LevelHost, state: BlockState, context: &mod_
         st.id = level.state_block(state)?.to_string();
     }
     let n = short(&st.id)?;
-    let hor = horizontal(context.yaw);
+    let hor = horizontal(place_yaw(context));
     let cpos = pos3(context.pos);
     let tray = || ltag(level, "farmersdelight:tray_heat_sources", off(cpos, 0, -1, 0));
     let face = dir_name(context.face);
@@ -3079,7 +3164,7 @@ pub(crate) fn placement(level: &dyn LevelHost, state: BlockState, context: &mod_
         "rice_bale" => st.with("facing", face),
         "tatami" => {
             let ts = lst(level, pos3(context.hit_pos));
-            let pairing = !context.sneaking && ts.id == "farmersdelight:tatami" && !ts.bool("paired");
+            let pairing = !place_sneaking(context) && ts.id == "farmersdelight:tatami" && !ts.bool("paired");
             st.with("facing", opposite(face)).with("paired", b(pairing))
         }
         "full_tatami_mat" => {
@@ -3108,7 +3193,7 @@ pub(crate) fn placement(level: &dyn LevelHost, state: BlockState, context: &mod_
             }
             st.clone()
         }
-        "brown_mushroom_colony" | "red_mushroom_colony" | CRIMSON_COLONY | WARPED_COLONY => st.with("age", "3"),
+        "brown_mushroom_colony" | "red_mushroom_colony" | SHIITAKE_COLONY | CRIMSON_COLONY | WARPED_COLONY => st.with("age", "3"),
         // StandingAndWallBlockItem (Direction.DOWN): on a wall's side, the wall torch (only the
         // torch's own block can be answered here; use_on places the wall torch).
         "nethersdelight:propelplant_torch" => return None,
@@ -3131,4 +3216,31 @@ pub(crate) fn placement(level: &dyn LevelHost, state: BlockState, context: &mod_
         }
     }
     out.or_else(|| level.block_state_id(&chosen.text())).map(Some)
+}
+
+// Since Nightly c666da0 (2026-12-20) a placement's view is in `source`: a player's yaw, pitch and sneaking, or a
+// directional placer's direction (dispensers). These read it as UseOnContext/DirectionalPlaceContext do.
+#[allow(dead_code)]
+fn place_yaw(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { yaw, .. } => yaw,
+        mod_api::PlacementSource::Directional { direction } => match direction {
+            mod_api::Direction::South => 0.0, mod_api::Direction::West => 90.0, mod_api::Direction::East => 270.0,
+            _ => 180.0,
+        },
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_pitch(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { pitch, .. } => pitch,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Up } => -90.0,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Down } => 90.0,
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_sneaking(c: &mod_api::PlacementContext) -> bool {
+    matches!(c.source, mod_api::PlacementSource::Player { sneaking: true, .. })
 }

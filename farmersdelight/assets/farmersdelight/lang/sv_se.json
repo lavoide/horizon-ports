@@ -31,7 +31,6 @@
   "block.farmersdelight.rice_bale": "Risbal",
   "block.farmersdelight.rice_bag": "Påse med ris",
   "block.farmersdelight.straw_bale": "Halmbal",
-
   "block.farmersdelight.canvas_sign": "Dukskylt",
   "block.farmersdelight.white_canvas_sign": "Vit Dukskylt",
   "block.farmersdelight.orange_canvas_sign": "Orange Dukskylt",
@@ -49,7 +48,6 @@
   "block.farmersdelight.green_canvas_sign": "Grön Dukskylt",
   "block.farmersdelight.red_canvas_sign": "Röd Dukskylt",
   "block.farmersdelight.black_canvas_sign": "Svart Dukskylt",
-
   "block.farmersdelight.budding_tomatoes": "Spirande tomatvinstockar",
   "block.farmersdelight.tomatoes": "Tomatvinstockar",
   "block.farmersdelight.cabbages": "Kål",
@@ -58,7 +56,6 @@
   "block.farmersdelight.rice_panicles": "Risgrödor",
   "block.farmersdelight.brown_mushroom_colony": "Brun svampkoloni",
   "block.farmersdelight.red_mushroom_colony": "Röd svampkoloni",
-
   "block.farmersdelight.sandy_shrub": "Sandig buske",
   "block.farmersdelight.wild_cabbages": "Vildkål",
   "block.farmersdelight.wild_tomatoes": "Tomat buske",
@@ -67,11 +64,9 @@
   "block.farmersdelight.wild_potatoes": "Vildpotatis",
   "block.farmersdelight.wild_beetroots": "Havsbetor",
   "block.farmersdelight.wild_rice": "Vildris",
-
   "block.farmersdelight.apple_pie": "Äppelpaj",
   "block.farmersdelight.sweet_berry_cheesecake": "Söt bärostkaka",
   "block.farmersdelight.chocolate_pie": "Chokladpaj",
-
   "item.farmersdelight.tomato": "Tomat",
   "item.farmersdelight.cabbage": "Kål",
   "item.farmersdelight.onion": "Lök",
@@ -80,11 +75,9 @@
   "item.farmersdelight.tomato_seeds": "Tomatfrön",
   "item.farmersdelight.rice_panicle": "Rice Panicle",
   "item.farmersdelight.rotten_tomato": "Rutten tomat",
-
   "item.farmersdelight.straw": "Strå",
   "item.farmersdelight.canvas": "Duk",
   "item.farmersdelight.tree_bark": "Bark",
-
   "item.farmersdelight.tomato_sauce": "Tomatsås",
   "item.farmersdelight.fried_egg": "Stekt ägg",
   "item.farmersdelight.milk_bottle": "Mjölkflaska",
@@ -109,7 +102,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Stekt fårköttskotletter",
   "item.farmersdelight.ham": "Skinka",
   "item.farmersdelight.smoked_ham": "Rökt skinka",
-
   "item.farmersdelight.pie_crust": "Pajskal",
   "item.farmersdelight.cake_slice": "Tårtbit",
   "item.farmersdelight.apple_pie_slice": "Skiva äppelpaj",
@@ -120,15 +112,12 @@
   "item.farmersdelight.honey_cookie": "Honungskaka",
   "item.farmersdelight.melon_popsicle": "Melon Isglass",
   "item.farmersdelight.glow_berry_custard": "Lysande bärkräm",
-
   "item.farmersdelight.earthworm": "Daggmask",
-
   "item.farmersdelight.flint_knife": "Flintkniv",
   "item.farmersdelight.iron_knife": "Järnkniv",
   "item.farmersdelight.golden_knife": "Guldkniv",
   "item.farmersdelight.diamond_knife": "Diamantkniv",
   "item.farmersdelight.netherite_knife": "Netheritekniv",
-
   "item.farmersdelight.barbecue_stick": "Grillspett",
   "item.farmersdelight.egg_sandwich": "Äggmacka",
   "item.farmersdelight.chicken_sandwich": "Kycklingmacka",
@@ -142,7 +131,6 @@
   "item.farmersdelight.cod_roll": "Torskrulle",
   "item.farmersdelight.kelp_roll": "Kelprulle",
   "item.farmersdelight.kelp_roll_slice": "Kelprulleskiva",
-
   "item.farmersdelight.cooked_rice": "Kokat ris",
   "item.farmersdelight.mixed_salad": "Blandsallad",
   "item.farmersdelight.nether_salad": "Nethersallad",
@@ -155,7 +143,6 @@
   "item.farmersdelight.baked_cod_stew": "Bakad torskgryta",
   "item.farmersdelight.noodle_soup": "Nudelsoppa",
   "item.farmersdelight.bone_broth": "Benbuljong",
-
   "item.farmersdelight.bacon_and_eggs": "Bacon och ägg",
   "item.farmersdelight.pasta_with_meatballs": "Pasta med köttbullar",
   "item.farmersdelight.pasta_with_mutton_chop": "Pasta med fårkotlett",
@@ -166,7 +153,6 @@
   "item.farmersdelight.squid_ink_pasta": "Bläckfiskbläckpasta",
   "item.farmersdelight.grilled_salmon": "Grillad lax",
   "item.farmersdelight.mushroom_rice": "Svampris",
-
   "block.farmersdelight.roast_chicken_block": "Rostad kyckling",
   "item.farmersdelight.roast_chicken": "Tallrik med Rostad kyckling",
   "block.farmersdelight.stuffed_pumpkin_block": "Fylld pumpa",
@@ -176,23 +162,16 @@
   "block.farmersdelight.shepherds_pie_block": "Fåraherdens paj",
   "item.farmersdelight.shepherds_pie": "Tallrik med Fåraherdens paj",
   "block.farmersdelight.rice_roll_medley_block": "Risrullemedley",
-
   "item.farmersdelight.dog_food": "Hundmat",
   "item.farmersdelight.horse_feed": "Hästmat",
-
   "effect.farmersdelight.nourishment": "Näring",
   "effect.farmersdelight.comfort": "Bekvämlighet",
-
   "entity.farmersdelight.rotten_tomato": "Rutten tomat",
-
   "effect.farmersdelight.nourishment.description": "Förhindrar hungerförlust, förutom när man använder mättnad för att återfå hjärtan.",
   "effect.farmersdelight.comfort.description": "Ger naturlig återhämtning, oavsett hur hungrig du är.",
-
   "enchantment.farmersdelight.backstabbing": "Hugga i ryggen",
   "enchantment.farmersdelight.backstabbing.desc": "Förstärker skadan när du träffar ett mål bakifrån.",
-
   "itemGroup.farmersdelight": "Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "Visar det som kan lagas",
   "farmersdelight.container.cooking_pot": "Matlagningsgryta",
   "farmersdelight.container.cooking_pot.served_on": "Serveras på: %s",
@@ -200,7 +179,6 @@
   "farmersdelight.container.cooking_pot.heated": "Värmd",
   "farmersdelight.container.basket": "Korg",
   "farmersdelight.container.cabinet": "Skåp",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Tom",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Innehåller 1 servering av:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Innehåller %s serveringar av:",
@@ -209,10 +187,8 @@
   "farmersdelight.tooltip.milk_bottle": "Rensar 1 effekt",
   "farmersdelight.tooltip.hot_cocoa": "Rensar 1 skadlig effekt",
   "farmersdelight.tooltip.melon_juice": "Mindre omedelbar hälsa",
-
   "farmersdelight.advancement.root": "Farmer's Delight",
   "farmersdelight.advancement.root.desc": "En värld av smak väntar på dig!",
-
   "farmersdelight.advancement.craft_knife": "Jaga och samla",
   "farmersdelight.advancement.craft_knife.desc": "Skapa en kniv för att fånga extra gods från växter och djur",
   "farmersdelight.advancement.harvest_straw": "Griper efter strån",
@@ -227,7 +203,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Med ett verktyg i handen, använd en skärbräda för att bryta ner ett föremål",
   "farmersdelight.advancement.obtain_netherite_knife": "Om du inte tål värmen...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Spendera en hel netheritetacka för att uppgradera din kniv! Eller gå ut ur köket.",
-
   "farmersdelight.advancement.get_fd_seed": "Grödor av det vilda",
   "farmersdelight.advancement.get_fd_seed.desc": "Fyra nya grödor kan hittas i naturen, i många klimat... eller kanske i en kista någonstans.",
   "farmersdelight.advancement.plant_rice": "Doppa dina rötter",
@@ -240,7 +215,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Klipp en helt mogen svampkoloni. För att odla dem så här behöver du en mycket rik jord...",
   "farmersdelight.advancement.plant_all_crops": "Växtföljd",
   "farmersdelight.advancement.plant_all_crops.desc": "Odla alla matrelaterade växter du kan hitta, som grönsaker, frukter, svampar eller rötter!",
-
   "farmersdelight.advancement.place_campfire": "Brasan tänd",
   "farmersdelight.advancement.place_campfire.desc": "Sätt ner en lägereld för att laga mat",
   "farmersdelight.advancement.use_skillet": "Bärbar matlagning",
@@ -257,7 +231,6 @@
   "farmersdelight.advancement.place_feast.desc": "Vissa måltider är tillräckligt stora för att läggas ner och delas med vänner!",
   "farmersdelight.advancement.master_chef": "Mästerkock",
   "farmersdelight.advancement.master_chef.desc": "Ät varje tillgänglig måltid!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Matlagningsgrytan kokar",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Kniven skär",
   "farmersdelight.subtitles.stove.crackle": "Det sprakar i spisen",
@@ -268,17 +241,14 @@
   "farmersdelight.subtitles.tomato.pick": "Tomater poppar",
   "farmersdelight.subtitles.rotten_tomato.throw": "Rutten tomat flyger",
   "farmersdelight.subtitles.rotten_tomato.hit": "Rutten tomat stänker",
-
   "farmersdelight.block.feast.use_container": "Du behöver en %s för att äta detta.",
   "farmersdelight.block.rice.invalid_placement": "Denna gröda kommer inte att överleva bra utanför grunt vatten.",
   "farmersdelight.block.cutting_board.invalid_item": "Det här verkar inte gå att skära...",
   "farmersdelight.block.cutting_board.invalid_tool": "Kanske med ett annat verktyg...",
   "farmersdelight.block.skillet.invalid_item": "Det här går inte att tillaga...",
   "farmersdelight.item.skillet.how_to_cook": "Använd din andra hand för att hålla ingredienserna!",
-
   "death.attack.farmersdelight.stove": "%1$s var grillad till perfektion",
   "death.attack.farmersdelight.stove.player": "%1$s kastades på grillen av kocken %2$s",
-
   "farmersdelight.jei.cooking": "Matlagning",
   "farmersdelight.jei.cutting": "Skärbräda",
   "farmersdelight.jei.chance": "%1$s%% chans",
@@ -288,5 +258,7 @@
   "farmersdelight.jei.decomposition.accelerators": "Snabbas upp av intilliggande aktivatorer (se nedan)",
   "farmersdelight.jei.info.straw": "En torr växtfiber som används i hantverk. Erhålls genom att skära gräsbevuxna grödor och växter med en kniv.",
   "farmersdelight.jei.info.knife": "Knivar är lätta närstridsvapen. De kan skörda halm från gräs och garantera sekundära droppar från djur.",
-  "farmersdelight.jei.info.ham": "En stor köttbit från en gris eller Hoglins ben. Du behöver något lättare än ett svärd för att skära ett..."
+  "farmersdelight.jei.info.ham": "En stor köttbit från en gris eller Hoglins ben. Du behöver något lättare än ett svärd för att skära ett...",
+  "item.farmersdelight.brown_mushroom_colony": "Brun svampkoloni",
+  "item.farmersdelight.red_mushroom_colony": "Röd svampkoloni"
 }

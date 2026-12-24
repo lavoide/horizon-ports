@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/raw_fishes/cod"
+    {
+      "id": "#c:foods/raw_fishes/cod",
+      "required": false
+    }
   ]
 }

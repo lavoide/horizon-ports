@@ -30,7 +30,6 @@
   "block.farmersdelight.rice_bale": "Бала пиринча",
   "block.farmersdelight.rice_bag": "Џак пиринча",
   "block.farmersdelight.straw_bale": "Бала сламе",
-
   "block.farmersdelight.canvas_sign": "Знак од платна",
   "block.farmersdelight.white_canvas_sign": "Бели знак од платна",
   "block.farmersdelight.orange_canvas_sign": "Наранџасти знак од платна",
@@ -48,7 +47,6 @@
   "block.farmersdelight.green_canvas_sign": "Зелени знак од платна",
   "block.farmersdelight.red_canvas_sign": "Црвени знак од платна",
   "block.farmersdelight.black_canvas_sign": "Црни знак од платна",
-
   "block.farmersdelight.tomatoes": "Парадајз",
   "block.farmersdelight.cabbages": "Купус",
   "block.farmersdelight.onions": "Лук",
@@ -56,7 +54,6 @@
   "block.farmersdelight.rice_panicles": "Усеви пиринча",
   "block.farmersdelight.brown_mushroom_colony": "Колонија браон печурака",
   "block.farmersdelight.red_mushroom_colony": "Колонија црвених печурака",
-
   "block.farmersdelight.wild_cabbages": "Дивљи купус",
   "block.farmersdelight.wild_tomatoes": "Лоза парадајза",
   "block.farmersdelight.wild_onions": "Дивљи лук",
@@ -64,11 +61,9 @@
   "block.farmersdelight.wild_potatoes": "Дивљи кромпир",
   "block.farmersdelight.wild_beetroots": "Морска репа",
   "block.farmersdelight.wild_rice": "Дивљи пиринач",
-
   "block.farmersdelight.apple_pie": "Пита од јабука",
   "block.farmersdelight.sweet_berry_cheesecake": "Чизкејк од слатких бобица",
   "block.farmersdelight.chocolate_pie": "Пита од чоколаде",
-
   "item.farmersdelight.tomato": "Парадајз",
   "item.farmersdelight.cabbage": "Купус",
   "item.farmersdelight.onion": "Лук",
@@ -77,11 +72,9 @@
   "item.farmersdelight.tomato_seeds": "Семе парадајза",
   "item.farmersdelight.rice_panicle": "Метлица пиринча",
   "item.farmersdelight.rotten_tomato": "Трули парадајз",
-
   "item.farmersdelight.straw": "Слама",
   "item.farmersdelight.canvas": "Платно",
   "item.farmersdelight.tree_bark": "Кора дрвета",
-
   "item.farmersdelight.tomato_sauce": "Парадајз сос",
   "item.farmersdelight.fried_egg": "Пржено јаје",
   "item.farmersdelight.milk_bottle": "Боца млека",
@@ -106,7 +99,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Печени јагњећи котлети",
   "item.farmersdelight.ham": "Шунка",
   "item.farmersdelight.smoked_ham": "Димњена шунка",
-
   "item.farmersdelight.pie_crust": "Кора за питу",
   "item.farmersdelight.cake_slice": "Парче торте",
   "item.farmersdelight.apple_pie_slice": "Парче пите од јабука",
@@ -116,15 +108,12 @@
   "item.farmersdelight.sweet_berry_cookie": "Колачић од слатких бобица",
   "item.farmersdelight.honey_cookie": "Медени колачић",
   "item.farmersdelight.melon_popsicle": "Штапић сладолед од лубенице",
-
   "item.farmersdelight.earthworm": "Глиста",
-
   "item.farmersdelight.flint_knife": "Кремени нож",
   "item.farmersdelight.iron_knife": "Гвоздени нож",
   "item.farmersdelight.golden_knife": "Златни нож",
   "item.farmersdelight.diamond_knife": "Дијамантски нож",
   "item.farmersdelight.netherite_knife": "Недеритски нож",
-
   "item.farmersdelight.barbecue_stick": "Роштиљ на штапу",
   "item.farmersdelight.egg_sandwich": "Сендвич са јајима",
   "item.farmersdelight.chicken_sandwich": "Сендвич са пилетином",
@@ -134,7 +123,6 @@
   "item.farmersdelight.dumplings": "Кнедле",
   "item.farmersdelight.stuffed_potato": "Пуњени кромпир",
   "item.farmersdelight.cabbage_rolls": "Купус ролнице",
-
   "item.farmersdelight.cooked_rice": "Кувани пиринач",
   "item.farmersdelight.mixed_salad": "Мешана салата",
   "item.farmersdelight.nether_salad": "Недер салата",
@@ -146,7 +134,6 @@
   "item.farmersdelight.pumpkin_soup": "Супа од бундеве",
   "item.farmersdelight.baked_cod_stew": "Паприкаш од печеног лососа",
   "item.farmersdelight.noodle_soup": "Супа са нудлама",
-
   "item.farmersdelight.bacon_and_eggs": "Јаја и сланина",
   "item.farmersdelight.pasta_with_meatballs": "Тестенина са ћуфтама",
   "item.farmersdelight.pasta_with_mutton_chop": "Тестенина са јагњећим котлетима",
@@ -156,7 +143,6 @@
   "item.farmersdelight.ratatouille": "Рататуј",
   "item.farmersdelight.squid_ink_pasta": "Тестенина са лигњиним мастилом",
   "item.farmersdelight.grilled_salmon": "Пржени лосос",
-
   "block.farmersdelight.roast_chicken_block": "Печено пиле",
   "item.farmersdelight.roast_chicken": "Тањир пилећег печења",
   "block.farmersdelight.stuffed_pumpkin_block": "Пуњена бундева",
@@ -165,30 +151,22 @@
   "item.farmersdelight.honey_glazed_ham": "Тањир глазиране медене шунке",
   "block.farmersdelight.shepherds_pie_block": "Пастирска пита",
   "item.farmersdelight.shepherds_pie": "Тањир пастирске пите",
-
   "item.farmersdelight.dog_food": "Храна за псе",
   "item.farmersdelight.horse_feed": "Храна за коње",
-
   "entity.farmersdelight.rotten_tomato": "Трули парадајз",
-
   "effect.farmersdelight.nourishment": "Ухрањеност",
   "effect.farmersdelight.comfort": "Удобност",
-
   "effect.farmersdelight.nourishment.description": "Спречава губитак глади, осим током коришћења засичћености за исцеливање повреда.",
   "effect.farmersdelight.comfort.description": "Обезбеђује природну регенерацију, без обзира колико си гладан.",
-
   "enchantment.farmersdelight.backstabbing": "Убод у леђа",
   "enchantment.farmersdelight.backstabbing.desc": "Појачава напад приликом удара мете отпозади.",
-
   "itemGroup.farmersdelight": "Паорово одушевљење",
-
   "farmersdelight.container.cooking_pot": "Лонац",
   "farmersdelight.container.cooking_pot.served_on": "Послужено на: %s",
   "farmersdelight.container.cooking_pot.not_heated": "Потребна је топлота испод",
   "farmersdelight.container.cooking_pot.heated": "Загрејано",
   "farmersdelight.container.basket": "Корпа",
   "farmersdelight.container.cabinet": "Ормарић",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Празан",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Садржи 1 порцију:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Садржи %s порција:",
@@ -197,10 +175,8 @@
   "farmersdelight.tooltip.milk_bottle": "Одстрањује 1 ефекат",
   "farmersdelight.tooltip.hot_cocoa": "Одстрањује 1 штетни ефекат",
   "farmersdelight.tooltip.melon_juice": "Мање инстант здравље",
-
   "farmersdelight.advancement.root": "Паорово одушевљење",
   "farmersdelight.advancement.root.desc": "Свет укуса те очекује!",
-
   "farmersdelight.advancement.craft_knife": "Лов и скупљање",
   "farmersdelight.advancement.craft_knife.desc": " Направи нож како би извукао додатне ствари из животиња и биљака",
   "farmersdelight.advancement.harvest_straw": "Косидба",
@@ -215,7 +191,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Са алатом у руци, искористи Даску за сечење како би разложио предмет",
   "farmersdelight.advancement.obtain_netherite_knife": "Ако не можеш поднети топлоту...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Потроши читаву Недерит полугу како би унапредио свој нож! Или изађи из кухиње.",
-
   "farmersdelight.advancement.get_fd_seed": "Усеви дивљине",
   "farmersdelight.advancement.get_fd_seed.desc": "Четири нових усева је могуће пронаћи у дивљини, кроз мноштво клима... или можда унутар ковчега негде.",
   "farmersdelight.advancement.plant_rice": "Умочити своје корене",
@@ -226,7 +201,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Ошишај пунолетну колонију гљива. Да би израсле овако, треба ти веома богата земља...",
   "farmersdelight.advancement.plant_all_crops": "Ротација усева",
   "farmersdelight.advancement.plant_all_crops.desc": "Култивиши сваку биљку повезану са храном коју пронађеш, као што су поврће, воће, гљиве и корење!",
-
   "farmersdelight.advancement.place_campfire": "Ломача запаљена",
   "farmersdelight.advancement.place_campfire.desc": "Постави логорску ватру и испеци нешто хране",
   "farmersdelight.advancement.use_skillet": "Преносиво кување",
@@ -243,7 +217,6 @@
   "farmersdelight.advancement.place_feast.desc": "Неки оброци су довољно велики да их је могуће поставити и поделити са пријатељима!",
   "farmersdelight.advancement.master_chef": "Главни кувар",
   "farmersdelight.advancement.master_chef.desc": "Поједи свако доступно јело!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Лонац кључа",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Нож сече",
   "farmersdelight.subtitles.stove.crackle": "Шпорет пуцкета",
@@ -252,17 +225,14 @@
   "farmersdelight.subtitles.tomato.pick": "Пуцкет парадајза",
   "farmersdelight.subtitles.rotten_tomato.throw": "Трули парадајз лети",
   "farmersdelight.subtitles.rotten_tomato.hit": "Трули парадајз се распрштио",
-
   "farmersdelight.block.feast.use_container": "Потребна ти је %s да би појео ово.",
   "farmersdelight.block.rice.invalid_placement": "Овај усев неће преживети добро изван плитке воде.",
   "farmersdelight.block.cutting_board.invalid_item": "Ово не изгледа као да је могуће исећи...",
   "farmersdelight.block.cutting_board.invalid_tool": "Можда са другим алатом...",
   "farmersdelight.block.skillet.invalid_item": "Ово се неможе испећи...",
   "farmersdelight.item.skillet.how_to_cook": "Искористи другу руку да држиш састојке!",
-
   "death.attack.farmersdelight.stove": "%1$s беше испечен до савршенства",
   "death.attack.farmersdelight.stove.player": "%1$s беше бачен на роштиљ од стране кувара %2$s",
-
   "farmersdelight.jei.cooking": "Кување",
   "farmersdelight.jei.cutting": "Даска за сечење",
   "farmersdelight.jei.chance": "%1$s%% шанса",
@@ -272,5 +242,7 @@
   "farmersdelight.jei.decomposition.accelerators": "Убрзано суседним активаторима (види испод)",
   "farmersdelight.jei.info.straw": "Суво биљно влакно кориштено за производњу. Добијена кошењем травкастих усева и биљака ножем.",
   "farmersdelight.jei.info.knife": "Ножеви су лака оружја за борбу прса у прса. Они могу да сакупљају Сено из трава, и да гарантују споредне ствари од животиња.",
-  "farmersdelight.jei.info.ham": "Велики одрезак меса од ноге Свиње или Хоглина. Биће ти потребно нешто лакше од мача како би исекао један..."
+  "farmersdelight.jei.info.ham": "Велики одрезак меса од ноге Свиње или Хоглина. Биће ти потребно нешто лакше од мача како би исекао један...",
+  "item.farmersdelight.brown_mushroom_colony": "Колонија браон печурака",
+  "item.farmersdelight.red_mushroom_colony": "Колонија црвених печурака"
 }

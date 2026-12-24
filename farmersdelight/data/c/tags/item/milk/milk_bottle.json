@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:milks/milk_bottles"
+    {
+      "id": "#c:milks/milk_bottles",
+      "required": false
+    }
   ]
 }

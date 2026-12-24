@@ -1,12 +1,33 @@
 {
   "values": [
-    "#c:foods/raw_meats/raw_pork",
-    "#c:foods/raw_fishes",
-    "#c:foods/raw_meats/raw_chicken",
-    "#c:foods/raw_meats/raw_beef",
-    "#c:foods/raw_meats/raw_mutton",
-    "#c:eggs",
-    "#c:mushrooms",
+    {
+      "id": "#c:foods/raw_meats/raw_pork",
+      "required": false
+    },
+    {
+      "id": "#c:foods/raw_fishes",
+      "required": false
+    },
+    {
+      "id": "#c:foods/raw_meats/raw_chicken",
+      "required": false
+    },
+    {
+      "id": "#c:foods/raw_meats/raw_beef",
+      "required": false
+    },
+    {
+      "id": "#c:foods/raw_meats/raw_mutton",
+      "required": false
+    },
+    {
+      "id": "#c:eggs",
+      "required": false
+    },
+    {
+      "id": "#c:mushrooms",
+      "required": false
+    },
     "minecraft:carrot",
     "minecraft:potato",
     "minecraft:beetroot"

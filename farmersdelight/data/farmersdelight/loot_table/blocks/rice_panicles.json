@@ -13,15 +13,15 @@
               "condition": {
                 "terms": [
                   {
-                    "block": "farmersdelight:rice_panicles",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "farmersdelight:rice_panicles",
+                    "state": {
                       "age": "3"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   {
                     "predicate": {
-                      "tag": "farmersdelight:tools/knives"
+                      "items": "#farmersdelight:tools/knives"
                     },
                     "type": "minecraft:match_tool"
                   }
@@ -33,11 +33,11 @@
             },
             {
               "condition": {
-                "block": "farmersdelight:rice_panicles",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:rice_panicles",
+                "state": {
                   "age": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "name": "farmersdelight:rice_panicle",
               "type": "minecraft:item"

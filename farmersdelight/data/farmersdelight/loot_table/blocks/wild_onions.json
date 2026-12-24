@@ -7,7 +7,7 @@
             {
               "condition": {
                 "predicate": {
-                  "tag": "c:shears"
+                  "items": "#c:shears"
                 },
                 "type": "minecraft:match_tool"
               },
@@ -43,7 +43,7 @@
           "condition": {
             "term": {
               "predicate": {
-                "tag": "c:shears"
+                "items": "#c:shears"
               },
               "type": "minecraft:match_tool"
             },

@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:sandy_shrub"
+    {
+      "id": "farmersdelight:sandy_shrub",
+      "required": false
+    }
   ]
 }

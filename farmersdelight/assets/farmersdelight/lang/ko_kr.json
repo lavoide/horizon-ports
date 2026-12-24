@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "볏짚 더미",
   "block.farmersdelight.rice_bag": "쌀 자루",
   "block.farmersdelight.straw_bale": "지푸라기 묶음",
-
   "block.farmersdelight.canvas_sign": "천 표지판",
   "block.farmersdelight.white_canvas_sign": "하얀색 천 표지판",
   "block.farmersdelight.orange_canvas_sign": "주황색 천 표지판",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "초록색 천 표지판",
   "block.farmersdelight.red_canvas_sign": "빨간색 천 표지판",
   "block.farmersdelight.black_canvas_sign": "검은색 천 표지판",
-
   "block.farmersdelight.hanging_canvas_sign": "매다는 천 표지판",
   "block.farmersdelight.white_hanging_canvas_sign": "하얀색 매다는 천 표지판",
   "block.farmersdelight.orange_hanging_canvas_sign": "주황색 매다는 천 표지판",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "초록색 매다는 천 표지판",
   "block.farmersdelight.red_hanging_canvas_sign": "빨간색 매다는 천 표지판",
   "block.farmersdelight.black_hanging_canvas_sign": "검은색 매다는 천 표지판",
-
   "block.farmersdelight.budding_tomatoes": "싹 틔우는 토마토",
   "block.farmersdelight.tomatoes": "토마토 덩굴",
   "block.farmersdelight.cabbages": "양배추",
@@ -78,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "벼",
   "block.farmersdelight.brown_mushroom_colony": "갈색 버섯 군집",
   "block.farmersdelight.red_mushroom_colony": "빨간색 버섯 군집",
-
   "block.farmersdelight.sandy_shrub": "거친 관목",
   "block.farmersdelight.wild_cabbages": "야생 양배추",
   "block.farmersdelight.wild_tomatoes": "야생 토마토",
@@ -87,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "야생 감자",
   "block.farmersdelight.wild_beetroots": "야생 비트",
   "block.farmersdelight.wild_rice": "야생 벼",
-
   "block.farmersdelight.apple_pie": "사과 파이",
   "block.farmersdelight.sweet_berry_cheesecake": "달콤한 열매 치즈케이크",
   "block.farmersdelight.chocolate_pie": "초콜릿 파이",
-
   "item.farmersdelight.tomato": "토마토",
   "item.farmersdelight.cabbage": "양배추",
   "item.farmersdelight.onion": "양파",
@@ -100,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "토마토 씨앗",
   "item.farmersdelight.rice_panicle": "벼",
   "item.farmersdelight.rotten_tomato": "썩은 토마토",
-
   "item.farmersdelight.straw": "지푸라기",
   "item.farmersdelight.canvas": "질긴 천",
   "item.farmersdelight.tree_bark": "나무 껍질",
-
   "item.farmersdelight.tomato_sauce": "토마토 소스",
   "item.farmersdelight.fried_egg": "계란 프라이",
   "item.farmersdelight.milk_bottle": "우유 병",
@@ -129,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "익힌 양고기 살점",
   "item.farmersdelight.ham": "햄",
   "item.farmersdelight.smoked_ham": "훈제 햄",
-
   "item.farmersdelight.pie_crust": "파이 껍질",
   "item.farmersdelight.cake_slice": "케이크 조각",
   "item.farmersdelight.apple_pie_slice": "사과 파이 조각",
@@ -140,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "꿀 쿠키",
   "item.farmersdelight.melon_popsicle": "수박바",
   "item.farmersdelight.glow_berry_custard": "발광 열매 커스터드",
-
   "item.farmersdelight.earthworm": "지렁이",
-
   "item.farmersdelight.flint_knife": "부싯돌 식칼",
   "item.farmersdelight.iron_knife": "철 식칼",
   "item.farmersdelight.golden_knife": "금 식칼",
   "item.farmersdelight.diamond_knife": "다이아몬드 식칼",
   "item.farmersdelight.netherite_knife": "네더라이트 식칼",
-
   "item.farmersdelight.barbecue_stick": "바비큐 꼬치",
   "item.farmersdelight.egg_sandwich": "달걀 샌드위치",
   "item.farmersdelight.chicken_sandwich": "닭고기 샌드위치",
@@ -162,7 +150,6 @@
   "item.farmersdelight.cod_roll": "대구 초밥",
   "item.farmersdelight.kelp_roll": "김밥",
   "item.farmersdelight.kelp_roll_slice": "김밥 조각",
-
   "item.farmersdelight.cooked_rice": "밥",
   "item.farmersdelight.mixed_salad": "샐러드",
   "item.farmersdelight.nether_salad": "네더 샐러드",
@@ -175,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "대구 스튜",
   "item.farmersdelight.noodle_soup": "우동",
   "item.farmersdelight.bone_broth": "사골국",
-
   "item.farmersdelight.bacon_and_eggs": "베이컨과 계란 프라이",
   "item.farmersdelight.pasta_with_meatballs": "미트볼 파스타",
   "item.farmersdelight.pasta_with_mutton_chop": "양고기 파스타",
@@ -186,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "오징어 먹물 파스타",
   "item.farmersdelight.grilled_salmon": "구운 연어요리",
   "item.farmersdelight.mushroom_rice": "버섯 볶음밥",
-
   "block.farmersdelight.roast_chicken_block": "로스트 치킨",
   "item.farmersdelight.roast_chicken": "그릇에 담긴 로스트 치킨",
   "block.farmersdelight.stuffed_pumpkin_block": "속 채운 호박",
@@ -196,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "셰퍼드 파이",
   "item.farmersdelight.shepherds_pie": "그릇에 담긴 셰퍼드 파이",
   "block.farmersdelight.rice_roll_medley_block": "모듬 초밥",
-
   "item.farmersdelight.dog_food": "개밥",
   "item.farmersdelight.horse_feed": "말먹이",
-
   "entity.farmersdelight.rotten_tomato": "썩은 토마토",
-
   "effect.farmersdelight.nourishment": "배부름",
   "effect.farmersdelight.comfort": "편안함",
-
   "effect.farmersdelight.nourishment.description": "생명력을 회복할 때를 제외하고 배고픔 수치가 줄어들지 않습니다.",
   "effect.farmersdelight.comfort.description": "배고픔 수치와 상관없이, 생명력을 회복합니다.",
-
   "enchantment.farmersdelight.backstabbing": "암습",
   "enchantment.farmersdelight.backstabbing.desc": "대상을 뒤에서 공격할 때 피해가 증가합니다.",
-
   "itemGroup.farmersdelight": "Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "조리 가능한 아이템 표시 중",
   "farmersdelight.container.cooking_pot": "조리용 냄비",
   "farmersdelight.container.cooking_pot.served_on": "%s이(가) 필요합니다",
@@ -220,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "달궈짐",
   "farmersdelight.container.basket": "바구니",
   "farmersdelight.container.cabinet": "식료품 선반",
-
   "farmersdelight.tooltip.cooking_pot.empty": "비어 있음",
   "farmersdelight.tooltip.cooking_pot.single_serving": "1인분의:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "%s인분의:",
@@ -229,10 +206,8 @@
   "farmersdelight.tooltip.milk_bottle": "효과를 1개 제거합니다",
   "farmersdelight.tooltip.hot_cocoa": "해로운 효과를 1개 제거합니다",
   "farmersdelight.tooltip.melon_juice": "소량의 생명력을 즉시 회복합니다",
-
   "farmersdelight.advancement.root": "Farmer's Delight",
   "farmersdelight.advancement.root.desc": "맛의 세계가 당신을 기다립니다!",
-
   "farmersdelight.advancement.craft_knife": "수렵과 채집",
   "farmersdelight.advancement.craft_knife.desc": "식칼을 제작하여 동식물에서 아이템을 더 많이 얻으세요",
   "farmersdelight.advancement.harvest_straw": "정원 관리",
@@ -247,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "도구를 손에 들고, 도마를 사용해 아이템을 잘라보세요",
   "farmersdelight.advancement.obtain_netherite_knife": "열을 견딜 수 없다면...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "네더라이트 주괴를 사용해 식칼을 강화하세요! 아니면 부엌을 나가세요",
-
   "farmersdelight.advancement.get_fd_seed": "야생의 작물들",
   "farmersdelight.advancement.get_fd_seed.desc": "다양한 생물 군계에서 4가지의 새로운 작물을 찾아보세요... 아니면 상자 속에서요",
   "farmersdelight.advancement.plant_rice": "모내기",
@@ -260,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "완전히 자란 버섯 군집을 가위질하세요. 버섯 군집은 기름진 흙에서 자란다고 합니다...",
   "farmersdelight.advancement.plant_all_crops": "돌려짓기",
   "farmersdelight.advancement.plant_all_crops.desc": "채소, 과일, 뿌리, 버섯 등 음식과 관련된 모든 작물을 재배하세요!",
-
   "farmersdelight.advancement.place_campfire": "모닥불 점화",
   "farmersdelight.advancement.place_campfire.desc": "모닥불을 설치하여 음식을 요리하세요",
   "farmersdelight.advancement.use_skillet": "휴대용 조리기구",
@@ -277,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "몇몇 음식은 너무 커서 내려놓고 친구들과 함께 즐겨야 합니다!",
   "farmersdelight.advancement.master_chef": "마스터 셰프",
   "farmersdelight.advancement.master_chef.desc": "가능한 모든 요리를 먹어보세요!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "냄비가 끓음",
   "farmersdelight.subtitles.cutting_board.knife_cut": "식칼을 사용함",
   "farmersdelight.subtitles.stove.crackle": "난로가 타오름",
@@ -288,7 +260,6 @@
   "farmersdelight.subtitles.tomato.pick": "토마토가 수확됨",
   "farmersdelight.subtitles.rotten_tomato.throw": "썩은 토마토가 날아감",
   "farmersdelight.subtitles.rotten_tomato.hit": "썩은 토마토가 부딪힘",
-
   "farmersdelight.block.feast.use_container": "이 음식은 %s이(가) 필요합니다.",
   "farmersdelight.block.rice.invalid_placement": "이 작물은 얕은 물이 아니면 잘 자라지 않습니다.",
   "farmersdelight.block.cutting_board.invalid_item": "이건 자르지 못할 것 같습니다...",
@@ -297,10 +268,8 @@
   "farmersdelight.block.skillet.underwater": "침수된 상태에서 요리를 할 수 없습니다...",
   "farmersdelight.item.skillet.how_to_cook": "다른 손에 재료를 들고 사용하세요!",
   "farmersdelight.item.skillet.underwater": "수중에서 요리할 수 없습니다...",
-
   "death.attack.farmersdelight.stove": "%1$s이(가) 완벽하게 구워졌습니다",
   "death.attack.farmersdelight.stove.player": "%1$s이(가) 요리사 %2$s에게 조리되었습니다",
-
   "farmersdelight.jei.cooking": "조리",
   "farmersdelight.jei.cutting": "도마",
   "farmersdelight.jei.chance": "%1$s%% 확률",
@@ -308,7 +277,6 @@
   "farmersdelight.jei.decomposition.light": "햇빛에 의해 촉진됨",
   "farmersdelight.jei.decomposition.fluid": "근처 수분에 의해 촉진됨",
   "farmersdelight.jei.decomposition.accelerators": "근처 활성화제에 의해 촉진됨 (아래 참조)",
-
   "farmersdelight.jei.info.straw": "제작에 사용되는 지푸라기입니다. 잔디나 작물을 식칼로 잘라내 얻을 수 있습니다.",
   "farmersdelight.jei.info.knife": "식칼은 빠른 휘두름과 가벼운 피해를 입히는 가벼운 무기입니다.\n\n식칼로 잔디를 잘라 지푸라기를 얻을 수 있고, 동물에게서 추가 전리품을 얻을 수 있습니다.",
   "farmersdelight.jei.info.ham": "돼지나 호글린의 다리를 잘라내어 얻을 수 있습니다.\n\n검보다는 가벼운 칼이 필요할 것 같습니다...",
@@ -318,5 +286,7 @@
   "farmersdelight.jei.info.wild_onions": "양파는 평원과 숲과 같은 따뜻한 지역에서 흔히 발견되는 야생 작물입니다.",
   "farmersdelight.jei.info.wild_potatoes": "감자는 산과 타이가와 같은 추운 지역에서 흔히 발견되는 야생 작물입니다.",
   "farmersdelight.jei.info.wild_tomatoes": "토마토는 사바나와 사막과 같은 건조한 지역에서 흔히 발견되는 야생 작물입니다.",
-  "farmersdelight.jei.info.wild_rice": "벼는 늪지와 정글과 같은 습한 지역의 웅덩이에서 흔히 발견되는 야생 작물입니다."
+  "farmersdelight.jei.info.wild_rice": "벼는 늪지와 정글과 같은 습한 지역의 웅덩이에서 흔히 발견되는 야생 작물입니다.",
+  "item.farmersdelight.brown_mushroom_colony": "갈색 버섯 군집",
+  "item.farmersdelight.red_mushroom_colony": "빨간색 버섯 군집"
 }

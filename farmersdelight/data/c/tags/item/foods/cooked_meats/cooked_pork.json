@@ -1,6 +1,9 @@
 {
   "values": [
     "minecraft:cooked_porkchop",
-    "farmersdelight:cooked_bacon"
+    {
+      "id": "farmersdelight:cooked_bacon",
+      "required": false
+    }
   ]
 }

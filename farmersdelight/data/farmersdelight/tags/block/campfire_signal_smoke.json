@@ -1,6 +1,12 @@
 {
   "values": [
-    "farmersdelight:straw_bale",
-    "farmersdelight:rice_bale"
+    {
+      "id": "farmersdelight:straw_bale",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice_bale",
+      "required": false
+    }
   ]
 }

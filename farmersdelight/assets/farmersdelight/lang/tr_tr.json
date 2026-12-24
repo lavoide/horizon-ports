@@ -30,7 +30,6 @@
   "block.farmersdelight.rice_bale": "Pirinç Balyası",
   "block.farmersdelight.rice_bag": "Pirinç Çuvalı",
   "block.farmersdelight.straw_bale": "Hasır Balyası",
-
   "block.farmersdelight.canvas_sign": "Kanvas Tabela",
   "block.farmersdelight.white_canvas_sign": "Beyaz Kanvas Tabela",
   "block.farmersdelight.orange_canvas_sign": "Turuncu Kanvas Tabela",
@@ -48,7 +47,6 @@
   "block.farmersdelight.green_canvas_sign": "Yeşil Kanvas Tabela",
   "block.farmersdelight.red_canvas_sign": "Kırmızı Kanvas Tabela",
   "block.farmersdelight.black_canvas_sign": "Siyah Kanvas Tabela",
-
   "block.farmersdelight.budding_tomatoes": "Tomurcuklanan Domates Sarmaşığı",
   "block.farmersdelight.tomatoes": "Domates Sarmaşığı",
   "block.farmersdelight.cabbages": "Lahana",
@@ -57,7 +55,6 @@
   "block.farmersdelight.rice_panicles": "Pirinç Salkımları",
   "block.farmersdelight.brown_mushroom_colony": "Kahverengi Mantar Kolonisi",
   "block.farmersdelight.red_mushroom_colony": "Kırmızı Mantar Kolonisi",
-
   "block.farmersdelight.sandy_shrub": "Kumlu Çalı",
   "block.farmersdelight.wild_cabbages": "Yabani Lahana",
   "block.farmersdelight.wild_tomatoes": "Domates Çalısı",
@@ -66,11 +63,9 @@
   "block.farmersdelight.wild_potatoes": "Yabani Patates",
   "block.farmersdelight.wild_beetroots": "Deniz Pancarı",
   "block.farmersdelight.wild_rice": "Yabani Pirinç",
-
   "block.farmersdelight.apple_pie": "Elmalı Turta",
   "block.farmersdelight.sweet_berry_cheesecake": "Tatlı Orman Meyveli Çizkek",
   "block.farmersdelight.chocolate_pie": "Çikolatalı Turta",
-
   "item.farmersdelight.tomato": "Domates",
   "item.farmersdelight.cabbage": "Lahana",
   "item.farmersdelight.onion": "Soğan",
@@ -79,11 +74,9 @@
   "item.farmersdelight.tomato_seeds": "Domates Tohumları",
   "item.farmersdelight.rice_panicle": "Pirinç Salkımı",
   "item.farmersdelight.rotten_tomato": "Çürük Domates",
-
   "item.farmersdelight.straw": "Hasır",
   "item.farmersdelight.canvas": "Kanvas",
   "item.farmersdelight.tree_bark": "Ağaç Kabuğu",
-
   "item.farmersdelight.tomato_sauce": "Domates Sosu",
   "item.farmersdelight.fried_egg": "Sahanda Yumurta",
   "item.farmersdelight.milk_bottle": "Süt Şişesi",
@@ -108,7 +101,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Pişmiş Koyun Eti Pirzola",
   "item.farmersdelight.ham": "Jambon",
   "item.farmersdelight.smoked_ham": "Füme Jambon",
-
   "item.farmersdelight.pie_crust": "Turta Hamuru",
   "item.farmersdelight.cake_slice": "Pasta Dilimi",
   "item.farmersdelight.apple_pie_slice": "Elmalı Turta Dilimi",
@@ -119,15 +111,12 @@
   "item.farmersdelight.honey_cookie": "Ballı Kurabiye",
   "item.farmersdelight.melon_popsicle": "Karpuzlu Meybuz",
   "item.farmersdelight.glow_berry_custard": "Parlayan Meyveli Muhallebi",
-
   "item.farmersdelight.earthworm": "Solucan",
-
   "item.farmersdelight.flint_knife": "Çakmaktaşı Bıçak",
   "item.farmersdelight.iron_knife": "Demir Bıçak",
   "item.farmersdelight.golden_knife": "Altın Bıçak",
   "item.farmersdelight.diamond_knife": "Elmas Bıçak",
   "item.farmersdelight.netherite_knife": "Netherit Bıçak",
-
   "item.farmersdelight.barbecue_stick": "Şişte Barbekü",
   "item.farmersdelight.egg_sandwich": "Yumurtalı Sandviç",
   "item.farmersdelight.chicken_sandwich": "Tavuklu Sandviç",
@@ -141,7 +130,6 @@
   "item.farmersdelight.cod_roll": "Morina Sarması",
   "item.farmersdelight.kelp_roll": "Yosun Sarması",
   "item.farmersdelight.kelp_roll_slice": "Yosun Sarması Dilimi",
-
   "item.farmersdelight.cooked_rice": "Pişmiş Pirinç",
   "item.farmersdelight.mixed_salad": "Karışık Salata",
   "item.farmersdelight.nether_salad": "Nether Salatası",
@@ -154,7 +142,6 @@
   "item.farmersdelight.baked_cod_stew": "Pişmiş Morina Güveç",
   "item.farmersdelight.noodle_soup": "Erişteli Çorba",
   "item.farmersdelight.bone_broth": "Kemik Suyu",
-
   "item.farmersdelight.bacon_and_eggs": "Pastırmalı Yumurta",
   "item.farmersdelight.pasta_with_meatballs": "Köfteli Makarna",
   "item.farmersdelight.pasta_with_mutton_chop": "Koyun Pirzolalı Makarna",
@@ -165,7 +152,6 @@
   "item.farmersdelight.squid_ink_pasta": "Mürekkepli Makarna",
   "item.farmersdelight.grilled_salmon": "Izgara Somon",
   "item.farmersdelight.mushroom_rice": "Mantarlı Pilav",
-
   "block.farmersdelight.roast_chicken_block": "Kızarmış Tavuk",
   "item.farmersdelight.roast_chicken": "Kızarmış Tavuk Tabağı",
   "block.farmersdelight.stuffed_pumpkin_block": "Balkabağı Dolması",
@@ -175,23 +161,16 @@
   "block.farmersdelight.shepherds_pie_block": "Çoban Turtası",
   "item.farmersdelight.shepherds_pie": "Çoban Turtası Tabağı",
   "block.farmersdelight.rice_roll_medley_block": "Karışık Pirinç Sarmaları",
-
   "item.farmersdelight.dog_food": "Köpek Maması",
   "item.farmersdelight.horse_feed": "At Yemi",
-
   "entity.farmersdelight.rotten_tomato": "Çürük Domates",
-
   "effect.farmersdelight.nourishment": "Beslenme",
   "effect.farmersdelight.comfort": "Konfor",
-
   "effect.farmersdelight.nourishment.description": "İyileşmek için doygunluğun kullanıldığı durumlar dışında açlık kaybetmeni önler.",
   "effect.farmersdelight.comfort.description": "Ne kadar aç olursanız olun doğal yenilenme sağlar.",
-
   "enchantment.farmersdelight.backstabbing": "Sırtından Bıçaklama",
   "enchantment.farmersdelight.backstabbing.desc": "Bir hedefe arkadan vururkenki hasarı artırır.",
-
   "itemGroup.farmersdelight": "Çiftçi'nin Keyfi",
-
   "farmersdelight.container.recipe_book.cookable": "Pişirilebilirler Gösteriliyor",
   "farmersdelight.container.cooking_pot": "Tencere",
   "farmersdelight.container.cooking_pot.served_on": "Servis: %s",
@@ -199,7 +178,6 @@
   "farmersdelight.container.cooking_pot.heated": "Isıtılmış",
   "farmersdelight.container.basket": "Sepet",
   "farmersdelight.container.cabinet": "Kiler",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Boş",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Şundan 1 porsiyon içerir:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Şundan %s porsiyon içerir:",
@@ -208,10 +186,8 @@
   "farmersdelight.tooltip.milk_bottle": "1 Etki Siler",
   "farmersdelight.tooltip.hot_cocoa": "1 Zararlı Etki Siler",
   "farmersdelight.tooltip.melon_juice": "Küçük Anında Sağlık",
-
   "farmersdelight.advancement.root": "Çiftçi'nin Keyfi",
   "farmersdelight.advancement.root.desc": "Dünya dolusu lezzetler sizi bekliyor!",
-
   "farmersdelight.advancement.craft_knife": "Avla ve Topla",
   "farmersdelight.advancement.craft_knife.desc": "Bitki ve hayvanlardan ekstra ürün toplamak için bir Bıçak yapın",
   "farmersdelight.advancement.harvest_straw": "Her Şeye Hasırım",
@@ -226,7 +202,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Elinizde bir alet varken, bir öğeyi parçalamak için bir Kesme Tahtası kullanın.",
   "farmersdelight.advancement.obtain_netherite_knife": "Ateşi Kaldıramıyorsan...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Bıçağınızı yükseltmek için bir Netherit Külçesi harcayın. Ya da mutfağı terk edin!",
-
   "farmersdelight.advancement.get_fd_seed": "Yabanın Ekinleri",
   "farmersdelight.advancement.get_fd_seed.desc": "Vahşi doğada, birçok iklimde dört yeni ekin bulunabilir... veya belki bir yerlerde bir sandıkta.",
   "farmersdelight.advancement.plant_rice": "Salın Köklerinizi",
@@ -239,7 +214,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Tamamen olgunlaşmış bir Mantar Kolonisini makasla kesin. Onları bu şekilde yetiştirmek için çok zengin bir toprağa ihtiyacın olacak...",
   "farmersdelight.advancement.plant_all_crops": "Ekin Döngüsü",
   "farmersdelight.advancement.plant_all_crops.desc": "Sebzeler, meyveler, mantarlar veya kökler gibi yiyecekle ilgili bulabileceğiniz her türlü bitkiyi yetiştirin!",
-
   "farmersdelight.advancement.place_campfire": "Ateş Yakıldı",
   "farmersdelight.advancement.place_campfire.desc": "Biraz yemek pişirmek için bir Kamp Ateşi yerleştirin",
   "farmersdelight.advancement.use_skillet": "Portatif Pişirme",
@@ -256,7 +230,6 @@
   "farmersdelight.advancement.place_feast.desc": "Bazı yemekler, yere konulabilecek ve arkadaşlarla paylaşılabilecek kadar büyüktür!",
   "farmersdelight.advancement.master_chef": "Master Chef",
   "farmersdelight.advancement.master_chef.desc": "Mevcut her öğünden bir tane yiyin!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Tencere kaynatıyor",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Bıçak kesti",
   "farmersdelight.subtitles.stove.crackle": "Soba çıtırdıyor",
@@ -267,17 +240,14 @@
   "farmersdelight.subtitles.tomato.pick": "Domates toplandı",
   "farmersdelight.subtitles.rotten_tomato.throw": "Çürük Domates uçuyor",
   "farmersdelight.subtitles.rotten_tomato.hit": "Çürük Domates çarptı",
-
   "farmersdelight.block.feast.use_container": "Bunu yemek için %s gerekli",
   "farmersdelight.block.rice.invalid_placement": "Bu ekin, sığ suların dışında hayatta kalamaz.",
   "farmersdelight.block.cutting_board.invalid_item": "Bu kesilebilir durmuyor...",
   "farmersdelight.block.cutting_board.invalid_tool": "Belki başka bir araçla...",
   "farmersdelight.block.skillet.invalid_item": "Bu pişirilemez...",
   "farmersdelight.item.skillet.how_to_cook": "Malzemeleri tutmak için diğer elinizi kullanın!",
-
   "death.attack.farmersdelight.stove": "%1$s mükemmel bir şekilde cızbız oldu",
   "death.attack.farmersdelight.stove.player": "%1$s, Şef %2$s tarafından ızgaraya atıldı",
-
   "farmersdelight.jei.cooking": "Pişirme",
   "farmersdelight.jei.cutting": "Kesme Tahtası",
   "farmersdelight.jei.chance": "%1$s%% şansla",
@@ -287,5 +257,7 @@
   "farmersdelight.jei.decomposition.accelerators": "Bitişiğindeki etkinleştiriciler tarafından hızlanır (aşağıya bakın)",
   "farmersdelight.jei.info.straw": "Üretimde kullanılabilen kuru bir bitki lifi. Çimenli bitkileri ve bitkileri Bıçak ile keserek elde edilir.",
   "farmersdelight.jei.info.knife": "Bıçaklar hafif yakın dövüş silahlarıdır. Otlardan Saman toplayabilirler ve hayvanlardan düşen ikincil şeyleri garanti edebilirler.",
-  "farmersdelight.jei.info.ham": "Domuz veya Hoglin'in bacağından kesilmiş büyük bir et parçası. Birini kesmek için Kılıçtan daha hafif bir şeye ihtiyacın olacak..."
+  "farmersdelight.jei.info.ham": "Domuz veya Hoglin'in bacağından kesilmiş büyük bir et parçası. Birini kesmek için Kılıçtan daha hafif bir şeye ihtiyacın olacak...",
+  "item.farmersdelight.brown_mushroom_colony": "Kahverengi Mantar Kolonisi",
+  "item.farmersdelight.red_mushroom_colony": "Kırmızı Mantar Kolonisi"
 }

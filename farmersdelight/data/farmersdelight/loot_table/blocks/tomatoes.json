@@ -7,11 +7,11 @@
   "pools": [
     {
       "condition": {
-        "block": "farmersdelight:tomatoes",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:tomatoes",
+        "state": {
           "age": "3"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -42,11 +42,11 @@
     },
     {
       "condition": {
-        "block": "farmersdelight:tomatoes",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:tomatoes",
+        "state": {
           "ropelogged": false
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -59,11 +59,11 @@
     },
     {
       "condition": {
-        "block": "farmersdelight:tomatoes",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:tomatoes",
+        "state": {
           "age": "3"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

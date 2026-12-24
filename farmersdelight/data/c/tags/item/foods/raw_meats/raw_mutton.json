@@ -1,6 +1,9 @@
 {
   "values": [
     "minecraft:mutton",
-    "farmersdelight:mutton_chops"
+    {
+      "id": "farmersdelight:mutton_chops",
+      "required": false
+    }
   ]
 }

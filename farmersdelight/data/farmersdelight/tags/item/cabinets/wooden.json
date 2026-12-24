@@ -1,15 +1,48 @@
 {
   "values": [
-    "farmersdelight:oak_cabinet",
-    "farmersdelight:spruce_cabinet",
-    "farmersdelight:birch_cabinet",
-    "farmersdelight:jungle_cabinet",
-    "farmersdelight:acacia_cabinet",
-    "farmersdelight:dark_oak_cabinet",
-    "farmersdelight:mangrove_cabinet",
-    "farmersdelight:cherry_cabinet",
-    "farmersdelight:bamboo_cabinet",
-    "farmersdelight:crimson_cabinet",
-    "farmersdelight:warped_cabinet"
+    {
+      "id": "farmersdelight:oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:spruce_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:birch_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:jungle_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:acacia_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dark_oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mangrove_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cherry_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bamboo_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:crimson_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:warped_cabinet",
+      "required": false
+    }
   ]
 }

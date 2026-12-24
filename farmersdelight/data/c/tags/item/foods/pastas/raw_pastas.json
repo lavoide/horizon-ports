@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:raw_pasta"
+    {
+      "id": "farmersdelight:raw_pasta",
+      "required": false
+    }
   ]
 }

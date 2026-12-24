@@ -1,6 +1,12 @@
 {
   "values": [
-    "#c:grains/wheats",
-    "#c:grains/rices"
+    {
+      "id": "#c:grains/wheats",
+      "required": false
+    },
+    {
+      "id": "#c:grains/rices",
+      "required": false
+    }
   ]
 }

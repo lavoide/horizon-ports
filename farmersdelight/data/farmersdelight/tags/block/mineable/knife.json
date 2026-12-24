@@ -7,17 +7,44 @@
     "minecraft:jack_o_lantern",
     "minecraft:cobweb",
     "minecraft:cake",
-    "farmersdelight:apple_pie",
-    "farmersdelight:sweet_berry_cheesecake",
-    "farmersdelight:chocolate_pie",
-    "farmersdelight:roast_chicken_block",
-    "farmersdelight:honey_glazed_ham_block",
-    "farmersdelight:shepherds_pie_block",
-    "farmersdelight:rice_roll_medley_block",
+    {
+      "id": "farmersdelight:apple_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sweet_berry_cheesecake",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chocolate_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roast_chicken_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_glazed_ham_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:shepherds_pie_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice_roll_medley_block",
+      "required": false
+    },
     "#minecraft:wool_carpets",
     "#minecraft:wool",
     "#minecraft:candle_cakes",
-    "#farmersdelight:straw_blocks",
-    "#c:mineable/knife"
+    {
+      "id": "#farmersdelight:straw_blocks",
+      "required": false
+    },
+    {
+      "id": "#c:mineable/knife",
+      "required": false
+    }
   ]
 }

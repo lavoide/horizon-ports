@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:foods/vegetables/tomatoes"
+    {
+      "id": "#c:foods/vegetables/tomatoes",
+      "required": false
+    }
   ]
 }

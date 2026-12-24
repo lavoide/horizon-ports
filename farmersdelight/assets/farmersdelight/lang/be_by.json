@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "Цюк рысу",
   "block.farmersdelight.rice_bag": "Мяшок рысу",
   "block.farmersdelight.straw_bale": "Цюк саломы",
-
   "block.farmersdelight.canvas_sign": "Палатняная шыльда",
   "block.farmersdelight.white_canvas_sign": "Белая палатняная шыльда",
   "block.farmersdelight.orange_canvas_sign": "Аранжавая палатняная шыльда",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "Зялёная палатняная шыльда",
   "block.farmersdelight.red_canvas_sign": "Чырвоная палатняная шыльда",
   "block.farmersdelight.black_canvas_sign": "Чорная палатняная шыльда",
-
   "block.farmersdelight.hanging_canvas_sign": "Падвесная палатняная шыльда",
   "block.farmersdelight.white_hanging_canvas_sign": "Белая падвесная палатняная шыльда",
   "block.farmersdelight.orange_hanging_canvas_sign": "Аранжавая падвесная палатняная шыльда",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Зялёная падвесная палатняная шыльда",
   "block.farmersdelight.red_hanging_canvas_sign": "Чырвоная падвесная палатняная шыльда",
   "block.farmersdelight.black_hanging_canvas_sign": "Чорная падвесная палатняная шыльда",
-
   "block.farmersdelight.budding_tomatoes": "Квітучы памідор",
   "block.farmersdelight.tomatoes": "Памідор",
   "block.farmersdelight.cabbages": "Капуста",
@@ -78,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "Каласы рысу",
   "block.farmersdelight.brown_mushroom_colony": "Калонія баравікоў",
   "block.farmersdelight.red_mushroom_colony": "Калонія мухамораў",
-
   "block.farmersdelight.sandy_shrub": "Пустынны куст",
   "block.farmersdelight.wild_cabbages": "Дзікая капуста",
   "block.farmersdelight.wild_tomatoes": "Памідоравы куст",
@@ -87,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "Дзікая бульба",
   "block.farmersdelight.wild_beetroots": "Дзікі бурак",
   "block.farmersdelight.wild_rice": "Дзікі рыс",
-
   "block.farmersdelight.apple_pie": "Яблычны пірог",
   "block.farmersdelight.sweet_berry_cheesecake": "Ягадны чызкейк",
   "block.farmersdelight.chocolate_pie": "Шакаладны пірог",
-
   "item.farmersdelight.tomato": "Памідор",
   "item.farmersdelight.cabbage": "Капуста",
   "item.farmersdelight.onion": "Цыбуля",
@@ -100,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "Насенне памідораў",
   "item.farmersdelight.rice_panicle": "Колас рысу",
   "item.farmersdelight.rotten_tomato": "Гнілы памідор",
-
   "item.farmersdelight.straw": "Салома",
   "item.farmersdelight.canvas": "Палатно",
   "item.farmersdelight.tree_bark": "Кара дрэва",
-
   "item.farmersdelight.tomato_sauce": "Таматны соус",
   "item.farmersdelight.fried_egg": "Яечня",
   "item.farmersdelight.milk_bottle": "Шклянка малака",
@@ -129,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Смажаная адбіўная з бараніны",
   "item.farmersdelight.ham": "Вяндліна",
   "item.farmersdelight.smoked_ham": "Вэнджаная вяндліна",
-
   "item.farmersdelight.pie_crust": "Скарынка для пірага",
   "item.farmersdelight.cake_slice": "Кавалак торта",
   "item.farmersdelight.apple_pie_slice": "Кавалак яблычнага пірага",
@@ -140,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "Мядовае печыва",
   "item.farmersdelight.melon_popsicle": "Кавуновы шарбет",
   "item.farmersdelight.glow_berry_custard": "Пудынг з зіхатлівых ягад",
-
   "item.farmersdelight.earthworm": "Дажджавы чарвяк",
-
   "item.farmersdelight.flint_knife": "Крэмневы нож",
   "item.farmersdelight.iron_knife": "Жалезны нож",
   "item.farmersdelight.golden_knife": "Залаты нож",
   "item.farmersdelight.diamond_knife": "Дыяментавы нож",
   "item.farmersdelight.netherite_knife": "Нэдарытавы нож",
-
   "item.farmersdelight.barbecue_stick": "Барбекю на палачцы",
   "item.farmersdelight.egg_sandwich": "Бутэрброд з яйкам",
   "item.farmersdelight.chicken_sandwich": "Бутэрброд з курацінай",
@@ -162,7 +150,6 @@
   "item.farmersdelight.cod_roll": "Сушы з траскою",
   "item.farmersdelight.kelp_roll": "Макі-ролл",
   "item.farmersdelight.kelp_roll_slice": "Кавалак макі-ролла",
-
   "item.farmersdelight.cooked_rice": "Прыгатаваны рыс",
   "item.farmersdelight.mixed_salad": "Змяшаны салат",
   "item.farmersdelight.nether_salad": "Нэдарскі салат",
@@ -175,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "Тушаная траска",
   "item.farmersdelight.noodle_soup": "Рамэн",
   "item.farmersdelight.bone_broth": "Касцяны булён",
-
   "item.farmersdelight.bacon_and_eggs": "Яечня з беконам",
   "item.farmersdelight.pasta_with_meatballs": "Макароны з фрыкадэлькамі",
   "item.farmersdelight.pasta_with_mutton_chop": "Макароны з адбіўной з бараніны",
@@ -186,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "Макароны з чарніламі спрута",
   "item.farmersdelight.grilled_salmon": "Печаны ласось",
   "item.farmersdelight.mushroom_rice": "Рыс з грыбамі",
-
   "block.farmersdelight.roast_chicken_block": "Запечаная курыца",
   "item.farmersdelight.roast_chicken": "Талерка запечанай курыцы",
   "block.farmersdelight.stuffed_pumpkin_block": "Фаршыраваны гарбуз",
@@ -196,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "Пастухоўскі пірог",
   "item.farmersdelight.shepherds_pie": "Талерка пастухоўскага пірага",
   "block.farmersdelight.rice_roll_medley_block": "Набор сушы",
-
   "item.farmersdelight.dog_food": "Корм для сабак",
   "item.farmersdelight.horse_feed": "Корм для коней",
-
   "entity.farmersdelight.rotten_tomato": "Гнілы памідор",
-
   "effect.farmersdelight.nourishment": "Сытасць",
   "effect.farmersdelight.comfort": "Камфорт",
-
   "effect.farmersdelight.nourishment.description": "Папярэджвае голад, за выключэннем выкарыстання насычанасці для лячэння.",
   "effect.farmersdelight.comfort.description": "Забяспечвае натуральнае аднаўленне, нягледзячы наколькі вы галодныя.",
-
   "enchantment.farmersdelight.backstabbing": "Здрадніцтва",
   "enchantment.farmersdelight.backstabbing.desc": "Павялічвае шкоду пры атацы са спіны.",
-
   "itemGroup.farmersdelight": "Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "Даступныя да прыгатавання",
   "farmersdelight.container.cooking_pot": "Рондаль",
   "farmersdelight.container.cooking_pot.served_on": "Падаецца на: %s",
@@ -220,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "Нагрэты",
   "farmersdelight.container.basket": "Кош",
   "farmersdelight.container.cabinet": "Шафка",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Пусты",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Трымае 1 порцыю:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Трымае %s порцый:",
@@ -229,10 +206,8 @@
   "farmersdelight.tooltip.milk_bottle": "Здымае 1 эфект",
   "farmersdelight.tooltip.hot_cocoa": "Здымае 1 негатыўны эфект",
   "farmersdelight.tooltip.melon_juice": "Невялікае вылячэнне",
-
   "farmersdelight.advancement.root": "Farmer's Delight",
   "farmersdelight.advancement.root.desc": "Свет самых розных смакаў чакае цябе!",
-
   "farmersdelight.advancement.craft_knife": "Палюй і збірай",
   "farmersdelight.advancement.craft_knife.desc": "Стварыце нож каб здабываць больш рэсурсаў з раслін і жывёл",
   "farmersdelight.advancement.harvest_straw": "...і за саломінку ўхопішся",
@@ -247,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Трымая інструмент у руцэ, скарыстуйцеся днушкай, каб апрацаваць прадмет",
   "farmersdelight.advancement.obtain_netherite_knife": "Калі занадта горача...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Патрацьце цэлы нэдарытавы злітак на паляпшэнне нажа. Або прэч з кухні!",
-
   "farmersdelight.advancement.get_fd_seed": "Дзікія расліны",
   "farmersdelight.advancement.get_fd_seed.desc": "У дзікай прыродзе можна знайсці чатыры новых культуры, у розных біёмах... або дзесьці ў куфры.",
   "farmersdelight.advancement.plant_rice": "Акуная карані",
@@ -260,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Састрыжыце дарослую калонію грыбоў. Каб вырасціць цэлую калонію спатрэбіцца вельмі ўрадлівая глеба…",
   "farmersdelight.advancement.plant_all_crops": "Севазварот",
   "farmersdelight.advancement.plant_all_crops.desc": "Вырасціце ўсе харчовыя расліны, такія як агародніна, садавіна або грыбы!",
-
   "farmersdelight.advancement.place_campfire": "Вогнішча запалена",
   "farmersdelight.advancement.place_campfire.desc": "Зрабіце вогнішча каб прыгатаваць трошкі ежы",
   "farmersdelight.advancement.use_skillet": "Пераносная кухня",
@@ -277,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "Некаторыя стравы настолькі вялікія, каб паставіць на стол і падзяліць з сябрамі!",
   "farmersdelight.advancement.master_chef": "Шэф-кухар",
   "farmersdelight.advancement.master_chef.desc": "Паспрабуйце кожную страву!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Рондаль кіпіць",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Нож рэжа",
   "farmersdelight.subtitles.stove.crackle": "Пліта патрэсквае",
@@ -288,17 +260,14 @@
   "farmersdelight.subtitles.tomato.pick": "Памідоры сарваныя",
   "farmersdelight.subtitles.rotten_tomato.throw": "Гнілы памідор ляціць",
   "farmersdelight.subtitles.rotten_tomato.hit": "Гнілы памідор лопнуў",
-
   "farmersdelight.block.feast.use_container": "Вам патрэбна %s каб з’есці гэта.",
   "farmersdelight.block.rice.invalid_placement": "Гэтая расліны не выжыве па-за мелкаводдзем.",
   "farmersdelight.block.cutting_board.invalid_item": "Відаць гэта нельга разрэзаць...",
   "farmersdelight.block.cutting_board.invalid_tool": "Можа з іншым інструментам...",
   "farmersdelight.block.skillet.invalid_item": "Гэта нельга пасмажыць...",
   "farmersdelight.item.skillet.how_to_cook": "Трымайце інгрэдыенты ў другой руцэ!",
-
   "death.attack.farmersdelight.stove": "%1$s быў(-а) засмажаны да прыгаркі",
   "death.attack.farmersdelight.stove.player": "%1$s быў(-а) засмажаны на пліце шэфам %2$s",
-
   "farmersdelight.jei.cooking": "Кулінарыя",
   "farmersdelight.jei.cutting": "Днушка",
   "farmersdelight.jei.chance": "Верагоднасць %1$s%%",
@@ -306,7 +275,6 @@
   "farmersdelight.jei.decomposition.light": "Паскараецца сонцам",
   "farmersdelight.jei.decomposition.fluid": "Паскараецца суседствам з вадою",
   "farmersdelight.jei.decomposition.accelerators": "Паскараецца наступнымі ўзбуджальнікамі (глядзіце ніжэй)",
-
   "farmersdelight.jei.info.straw": "Сухое валакно, якое выкарыстоўваецца ў стварэнні. Атрымліваецца пры збіранні травяных раслін нажом.",
   "farmersdelight.jei.info.knife": "Лёгкая зброя бліжняга бою, з хуткай атакай і нізкай шкодай.\n\nЗ іх дапамогай можна сабіраць салому, і атрымліваць другасную здабычу з жывёл.",
   "farmersdelight.jei.info.ham": "Вялікі кавалак мяса з нагі свінні або гогліна.\n\nВам спатрэбіцца штосьці лягчэй за меч каб атрымаць яго...",
@@ -317,11 +285,9 @@
   "farmersdelight.jei.info.wild_potatoes": "Бульбу звычайна можна знайсці як дзікую расліну ў халодных біёмах, такіх як горы і тайга.",
   "farmersdelight.jei.info.wild_tomatoes": "Памідоры звычайна можна знайсці як дзікую расліну ў сухіх біёмах, такіх як саванны і пустыні.",
   "farmersdelight.jei.info.wild_rice": "Рыс звычайна можна знайсці як дзікую расліну ў вадаёмах вільготных біёмаў, такіх як багна і джунглі.",
-
- "emi.category.farmersdelight.cooking": "Кулінарыя",
+  "emi.category.farmersdelight.cooking": "Кулінарыя",
   "emi.category.farmersdelight.cutting": "Днушка",
   "emi.category.farmersdelight.decomposition": "Гніенне",
-
   "tag.item.c.crops.cabbage": "Капуста",
   "tag.item.c.crops.onion": "Цыбуля",
   "tag.item.c.crops.rice": "Рыс",
@@ -372,7 +338,6 @@
   "tag.item.c.seeds.rice": "Насенне рысу",
   "tag.item.c.seeds.tomato": "Насенне памідору",
   "tag.item.c.tools.knives": "Нож",
-
   "tag.item.c.bread.wheat": "Пшанічны хлеб",
   "tag.item.c.cooked_fishes.cod": "Смажаная траска",
   "tag.item.c.cooked_fishes.salmon": "Смажаны ласось",
@@ -389,7 +354,6 @@
   "tag.item.c.vegetables.onion": "Цыбуля",
   "tag.item.c.vegetables.potato": "Бульба",
   "tag.item.c.vegetables.tomato": "Памідор",
-
   "tag.item.c.grains.rice": "Рысавая крупа",
   "tag.item.c.grains.wheat": "Пшанічная крупа",
   "tag.item.c.milk.milk_bottle": "Вядро малака",
@@ -399,7 +363,6 @@
   "tag.item.c.foods.vegetables.onion": "Цыбуля",
   "tag.item.c.foods.vegetables.potato": "Бульба",
   "tag.item.c.foods.vegetables.tomato": "Памідор",
-
   "tag.item.farmersdelight.cabbage_roll_ingredients": "Інгрэдыенты галубцоў",
   "tag.item.farmersdelight.cabinets": "Шафкі",
   "tag.item.farmersdelight.cabinets.wooden": "Драўляныя шафкі",
@@ -411,5 +374,7 @@
   "tag.item.farmersdelight.straw_harvesters": "Сабірацель саломы",
   "tag.item.farmersdelight.tools.knives": "Нож",
   "tag.item.farmersdelight.wild_crops": "Дзікая расліна",
-  "tag.item.farmersdelight.wolf_prey": "Здабыча воўка"
+  "tag.item.farmersdelight.wolf_prey": "Здабыча воўка",
+  "item.farmersdelight.brown_mushroom_colony": "Калонія баравікоў",
+  "item.farmersdelight.red_mushroom_colony": "Калонія мухамораў"
 }

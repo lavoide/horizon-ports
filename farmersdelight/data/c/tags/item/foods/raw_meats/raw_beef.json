@@ -1,6 +1,9 @@
 {
   "values": [
     "minecraft:beef",
-    "farmersdelight:minced_beef"
+    {
+      "id": "farmersdelight:minced_beef",
+      "required": false
+    }
   ]
 }

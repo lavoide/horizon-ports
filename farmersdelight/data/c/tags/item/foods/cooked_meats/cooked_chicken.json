@@ -1,6 +1,9 @@
 {
   "values": [
     "minecraft:cooked_chicken",
-    "farmersdelight:cooked_chicken_cuts"
+    {
+      "id": "farmersdelight:cooked_chicken_cuts",
+      "required": false
+    }
   ]
 }

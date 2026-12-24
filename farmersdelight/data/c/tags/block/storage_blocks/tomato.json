@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:tomato_crate"
+    {
+      "id": "farmersdelight:tomato_crate",
+      "required": false
+    }
   ]
 }

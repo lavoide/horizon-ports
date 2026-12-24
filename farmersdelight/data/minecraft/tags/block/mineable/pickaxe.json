@@ -1,7 +1,16 @@
 {
   "values": [
-    "farmersdelight:stove",
-    "farmersdelight:cooking_pot",
-    "farmersdelight:skillet"
+    {
+      "id": "farmersdelight:stove",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooking_pot",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:skillet",
+      "required": false
+    }
   ]
 }

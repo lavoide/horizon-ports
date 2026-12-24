@@ -2,11 +2,11 @@
   "pools": [
     {
       "condition": {
-        "block": "farmersdelight:shepherds_pie_block",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:shepherds_pie_block",
+        "state": {
           "servings": "4"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -20,11 +20,11 @@
     {
       "condition": {
         "term": {
-          "block": "farmersdelight:shepherds_pie_block",
-          "properties": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:shepherds_pie_block",
+          "state": {
             "servings": "4"
-          },
-          "type": "minecraft:block_state_property"
+          }
         },
         "type": "minecraft:inverted"
       },

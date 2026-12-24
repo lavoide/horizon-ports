@@ -1,6 +1,12 @@
 {
   "values": [
-    "farmersdelight:organic_compost",
-    "farmersdelight:rich_soil"
+    {
+      "id": "farmersdelight:organic_compost",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rich_soil",
+      "required": false
+    }
   ]
 }

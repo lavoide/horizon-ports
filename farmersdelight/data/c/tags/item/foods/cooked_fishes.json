@@ -1,6 +1,12 @@
 {
   "values": [
-    "#c:foods/cooked_fishes/cod",
-    "#c:foods/cooked_fishes/salmon"
+    {
+      "id": "#c:foods/cooked_fishes/cod",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_fishes/salmon",
+      "required": false
+    }
   ]
 }

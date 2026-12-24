@@ -2,7 +2,13 @@
   "values": [
     "minecraft:magma_block",
     "minecraft:lava_cauldron",
-    "farmersdelight:stove",
-    "#farmersdelight:tray_heat_sources"
+    {
+      "id": "farmersdelight:stove",
+      "required": false
+    },
+    {
+      "id": "#farmersdelight:tray_heat_sources",
+      "required": false
+    }
   ]
 }

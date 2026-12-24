@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "Bale o' Rice",
   "block.farmersdelight.rice_bag": "Sack o' Rice",
   "block.farmersdelight.straw_bale": "Bale o' Fiber",
-
   "block.farmersdelight.canvas_sign": "Seal o' sails",
   "block.farmersdelight.white_canvas_sign": "Seal o' white sails",
   "block.farmersdelight.orange_canvas_sign": "Seal o' orange sails",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "Seal o' green sails",
   "block.farmersdelight.red_canvas_sign": "Seal o' red sails",
   "block.farmersdelight.black_canvas_sign": "Seal o' black sails",
-
   "block.farmersdelight.canvas_wall_sign": "Wall seal o' sails",
   "block.farmersdelight.white_canvas_wall_sign": "Wall seal o' white sails",
   "block.farmersdelight.orange_canvas_wall_sign": "Wall seal o' orange sails",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_canvas_wall_sign": "Wall seal o' green sails",
   "block.farmersdelight.red_canvas_wall_sign": "Wall seal o' red sails",
   "block.farmersdelight.black_canvas_wall_sign": "Wall seal o' black sails",
-
   "block.farmersdelight.hanging_canvas_sign": "Danglin' seal o' sails",
   "block.farmersdelight.white_hanging_canvas_sign": "Danglin' seal o' white sails",
   "block.farmersdelight.orange_hanging_canvas_sign": "Danglin' seal o' orange sails",
@@ -87,7 +84,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Danglin' seal o' green sails",
   "block.farmersdelight.red_hanging_canvas_sign": "Danglin' seal o' red sails",
   "block.farmersdelight.black_hanging_canvas_sign": "Danglin' seal o' black sails",
-
   "block.farmersdelight.wall_hanging_canvas_sign": "Wall danglin' seal o' sails",
   "block.farmersdelight.white_wall_hanging_canvas_sign": "Wall danglin' seal o' white sails",
   "block.farmersdelight.orange_wall_hanging_canvas_sign": "Wall danglin' seal o' orange sails",
@@ -105,7 +101,6 @@
   "block.farmersdelight.green_wall_hanging_canvas_sign": "Wall danglin' seal o' green sails",
   "block.farmersdelight.red_wall_hanging_canvas_sign": "Wall danglin' seal o' red sails",
   "block.farmersdelight.black_wall_hanging_canvas_sign": "Wall danglin' seal o' black sails",
-
   "block.farmersdelight.budding_tomatoes": "Buddin' Tomato Vine",
   "block.farmersdelight.tomatoes": "Tomato Vine",
   "block.farmersdelight.cabbages": "Leafer Harvest",
@@ -114,7 +109,6 @@
   "block.farmersdelight.rice_panicles": "Rice Harvest",
   "block.farmersdelight.brown_mushroom_colony": "Infestation o' Tarnished Shrooms",
   "block.farmersdelight.red_mushroom_colony": "Infestation o' Scarlet Shrooms",
-
   "block.farmersdelight.sandy_shrub": "Shrub o' the Beach",
   "block.farmersdelight.wild_cabbages": "Bush o' Green Leafs",
   "block.farmersdelight.wild_tomatoes": "Tomato Bramble",
@@ -123,11 +117,9 @@
   "block.farmersdelight.wild_potatoes": "Bush o' Flowering Tater",
   "block.farmersdelight.wild_beetroots": "Buried Bloody Potato",
   "block.farmersdelight.wild_rice": "Soggy Weed o' Rice",
-
   "block.farmersdelight.apple_pie": "Tart o' Apple Mash",
   "block.farmersdelight.sweet_berry_cheesecake": "Cheesy Tart o' Land Capers",
   "block.farmersdelight.chocolate_pie": "Tart o' Cacao",
-
   "item.farmersdelight.tomato": "Tomato",
   "item.farmersdelight.cabbage": "Head o' Leafer",
   "item.farmersdelight.onion": "Stink Bulb",
@@ -136,11 +128,9 @@
   "item.farmersdelight.tomato_seeds": "Seeds o' Tomatoes",
   "item.farmersdelight.rice_panicle": "Ear o' Rice",
   "item.farmersdelight.rotten_tomato": "Rottin' Tomato",
-
   "item.farmersdelight.straw": "Fiber",
   "item.farmersdelight.canvas": "Sail Cloth",
   "item.farmersdelight.tree_bark": "Bark o' Timber",
-
   "item.farmersdelight.tomato_sauce": "Squash'd Tomatoes",
   "item.farmersdelight.fried_egg": "Charred Egg",
   "item.farmersdelight.milk_bottle": "Bottle o' Bovine Juice",
@@ -165,7 +155,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Cooked Lamb Chops",
   "item.farmersdelight.ham": "Hog's Leg",
   "item.farmersdelight.smoked_ham": "Charred Hog's Leg",
-
   "item.farmersdelight.pie_crust": "Tart Crust",
   "item.farmersdelight.cake_slice": "Slice o' Duff",
   "item.farmersdelight.apple_pie_slice": "Cut Tart o' Apple Mash",
@@ -176,15 +165,12 @@
   "item.farmersdelight.honey_cookie": "Bee Nectar Biscuit",
   "item.farmersdelight.melon_popsicle": "Frozen Melon in a Peg",
   "item.farmersdelight.glow_berry_custard": "Creamy Glowin' Capers",
-
   "item.farmersdelight.earthworm": "Landgrubber",
-
   "item.farmersdelight.flint_knife": "Dagger o' Pointy Rock",
   "item.farmersdelight.iron_knife": "Dagger o' Steel",
   "item.farmersdelight.golden_knife": "Dagger o' Gold",
   "item.farmersdelight.diamond_knife": "Dagger o' Diamond",
   "item.farmersdelight.netherite_knife": "Blackbeard's Dagger",
-
   "item.farmersdelight.barbecue_stick": "Roasted Goods in a Peg",
   "item.farmersdelight.egg_sandwich": "Charred Eggs in a Bun",
   "item.farmersdelight.chicken_sandwich": "Fowl Meat in a Bun",
@@ -198,7 +184,6 @@
   "item.farmersdelight.cod_roll": "Roll'd Cod Cut",
   "item.farmersdelight.kelp_roll": "Kelpy Blanket",
   "item.farmersdelight.kelp_roll_slice": "Wee Kelpy Blanket",
-
   "item.farmersdelight.cooked_rice": "Bowl o' Boiled Rice",
   "item.farmersdelight.mixed_salad": "Bowl o' Leafy Veggies",
   "item.farmersdelight.nether_salad": "Bowl o' Unearthly Shrooms",
@@ -211,7 +196,6 @@
   "item.farmersdelight.baked_cod_stew": "Fisherman's Feast",
   "item.farmersdelight.noodle_soup": "Kelpy Soup wit' Noodles",
   "item.farmersdelight.bone_broth": "Brine o' Bone",
-
   "item.farmersdelight.bacon_and_eggs": "Hog n' Egg",
   "item.farmersdelight.pasta_with_meatballs": "Meatwads n' Noodles",
   "item.farmersdelight.pasta_with_mutton_chop": "Mutton n' Noodles",
@@ -222,7 +206,6 @@
   "item.farmersdelight.squid_ink_pasta": "Kraken's Briny Noodles",
   "item.farmersdelight.grilled_salmon": "Captain's Salmon Platter",
   "item.farmersdelight.mushroom_rice": "Shroom n' Rice",
-
   "block.farmersdelight.roast_chicken_block": "Stuff'd Fowl Roast",
   "item.farmersdelight.roast_chicken": "Stuff'd Fowl Roast Platter",
   "block.farmersdelight.stuffed_pumpkin_block": "Stuff'd Gourd",
@@ -232,23 +215,16 @@
   "block.farmersdelight.shepherds_pie_block": "Sheep Herder's Specialty",
   "item.farmersdelight.shepherds_pie": "Sheep Herder's Specialty Platter",
   "block.farmersdelight.rice_roll_medley_block": "All Kinds o' Ricey Rolls",
-
   "item.farmersdelight.dog_food": "Hound's Chow",
   "item.farmersdelight.horse_feed": "Land Beast's Hay",
-
   "entity.farmersdelight.rotten_tomato": "Rottin' Tomato",
-
   "effect.farmersdelight.nourishment": "Belly's Full",
   "effect.farmersdelight.comfort": "Heart's Warm",
-
   "effect.farmersdelight.nourishment.description": "Ye can't get hungry, lest yer belly be digestin' food ta heal ye.",
   "effect.farmersdelight.comfort.description": "Yer body gon' heal up slowly, no matter if ye're starvin' or not.",
-
   "enchantment.farmersdelight.backstabbing": "Mutiny",
   "enchantment.farmersdelight.backstabbing.desc": "Strikes true at the heart o' yer victim, be their backs turned on ye.",
-
   "itemGroup.farmersdelight": "Farmer's Delight",
-
   "farmersdelight.container.recipe_book.cookable": "Revealing Cookable Grub",
   "farmersdelight.container.cooking_pot": "Pot o' Grub",
   "farmersdelight.container.cooking_pot.served_on": "Grab yerself a: %s",
@@ -256,7 +232,6 @@
   "farmersdelight.container.cooking_pot.heated": "All fired up",
   "farmersdelight.container.basket": "Basket",
   "farmersdelight.container.cabinet": "Cabinet",
-
   "farmersdelight.tooltip.cooking_pot.empty": "'Tis empty!",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Haulin' one bunch o':",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Haulin' %s bunches o':",
@@ -265,10 +240,8 @@
   "farmersdelight.tooltip.milk_bottle": "Scrub Off 1 Effect",
   "farmersdelight.tooltip.hot_cocoa": "Scrub Off 1 Cursed Ache",
   "farmersdelight.tooltip.melon_juice": "Wee Quick Healin'",
-
   "farmersdelight.advancement.root": "Farmer's Delight",
   "farmersdelight.advancement.root.desc": "A great sea o' flavor awaits ye!",
-
   "farmersdelight.advancement.craft_knife": "Plunder n' Pillage",
   "farmersdelight.advancement.craft_knife.desc": "Make yerself a Dagger ta plunder more bounty from plant an' animal alike",
   "farmersdelight.advancement.harvest_straw": "Weavin' Rigging",
@@ -283,7 +256,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Wield yer tool o' choice, an' chop up a thing in the Choppin' Block",
   "farmersdelight.advancement.obtain_netherite_knife": "If Ye Dive Too Deep...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Ye might just get yer dagger decked in Blackbeard's Alloy! But beware, lest ye incur his wrath...",
-
   "farmersdelight.advancement.get_fd_seed": "Crops o' the Wild",
   "farmersdelight.advancement.get_fd_seed.desc": "Rumours sing o' four veggies growin' wild in many lands... but ye bet they got 'em in booty somewhere!",
   "farmersdelight.advancement.plant_rice": "Soggy Weeds",
@@ -296,7 +268,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Shear up a shroom infestation. Harr, they only grow this crazy in some real rich filth...",
   "farmersdelight.advancement.plant_all_crops": "Landlubber's Bounty",
   "farmersdelight.advancement.plant_all_crops.desc": "Sow them foodie plants o' all kinds: veggies, 'shrooms, tubers an' fruits!",
-
   "farmersdelight.advancement.place_campfire": "Bonfire Lit",
   "farmersdelight.advancement.place_campfire.desc": "Warm yerself an' yer food around a Campfire",
   "farmersdelight.advancement.use_skillet": "Fryin' Over Yonder",
@@ -313,7 +284,6 @@
   "farmersdelight.advancement.place_feast.desc": "Aye, some grubs be big enough ta put down an' serve a whole crew!",
   "farmersdelight.advancement.master_chef": "Grand Frigate's Cook",
   "farmersdelight.advancement.master_chef.desc": "Have a taste o' every grub ye can get yer hook on!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Pot o' Grub boils",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Dagger slashes",
   "farmersdelight.subtitles.stove.crackle": "Grille crackles",
@@ -324,7 +294,6 @@
   "farmersdelight.subtitles.tomato.pick": "Tomatoes pop",
   "farmersdelight.subtitles.rotten_tomato.throw": "Rottin' Tomato flies",
   "farmersdelight.subtitles.rotten_tomato.hit": "Rottin' Tomato splatters",
-
   "farmersdelight.block.feast.use_container": "Oi! Ye need a %s ta eat this grub!",
   "farmersdelight.block.rice.invalid_placement": "This here seed will need a nice puddle o' water ta thrive.",
   "farmersdelight.block.cutting_board.invalid_item": "No good reason ta chop this thingy...",
@@ -333,10 +302,8 @@
   "farmersdelight.block.skillet.underwater": "Hafta drain all that bilge off first...",
   "farmersdelight.item.skillet.how_to_cook": "Hoist yer grub by yer other hand ta cook it!",
   "farmersdelight.item.skillet.underwater": "Why are ye tryin' ta fry under the sea?",
-
   "death.attack.farmersdelight.stove": "%1$s got charr'd up in a grille",
   "death.attack.farmersdelight.stove.player": "%1$s got grilled in the hands o' Chef %2$s",
-
   "farmersdelight.jei.cooking": "Cookin'",
   "farmersdelight.jei.cutting": "Choppin' Block",
   "farmersdelight.jei.chance": "Yer odds be %1$s%%",
@@ -344,7 +311,6 @@
   "farmersdelight.jei.decomposition.light": "Leave it by the mornin' sun",
   "farmersdelight.jei.decomposition.fluid": "Leave it by the ship's bilge",
   "farmersdelight.jei.decomposition.accelerators": "Leave it near decayin' stuffs (see below)",
-
   "farmersdelight.jei.info.dough": "Ta mix some Raw Hard Tack, ye can drench some Wheat in a Pail o' Bilge. Fer some reason, the bilge never goes down...",
   "farmersdelight.jei.info.straw": "Dry an' firm, good fer makin' ropes. Run yer dagger by them grasses, both crop an' wild, ta get some.",
   "farmersdelight.jei.info.knife": "Daggers make fer a quick slashin'!\n\nSlay a beast ta always get a piece o' its other drops, or chop grasses an' wheats ta get Fiber.",
@@ -355,5 +321,7 @@
   "farmersdelight.jei.info.wild_onions": "Stink Bulbs can be spotted sproutin' in mild land. Set sail ta forests n' plains!",
   "farmersdelight.jei.info.wild_potatoes": "Taters can be spotted sproutin' in frigid land. Set sail ta mountains n' taigas!",
   "farmersdelight.jei.info.wild_tomatoes": "Tomatoes can be spotted sproutin' in hot, hot land. Set sail ta deserts n' savannas!",
-  "farmersdelight.jei.info.wild_rice": "Rice weeds can be spotted swimmin' by the shallow waters o' swamps n' jungles."
+  "farmersdelight.jei.info.wild_rice": "Rice weeds can be spotted swimmin' by the shallow waters o' swamps n' jungles.",
+  "item.farmersdelight.brown_mushroom_colony": "Infestation o' Tarnished Shrooms",
+  "item.farmersdelight.red_mushroom_colony": "Infestation o' Scarlet Shrooms"
 }

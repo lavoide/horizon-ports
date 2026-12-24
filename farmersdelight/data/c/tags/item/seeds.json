@@ -1,7 +1,16 @@
 {
   "values": [
-    "#c:seeds/cabbage",
-    "#c:seeds/rice",
-    "#c:seeds/tomato"
+    {
+      "id": "#c:seeds/cabbage",
+      "required": false
+    },
+    {
+      "id": "#c:seeds/rice",
+      "required": false
+    },
+    {
+      "id": "#c:seeds/tomato",
+      "required": false
+    }
   ]
 }

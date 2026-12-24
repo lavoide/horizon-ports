@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:grains/wheats"
+    {
+      "id": "#c:grains/wheats",
+      "required": false
+    }
   ]
 }

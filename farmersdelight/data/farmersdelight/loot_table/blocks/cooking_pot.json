@@ -11,9 +11,6 @@
             {
               "source": "block_entity",
               "type": "minecraft:copy_name"
-            },
-            {
-              "type": "farmersdelight:copy_meal"
             }
           ],
           "name": "farmersdelight:cooking_pot",

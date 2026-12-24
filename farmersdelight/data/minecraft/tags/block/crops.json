@@ -1,8 +1,20 @@
 {
   "values": [
-    "farmersdelight:cabbages",
-    "farmersdelight:onions",
-    "farmersdelight:rice_panicles",
-    "farmersdelight:budding_tomatoes"
+    {
+      "id": "farmersdelight:cabbages",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onions",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice_panicles",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:budding_tomatoes",
+      "required": false
+    }
   ]
 }

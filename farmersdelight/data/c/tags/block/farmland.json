@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "farmersdelight:rich_soil_farmland"
+    {
+      "id": "farmersdelight:rich_soil_farmland",
+      "required": false
+    }
   ]
 }

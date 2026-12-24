@@ -33,7 +33,6 @@
   "block.farmersdelight.rice_bale": "Midado",
   "block.farmersdelight.rice_bag": "Mikaban",
   "block.farmersdelight.straw_bale": "Djotrimundado",
-
   "block.farmersdelight.canvas_sign": "Djotrimun Kototumam",
   "block.farmersdelight.white_canvas_sign": "Shiro Kototumam",
   "block.farmersdelight.orange_canvas_sign": "Portokali Kototumam",
@@ -51,7 +50,6 @@
   "block.farmersdelight.green_canvas_sign": "Midori Kototumam",
   "block.farmersdelight.red_canvas_sign": "Ros Kototumam",
   "block.farmersdelight.black_canvas_sign": "Kuro Kototumam",
-
   "block.farmersdelight.hanging_canvas_sign": "Djotrimun Shankototumam",
   "block.farmersdelight.white_hanging_canvas_sign": "Shiro Shankototumam",
   "block.farmersdelight.orange_hanging_canvas_sign": "Portokali Shankototumam",
@@ -69,7 +67,6 @@
   "block.farmersdelight.green_hanging_canvas_sign": "Midori Shankototumam",
   "block.farmersdelight.red_hanging_canvas_sign": "Ros Shankototumam",
   "block.farmersdelight.black_hanging_canvas_sign": "Kuro Shankototumam",
-
   "block.farmersdelight.budding_tomatoes": "Harblumejena Pomodorospadaruti",
   "block.farmersdelight.tomatoes": "Pomodoro",
   "block.farmersdelight.cabbages": "Erba",
@@ -78,7 +75,6 @@
   "block.farmersdelight.rice_panicles": "Miruti",
   "block.farmersdelight.brown_mushroom_colony": "Brunmanitariklani",
   "block.farmersdelight.red_mushroom_colony": "Rosmanitariklani",
-
   "block.farmersdelight.sandy_shrub": "Sanmjahruti",
   "block.farmersdelight.wild_cabbages": "Dasos Erba",
   "block.farmersdelight.wild_tomatoes": "Pomodoro Mjahruti",
@@ -87,11 +83,9 @@
   "block.farmersdelight.wild_potatoes": "Dasos Kartofel",
   "block.farmersdelight.wild_beetroots": "Dasos Roranja",
   "block.farmersdelight.wild_rice": "Dasos Mi",
-
   "block.farmersdelight.apple_pie": "Ringotorta",
   "block.farmersdelight.sweet_berry_cheesecake": "Sotfrautnen Uscitorta",
   "block.farmersdelight.chocolate_pie": "Chokitorta",
-
   "item.farmersdelight.tomato": "Pomodoro",
   "item.farmersdelight.cabbage": "Erba",
   "item.farmersdelight.onion": "Oishifraut",
@@ -100,11 +94,9 @@
   "item.farmersdelight.tomato_seeds": "Pomodoropie",
   "item.farmersdelight.rice_panicle": "Mi Blumeklani",
   "item.farmersdelight.rotten_tomato": "Flanpomodoro",
-
   "item.farmersdelight.straw": "Djotrimun",
   "item.farmersdelight.canvas": "Djotrimunleti",
   "item.farmersdelight.tree_bark": "Baumpjel",
-
   "item.farmersdelight.tomato_sauce": "Pomodorosausi",
   "item.farmersdelight.fried_egg": "Kunjajena Jaice",
   "item.farmersdelight.milk_bottle": "Gjunjubaksu",
@@ -129,7 +121,6 @@
   "item.farmersdelight.cooked_mutton_chops": "Kunjajena Lammassjottel",
   "item.farmersdelight.ham": "Shiosjot",
   "item.farmersdelight.smoked_ham": "Junjajena Shiosjot",
-
   "item.farmersdelight.pie_crust": "Tortapjel",
   "item.farmersdelight.cake_slice": "Tortatel",
   "item.farmersdelight.apple_pie_slice": "Ringotortatel",
@@ -140,15 +131,12 @@
   "item.farmersdelight.honey_cookie": "Mjaltkekso",
   "item.farmersdelight.melon_popsicle": "Gua Sotupash",
   "item.farmersdelight.glow_berry_custard": "Kirkasfrautnenpana",
-
   "item.farmersdelight.earthworm": "Terbagge",
-
   "item.farmersdelight.flint_knife": "Honohadji Aistio",
   "item.farmersdelight.iron_knife": "Jerkat Aistio",
   "item.farmersdelight.golden_knife": "Gelt Aistio",
   "item.farmersdelight.diamond_knife": "Helenaishi Aistio",
   "item.farmersdelight.netherite_knife": "Netherstof Aistio",
-
   "item.farmersdelight.barbecue_stick": "Namting na Vjetka",
   "item.farmersdelight.egg_sandwich": "Jaicenipan",
   "item.farmersdelight.chicken_sandwich": "Torinipan",
@@ -162,7 +150,6 @@
   "item.farmersdelight.cod_roll": "Shirosakanakroll",
   "item.farmersdelight.kelp_roll": "Mareletikroll",
   "item.farmersdelight.kelp_roll_slice": "Mareletikrolltel",
-
   "item.farmersdelight.cooked_rice": "Kunjajena Mi",
   "item.farmersdelight.mixed_salad": "Viskena Salat",
   "item.farmersdelight.nether_salad": "Nethersalat",
@@ -175,7 +162,6 @@
   "item.farmersdelight.baked_cod_stew": "Kunjajena Shirosakanasta",
   "item.farmersdelight.noodle_soup": "Etletsta",
   "item.farmersdelight.bone_broth": "Ponesta",
-
   "item.farmersdelight.bacon_and_eggs": "Bacon and Eggs",
   "item.farmersdelight.pasta_with_meatballs": "Etlet mit Sjotmjah",
   "item.farmersdelight.pasta_with_mutton_chop": "Etlet mit Lammassjottel",
@@ -186,7 +172,6 @@
   "item.farmersdelight.squid_ink_pasta": "Majakahjenkuro-etlet",
   "item.farmersdelight.grilled_salmon": "Honojena Honosakana",
   "item.farmersdelight.mushroom_rice": "Manitarimi",
-
   "block.farmersdelight.roast_chicken_block": "Honojena Toridado",
   "item.farmersdelight.roast_chicken": "Nampol fu Honojena Tori",
   "block.farmersdelight.stuffed_pumpkin_block": "Stofena Achorfrautdado",
@@ -196,23 +181,16 @@
   "block.farmersdelight.shepherds_pie_block": "Tserena Sjot mit Bambajena Kartofel Dado",
   "item.farmersdelight.shepherds_pie": "Nampol fu Tserena Sjot mit Bambajena Kartofel",
   "block.farmersdelight.rice_roll_medley_block": "Nampol fu Mikroll",
-
   "item.farmersdelight.dog_food": "Huinnamting",
   "item.farmersdelight.horse_feed": "Hengestnamting",
-
   "entity.farmersdelight.rotten_tomato": "Flanpomodoro",
-
   "effect.farmersdelight.nourishment": "Vonanamting",
   "effect.farmersdelight.comfort": "Poheiwa",
-
   "effect.farmersdelight.nourishment.description": "Lakinaj mahaminus oharemauge, linaj bruk oharemauge per reforma.",
   "effect.farmersdelight.comfort.description": "Nasi shiknu razbengvona, awen li du ohare.",
-
   "enchantment.farmersdelight.backstabbing": "Hinavras",
   "enchantment.farmersdelight.backstabbing.desc": "Mahaplus arkatai li arka hina fu jenadjin.",
-
   "itemGroup.farmersdelight": "Glaudai fu Nunchangdjin",
-
   "farmersdelight.container.recipe_book.cookable": "Mahase Dekikunjating",
   "farmersdelight.container.cooking_pot": "Kunjastakline",
   "farmersdelight.container.cooking_pot.served_on": "Mahase na: %s",
@@ -220,7 +198,6 @@
   "farmersdelight.container.cooking_pot.heated": "Vapa",
   "farmersdelight.container.basket": "Lanz",
   "farmersdelight.container.cabinet": "Tingbaksu",
-
   "farmersdelight.tooltip.cooking_pot.empty": "Ohare",
   "farmersdelight.tooltip.cooking_pot.single_serving": "Har 1 tel fu:",
   "farmersdelight.tooltip.cooking_pot.many_servings": "Har %s tel fu:",
@@ -229,10 +206,8 @@
   "farmersdelight.tooltip.milk_bottle": "Keshite 1 taikena",
   "farmersdelight.tooltip.hot_cocoa": "Keshite 1 waruitaikena",
   "farmersdelight.tooltip.melon_juice": "Pallik pluszdorvanen",
-
   "farmersdelight.advancement.root": "Glaudai fu Nunchangdjin",
   "farmersdelight.advancement.root.desc": "Velt fu smaktropos ventima per du!",
-
   "farmersdelight.advancement.craft_knife": "Vras au Bidra",
   "farmersdelight.advancement.craft_knife.desc": "Maha aistio per bidra plusting ruti au dur kara",
   "farmersdelight.advancement.harvest_straw": "Sada na Djotrimun",
@@ -247,7 +222,6 @@
   "farmersdelight.advancement.use_cutting_board.desc": "Med ilo ine hant, bruk Tserpol au perpa ting.",
   "farmersdelight.advancement.obtain_netherite_knife": "Li Du Dekinaj Jam Mit Vapazma...",
   "farmersdelight.advancement.obtain_netherite_knife.desc": "Bruk ein netheritdadonen per mahaplusbra aistio! Os da skekso kunjaraum.",
-
   "farmersdelight.advancement.get_fd_seed": "Ruti Fu Dados",
   "farmersdelight.advancement.get_fd_seed.desc": "Du deki fina kjere neo ruti ine dados, na mangedai lant... os glaubi ine baksu ine afto velt.",
   "farmersdelight.advancement.plant_rice": "Mokri Nunchang",
@@ -260,7 +234,6 @@
   "farmersdelight.advancement.get_mushroom_colony.desc": "Bruk tsambliznets na halrupnejena manitariklani",
   "farmersdelight.advancement.plant_all_crops": "Ruti Bidradjin",
   "farmersdelight.advancement.plant_all_crops.desc": "Rupne al namtingruti du deki finna, tatoeba ovoshi, manitari auauau",
-
   "farmersdelight.advancement.place_campfire": "Honobetnen Nasidan",
   "farmersdelight.advancement.place_campfire.desc": "Nasi honobetnen au kunja namting",
   "farmersdelight.advancement.use_skillet": "Kunja Alplas!",
@@ -277,7 +250,6 @@
   "farmersdelight.advancement.place_feast.desc": "Jokunamting deki nasijena grun sore stur lagom au du deki anta tel mik made!",
   "farmersdelight.advancement.master_chef": "Tsuad Kunjadjin!",
   "farmersdelight.advancement.master_chef.desc": "Nam al namting!",
-
   "farmersdelight.subtitles.cooking_pot.boil": "Kunjastakline ber",
   "farmersdelight.subtitles.cutting_board.knife_cut": "Aistio tser",
   "farmersdelight.subtitles.stove.crackle": "Honopol razkiva",
@@ -288,7 +260,6 @@
   "farmersdelight.subtitles.tomato.pick": "Pomodoro lasa",
   "farmersdelight.subtitles.rotten_tomato.throw": "Flanpomodoro ljetta",
   "farmersdelight.subtitles.rotten_tomato.hit": "Flanpomodoro bamba",
-
   "farmersdelight.block.feast.use_container": "Du treng %s per nam afto.",
   "farmersdelight.block.rice.invalid_placement": "Afto ruti dekinaj vona bra mit nil ishke.",
   "farmersdelight.block.cutting_board.invalid_item": "Afto dekinaj tser...",
@@ -297,10 +268,8 @@
   "farmersdelight.block.skillet.underwater": "Dekinaj kunja li ine ishke...",
   "farmersdelight.item.skillet.how_to_cook": "Bruk ander hant per nasi kunjating!",
   "farmersdelight.item.skillet.underwater": "Dekinaj kunja li ine ishke...",
-
   "death.attack.farmersdelight.stove": "%1$s kunjajena na festabra",
   "death.attack.farmersdelight.stove.player": "%1$s nasijena na kunjapol na kunjadjin %2$s made",
-
   "farmersdelight.jei.cooking": "Kunja",
   "farmersdelight.jei.cutting": "Tser",
   "farmersdelight.jei.chance": "%1$s%% tabunzma",
@@ -308,7 +277,6 @@
   "farmersdelight.jei.decomposition.light": "Mahabistra solkirkas kara",
   "farmersdelight.jei.decomposition.fluid": "Mahabistra akote ishke kara",
   "farmersdelight.jei.decomposition.accelerators": "Mahabistra akote Mahabistradado kara (da se una)",
-
   "farmersdelight.jei.info.straw": "Mokrinaj rutisjen du bruk li du mahajena ting. Du deki gha kara afto: tser munlyk ruti mit aistio.",
   "farmersdelight.jei.info.knife": "Liht krigbrukting, mit bistra slag au chisai arkatai.\n\nAfto deki bidra djotrimun mun kara, au bidra nis ting dur kara.",
   "farmersdelight.jei.info.ham": "Stur tel du sjot fu jalaka fu svinja os hoglin kara.\n\nDu treng ting ka plusliht kana katana per tser afto...",
@@ -318,5 +286,7 @@
   "farmersdelight.jei.info.wild_onions": "Du deki finna dasos oishifraut ine dasos au munauki.",
   "farmersdelight.jei.info.wild_potatoes": "Du deki finna dasos kartofel ine berg au taiga.",
   "farmersdelight.jei.info.wild_tomatoes": "Du deki finna dasos pomodoro ine sandai au vapapol.",
-  "farmersdelight.jei.info.wild_rice": "Du deki finna dasos mi ine satter au pluidasos."
+  "farmersdelight.jei.info.wild_rice": "Du deki finna dasos mi ine satter au pluidasos.",
+  "item.farmersdelight.brown_mushroom_colony": "Brunmanitariklani",
+  "item.farmersdelight.red_mushroom_colony": "Rosmanitariklani"
 }

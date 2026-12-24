@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:wild_rice"
+    {
+      "id": "farmersdelight:wild_rice",
+      "required": false
+    }
   ]
 }

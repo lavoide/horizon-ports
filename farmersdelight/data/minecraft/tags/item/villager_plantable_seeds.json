@@ -1,7 +1,16 @@
 {
   "values": [
-    "farmersdelight:cabbage_seeds",
-    "farmersdelight:tomato_seeds",
-    "farmersdelight:onion"
+    {
+      "id": "farmersdelight:cabbage_seeds",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato_seeds",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion",
+      "required": false
+    }
   ]
 }

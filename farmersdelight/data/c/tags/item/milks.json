@@ -1,6 +1,12 @@
 {
   "values": [
-    "#c:milks/milk_buckets",
-    "#c:milks/milk_bottles"
+    {
+      "id": "#c:milks/milk_buckets",
+      "required": false
+    },
+    {
+      "id": "#c:milks/milk_bottles",
+      "required": false
+    }
   ]
 }

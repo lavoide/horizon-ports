@@ -1,10 +1,28 @@
 {
   "values": [
-    "#c:foods/cooked_meats/cooked_bacon",
-    "#c:foods/cooked_meats/cooked_beef",
-    "#c:foods/cooked_meats/cooked_chicken",
-    "#c:foods/cooked_meats/cooked_eggs",
-    "#c:foods/cooked_meats/cooked_mutton",
-    "#c:foods/cooked_meats/cooked_pork"
+    {
+      "id": "#c:foods/cooked_meats/cooked_bacon",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_meats/cooked_beef",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_meats/cooked_chicken",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_meats/cooked_eggs",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_meats/cooked_mutton",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cooked_meats/cooked_pork",
+      "required": false
+    }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "farmersdelight:straw"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.3
+          },
+          {
+            "type": "minecraft:match_tool",
+            "predicate": {
+              "items": "#c:tools/knives"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

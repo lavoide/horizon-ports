@@ -1,5 +1,8 @@
 {
   "values": [
-    "farmersdelight:cabbage_seeds"
+    {
+      "id": "farmersdelight:cabbage_seeds",
+      "required": false
+    }
   ]
 }
