@@ -672,7 +672,7 @@ impl BlockPart for Placement {
         let block = level.state_block(event.state)?.to_string();
         let ctx = event.context;
         let toward = opposite(ctx.face);
-        let horizontal = || match ((ctx.yaw / 90.0 + 0.5).floor() as i32) & 3 {
+        let horizontal = || match ((place_yaw(ctx) / 90.0 + 0.5).floor() as i32) & 3 {
             0 => "south",
             1 => "west",
             2 => "north",
@@ -1141,22 +1141,22 @@ impl Hooks for Mod {
         }
         // The connector answers for its network, a cable connector for its connector's network.
         let conn = r.block_key(CONNECTOR);
-        r.block_capability(&ITEMS, &conn, |host, at: BlockSide, _, _| {
+        r.block_capability_offer(&ITEMS, &conn, |_, _, _, _, _, offer| offer_items(offer, |host, at: BlockSide| {
             // Not the asker's own inventory: a hopper on the connector is on its network too.
             let asker = at.side.map(|d| add(at.pos, vec_of(d)));
             let invs: Vec<Inv> = network(host, at.level, at.pos).into_iter().filter(|i| Some(i.pos) != asker).collect();
             Some(Box::new(Merged { level: at.level, invs }) as Box<dyn ResourceHandler<ItemResource>>)
-        });
+        }));
         for cc in CABLE_CONNECTORS {
             let key = r.block_key(cc);
-            r.block_capability(&ITEMS, &key, |host, at: BlockSide, _, _| {
+            r.block_capability_offer(&ITEMS, &key, |_, _, _, _, _, offer| offer_items(offer, |host, at: BlockSide| {
                 let (_, master) = cable_walk(&*host, at.level, at.pos, true);
                 let invs = network(host, at.level, master?);
                 Some(Box::new(Merged { level: at.level, invs }) as Box<dyn ResourceHandler<ItemResource>>)
-            });
+            }));
         }
         let proxy = r.block_key(PROXY);
-        r.block_capability(&ITEMS, &proxy, |host, at: BlockSide, _, _| {
+        r.block_capability_offer(&ITEMS, &proxy, |_, _, _, _, _, offer| offer_items(offer, |host, at: BlockSide| {
             let f = facing_of(&*host, at.level, at.pos)?;
             if at.side == Some(f) {
                 return None;
@@ -1166,7 +1166,7 @@ impl Hooks for Mod {
                 return None;
             }
             Some(Box::new(Forward { level: at.level, inv }) as Box<dyn ResourceHandler<ItemResource>>)
-        });
+        }));
         r.payload_handlers()
             .registrar("1")
             .optional()
@@ -1347,4 +1347,52 @@ mod tests {
         assert_eq!(group(1234567), "1,234,567");
         assert_eq!(group(12), "12");
     }
+}
+
+// Since Nightly c666da0 (2026-12-20) a placement's view is in `source`: a player's yaw, pitch and sneaking, or a
+// directional placer's direction (dispensers). These read it as UseOnContext/DirectionalPlaceContext do.
+#[allow(dead_code)]
+fn place_yaw(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { yaw, .. } => yaw,
+        mod_api::PlacementSource::Directional { direction } => match direction {
+            mod_api::Direction::South => 0.0, mod_api::Direction::West => 90.0, mod_api::Direction::East => 270.0,
+            _ => 180.0,
+        },
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_pitch(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { pitch, .. } => pitch,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Up } => -90.0,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Down } => 90.0,
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_sneaking(c: &mod_api::PlacementContext) -> bool {
+    matches!(c.source, mod_api::PlacementSource::Player { sneaking: true, .. })
+}
+
+// Since Nightly c666da0 (2026-12-20) a block capability provider offers a handler built later, and a presence query
+// (a hopper looking for an inventory) only sees the offer. The old provider runs in the builder; when it has nothing,
+// an empty handler (no slots) stands in, so a hopper finds nothing to move, as before.
+fn offer_items(
+    offer: &mut mod_api::CapabilityOffer<'_, dyn ResourceHandler<ItemResource>>,
+    build: impl FnOnce(&mut dyn ServerHost, BlockSide) -> Option<Box<dyn ResourceHandler<ItemResource>>> + 'static,
+) {
+    offer.offer(move |host, at| build(host, at).unwrap_or_else(|| Box::new(NoItems)));
+}
+
+struct NoItems;
+
+impl ResourceHandler<ItemResource> for NoItems {
+    fn size(&self, _: &mut dyn ServerHost) -> usize { 0 }
+    fn resource(&self, _: &mut dyn ServerHost, _: usize) -> Option<ItemResource> { None }
+    fn amount(&self, _: &mut dyn ServerHost, _: usize) -> u32 { 0 }
+    fn capacity(&self, _: &mut dyn ServerHost, _: usize, _: &ItemResource) -> u32 { 0 }
+    fn insert(&self, _: &mut dyn ServerHost, _: &mod_api::Transaction, _: usize, _: &ItemResource, _: u32) -> u32 { 0 }
+    fn extract(&self, _: &mut dyn ServerHost, _: &mod_api::Transaction, _: usize, _: &ItemResource, _: u32) -> u32 { 0 }
 }
