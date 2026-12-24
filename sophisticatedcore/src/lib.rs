@@ -512,7 +512,7 @@ impl BlockPart for StorageBlock {
         let block = level.state_block(event.state)?.to_string();
         let kind = storage::kind_of_block(&block)?;
         let ctx = event.context;
-        let facing = storage::placement_facing(kind.family, ctx.yaw, ctx.pitch, ctx.face);
+        let facing = storage::placement_facing(kind.family, place_yaw(ctx), place_pitch(ctx), ctx.face);
         let current = level.state_string(event.state)?;
         let rest = current.split_once('[').map(|(_, r)| r.trim_end_matches(']').to_string()).unwrap_or_default();
         let mut props: Vec<String> = rest.split(',').filter(|kv| !kv.is_empty() && !kv.starts_with("facing=")).map(str::to_string).collect();
@@ -627,9 +627,9 @@ impl Hooks for Mod {
             let key = r.block_key(s.id);
             r.block_part(key, StorageBlock(self.shared.clone()));
             r.block_container(&key, ModContainer { slots: 1, ..Default::default() });
-            r.block_capability_before_game(&ITEMS, &key, |host, at: BlockSide, _, _| {
+            r.block_capability_offer_before_game(&ITEMS, &key, |_, _, _, _, _, offer| offer_items(offer, |host, at: BlockSide| {
                 storage::Handler::new(&*host, at.level, at.pos).map(|h| Box::new(h) as Box<dyn ResourceHandler<ItemResource>>)
-            });
+            }));
             storage_blocks.push(s.id);
         }
         if !storage_blocks.is_empty() {
@@ -819,4 +819,52 @@ impl Hooks for Mod {
             eprintln!("[sophisticatedcore] open: {e:?}");
         }
     }
+}
+
+// Since Nightly c666da0 (2026-12-20) a placement's view is in `source`: a player's yaw, pitch and sneaking, or a
+// directional placer's direction (dispensers). These read it as UseOnContext/DirectionalPlaceContext do.
+#[allow(dead_code)]
+fn place_yaw(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { yaw, .. } => yaw,
+        mod_api::PlacementSource::Directional { direction } => match direction {
+            mod_api::Direction::South => 0.0, mod_api::Direction::West => 90.0, mod_api::Direction::East => 270.0,
+            _ => 180.0,
+        },
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_pitch(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { pitch, .. } => pitch,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Up } => -90.0,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Down } => 90.0,
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_sneaking(c: &mod_api::PlacementContext) -> bool {
+    matches!(c.source, mod_api::PlacementSource::Player { sneaking: true, .. })
+}
+
+// Since Nightly c666da0 (2026-12-20) a block capability provider offers a handler built later, and a presence query
+// (a hopper looking for an inventory) only sees the offer. The old provider runs in the builder; when it has nothing,
+// an empty handler (no slots) stands in, so a hopper finds nothing to move, as before.
+fn offer_items(
+    offer: &mut mod_api::CapabilityOffer<'_, dyn ResourceHandler<ItemResource>>,
+    build: impl FnOnce(&mut dyn ServerHost, BlockSide) -> Option<Box<dyn ResourceHandler<ItemResource>>> + 'static,
+) {
+    offer.offer(move |host, at| build(host, at).unwrap_or_else(|| Box::new(NoItems)));
+}
+
+struct NoItems;
+
+impl ResourceHandler<ItemResource> for NoItems {
+    fn size(&self, _: &mut dyn ServerHost) -> usize { 0 }
+    fn resource(&self, _: &mut dyn ServerHost, _: usize) -> Option<ItemResource> { None }
+    fn amount(&self, _: &mut dyn ServerHost, _: usize) -> u32 { 0 }
+    fn capacity(&self, _: &mut dyn ServerHost, _: usize, _: &ItemResource) -> u32 { 0 }
+    fn insert(&self, _: &mut dyn ServerHost, _: &mod_api::Transaction, _: usize, _: &ItemResource, _: u32) -> u32 { 0 }
+    fn extract(&self, _: &mut dyn ServerHost, _: &mod_api::Transaction, _: usize, _: &ItemResource, _: u32) -> u32 { 0 }
 }

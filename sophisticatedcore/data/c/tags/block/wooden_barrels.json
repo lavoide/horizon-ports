@@ -1,11 +1,29 @@
 {
   "replace": false,
   "values": [
-    "sophisticatedstorage:barrel",
-    "sophisticatedstorage:copper_barrel",
-    "sophisticatedstorage:iron_barrel",
-    "sophisticatedstorage:gold_barrel",
-    "sophisticatedstorage:diamond_barrel",
-    "sophisticatedstorage:netherite_barrel"
+    {
+      "id": "sophisticatedstorage:barrel",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:copper_barrel",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:iron_barrel",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:gold_barrel",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:diamond_barrel",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:netherite_barrel",
+      "required": false
+    }
   ]
 }

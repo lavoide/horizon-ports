@@ -1,11 +1,29 @@
 {
   "replace": false,
   "values": [
-    "sophisticatedstorage:chest",
-    "sophisticatedstorage:copper_chest",
-    "sophisticatedstorage:iron_chest",
-    "sophisticatedstorage:gold_chest",
-    "sophisticatedstorage:diamond_chest",
-    "sophisticatedstorage:netherite_chest"
+    {
+      "id": "sophisticatedstorage:chest",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:copper_chest",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:iron_chest",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:gold_chest",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:diamond_chest",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:netherite_chest",
+      "required": false
+    }
   ]
 }

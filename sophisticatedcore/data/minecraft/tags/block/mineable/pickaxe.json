@@ -1,16 +1,49 @@
 {
   "replace": false,
   "values": [
-    "sophisticatedstorage:shulker_box",
-    "sophisticatedstorage:copper_shulker_box",
-    "sophisticatedstorage:iron_shulker_box",
-    "sophisticatedstorage:gold_shulker_box",
-    "sophisticatedstorage:diamond_shulker_box",
-    "sophisticatedstorage:netherite_shulker_box",
-    "sophisticatedstorage:controller",
-    "sophisticatedstorage:storage_link",
-    "sophisticatedstorage:storage_io",
-    "sophisticatedstorage:storage_input",
-    "sophisticatedstorage:storage_output"
+    {
+      "id": "sophisticatedstorage:shulker_box",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:copper_shulker_box",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:iron_shulker_box",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:gold_shulker_box",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:diamond_shulker_box",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:netherite_shulker_box",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:controller",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_link",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_io",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_input",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:storage_output",
+      "required": false
+    }
   ]
 }
