@@ -28,7 +28,7 @@ pub(crate) fn share_key(game: &mut Game<'_>, key: KeyCode) -> bool {
         return false;
     };
     let batch = HudBatch::new(size, game.settings.gui_scale_inputs());
-    let Some(slot) = game.slot_at(&batch, game.cursor.0, game.cursor.1) else {
+    let Some(slot) = game.slot_at(&batch, game.cursor.input().0, game.cursor.input().1) else {
         return false;
     };
     let Some(stack) = game.slot_view(slot).filter(|s| s.count > 0 && &*s.item != "minecraft:air") else {
