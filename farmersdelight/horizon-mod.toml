@@ -10,7 +10,7 @@
 # modifiers (straw and scavenging with a knife, its chest loot; 0.5.2).
 id = "farmersdelight"
 name = "Farmer's Delight"
-version = "0.5.5"
+version = "0.5.6"
 description = "Cooking, farming and food: stoves, cooking pots, skillets, cutting boards, crops and meals (Farmer's Delight 2.4.1 by vectorwing, MehVahdJukaar, MerchantPug)"
 authors = ["vectorwing", "MehVahdJukaar", "MerchantPug"]
 api = "0.2"
