@@ -16,6 +16,7 @@
 //!   foods' own effects (`consume_effect`), Comfort, Nourishment, the stove's burn and the
 //!   propelplant (`player_tick_post`), the cabinets' open state (`mod_container_viewers`), the
 //!   work level hooks hand over (`server_tick`), the add-ons' loot (`loot_table_load`).
+mod layers;
 mod fd;
 
 use mod_api::serde_json::json;
@@ -219,6 +220,18 @@ impl ItemPart for Placer {
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("farmersdelight", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("farmersdelight", event);
+    }
+
     fn register(&self, r: &mut dyn Registrar, cx: &RegistrationContext) {
         let has = |ns: &str| {
             ns == "farmersdelight"
