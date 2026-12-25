@@ -301,12 +301,12 @@ fn lock<T>(m: &Mutex<T>) -> std::sync::MutexGuard<'_, T> {
 
 /// A menu button: an item and its component patch, made a stack by `stacks`.
 #[derive(Clone, Debug)]
-pub struct Button {
+pub struct MenuButton {
     item: String,
     patch: Compound,
 }
 
-fn button(item: &str, name: &str, lore: &[String], glint: bool) -> Option<Button> {
+fn button(item: &str, name: &str, lore: &[String], glint: bool) -> Option<MenuButton> {
     let mut patch = Compound::new();
     patch.insert(
         "minecraft:custom_name".into(),
@@ -332,11 +332,11 @@ fn button(item: &str, name: &str, lore: &[String], glint: bool) -> Option<Button
             Tag::List(vec![Tag::String("minecraft:attribute_modifiers".into()), Tag::String("minecraft:enchantments".into())]),
         )]),
     );
-    Some(Button { item: item.to_owned(), patch })
+    Some(MenuButton { item: item.to_owned(), patch })
 }
 
 /// The buttons as item stacks.
-fn stacks(host: &dyn Host, buttons: Vec<Option<Button>>) -> Vec<Option<ItemStack>> {
+fn stacks(host: &dyn Host, buttons: Vec<Option<MenuButton>>) -> Vec<Option<ItemStack>> {
     buttons
         .into_iter()
         .map(|b| {
@@ -350,7 +350,7 @@ fn stacks(host: &dyn Host, buttons: Vec<Option<Button>>) -> Vec<Option<ItemStack
         })
         .collect()
 }
-fn filler() -> Option<Button> {
+fn filler() -> Option<MenuButton> {
     button("minecraft:gray_stained_glass_pane", " ", &[], false)
 }
 fn deg(v: f32) -> String {
@@ -364,8 +364,8 @@ fn blocks(v: f64) -> String {
 }
 
 /// The 54 slots of the menu for `stand`, as `session` shows it.
-fn items(stand: &Stand, s: &Session, creative: bool) -> Vec<Option<Button>> {
-    let mut v: Vec<Option<Button>> = (0..54).map(|_| filler()).collect();
+fn items(stand: &Stand, s: &Session, creative: bool) -> Vec<Option<MenuButton>> {
+    let mut v: Vec<Option<MenuButton>> = (0..54).map(|_| filler()).collect();
     for (i, (tab, label, icon)) in TABS.iter().enumerate() {
         v[i] = button(icon, label, &[], *tab == s.tab);
     }

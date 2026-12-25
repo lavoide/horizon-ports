@@ -1,4 +1,4 @@
-Armor Statues for Horizon 26.3 (version 0.4.0)
+Armor Statues for Horizon 26.4.1 (version 0.4.1)
 
 A port of Armor Statues 8.0.6 by Fuzs.
 Original source: https://github.com/Fuzss/armorstatues
@@ -6,7 +6,7 @@ Original licence: MPL-2.0
 
 Ported to Horizon by lavoide: the rules are re-implemented in Rust on Horizon's mod API (no Java
 code is included). This port is distributed under the same licence as the original (MPL-2.0); the licence text is in LICENSE. Built
-against Horizon's exact-build SDK dd67b76ff23e28c6d8e21859df600d31572f81a0.
+against Horizon's exact-build SDK ee172b7b26ebc080a62d0914363e5e3c4de68c84.
 
 The original's assets licence (LICENSE-ASSETS.md, All Rights Reserved) doesn't apply: this package
 carries no assets from it. Poses and texts come from the bundled Puzzles Lib (also Fuzs, MPL-2.0).
