@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_shovel",
-    "mythicupgrades:citrine_shovel",
-    "mythicupgrades:topaz_shovel",
-    "mythicupgrades:peridot_shovel",
-    "mythicupgrades:ruby_shovel",
-    "mythicupgrades:sapphire_shovel",
-    "mythicupgrades:jade_shovel",
-    "mythicupgrades:ametrine_shovel"
+    {
+      "id": "mythicupgrades:aquamarine_shovel",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_shovel",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_shovel",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_shovel",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_shovel",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_shovel",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_shovel",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_shovel",
+      "required": false
+    }
   ]
 }

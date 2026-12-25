@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_sword",
-    "mythicupgrades:citrine_sword",
-    "mythicupgrades:topaz_sword",
-    "mythicupgrades:peridot_sword",
-    "mythicupgrades:ruby_sword",
-    "mythicupgrades:sapphire_sword",
-    "mythicupgrades:jade_sword",
-    "mythicupgrades:ametrine_sword"
+    {
+      "id": "mythicupgrades:aquamarine_sword",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_sword",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_sword",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_sword",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_sword",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_sword",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_sword",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_sword",
+      "required": false
+    }
   ]
 }

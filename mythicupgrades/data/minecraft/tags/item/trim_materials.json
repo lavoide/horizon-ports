@@ -1,13 +1,40 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_crystal_shard",
-    "mythicupgrades:citrine_crystal_shard",
-    "mythicupgrades:topaz_crystal_shard",
-    "mythicupgrades:peridot_crystal_shard",
-    "mythicupgrades:ruby_crystal_shard",
-    "mythicupgrades:sapphire_crystal_shard",
-    "mythicupgrades:jade_crystal_shard",
-    "mythicupgrades:ametrine_crystal_shard",
-    "mythicupgrades:necoium_ingot"
+    {
+      "id": "mythicupgrades:aquamarine_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:necoium_ingot",
+      "required": false
+    }
   ]
 }

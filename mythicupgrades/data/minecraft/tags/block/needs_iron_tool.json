@@ -1,28 +1,100 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_ore",
-    "mythicupgrades:deepslate_aquamarine_ore",
-    "mythicupgrades:aquamarine_block",
-    "mythicupgrades:citrine_ore",
-    "mythicupgrades:deepslate_citrine_ore",
-    "mythicupgrades:citrine_block",
-    "mythicupgrades:topaz_ore",
-    "mythicupgrades:deepslate_topaz_ore",
-    "mythicupgrades:topaz_block",
-    "mythicupgrades:peridot_ore",
-    "mythicupgrades:deepslate_peridot_ore",
-    "mythicupgrades:peridot_block",
-    "mythicupgrades:ruby_ore",
-    "mythicupgrades:ruby_block",
-    "mythicupgrades:sapphire_ore",
-    "mythicupgrades:sapphire_block",
-    "mythicupgrades:jade_ore",
-    "mythicupgrades:jade_block",
-    "mythicupgrades:ametrine_ore",
-    "mythicupgrades:ametrine_block",
-    "mythicupgrades:necoium_ore",
-    "mythicupgrades:deepslate_necoium_ore",
-    "mythicupgrades:necoium_block",
-    "mythicupgrades:raw_necoium_block"
+    {
+      "id": "mythicupgrades:aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:deepslate_aquamarine_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:aquamarine_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:deepslate_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:deepslate_topaz_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:deepslate_peridot_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:necoium_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:deepslate_necoium_ore",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:necoium_block",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:raw_necoium_block",
+      "required": false
+    }
   ]
 }

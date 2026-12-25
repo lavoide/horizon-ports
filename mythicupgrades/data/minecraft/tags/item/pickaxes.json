@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_pickaxe",
-    "mythicupgrades:citrine_pickaxe",
-    "mythicupgrades:topaz_pickaxe",
-    "mythicupgrades:peridot_pickaxe",
-    "mythicupgrades:ruby_pickaxe",
-    "mythicupgrades:sapphire_pickaxe",
-    "mythicupgrades:jade_pickaxe",
-    "mythicupgrades:ametrine_pickaxe"
+    {
+      "id": "mythicupgrades:aquamarine_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_pickaxe",
+      "required": false
+    }
   ]
 }

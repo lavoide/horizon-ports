@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_boots",
-    "mythicupgrades:citrine_boots",
-    "mythicupgrades:topaz_boots",
-    "mythicupgrades:peridot_boots",
-    "mythicupgrades:ruby_boots",
-    "mythicupgrades:sapphire_boots",
-    "mythicupgrades:jade_boots",
-    "mythicupgrades:ametrine_boots"
+    {
+      "id": "mythicupgrades:aquamarine_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_boots",
+      "required": false
+    }
   ]
 }

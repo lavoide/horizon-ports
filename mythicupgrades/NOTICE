@@ -1,4 +1,4 @@
-Mythic Upgrades for Horizon 26.3 (version 0.2.0)
+Mythic Upgrades for Horizon 26.4.1 (version 0.2.1)
 
 A port of Mythic Upgrades 5.1.1 (Fabric, Minecraft 1.20.1) by TriQue (fabric.mod.json "authors", gradle.properties
 mod_author).
@@ -10,5 +10,5 @@ https://github.com/TriQue06/mythic-upgrades-1.20.x (its copyright line names no 
 Ported to Horizon by lavoide: the rules (budding crystal growth, ore experience, the armour set effects, the tool
 effects, the end city loot) are re-implemented in Rust on Horizon's mod API, and the content (blocks, items,
 textures, models, sounds, loot, recipes, tags, trims, worldgen) is carried over from the original jar and converted
-to 26.3's formats. This port is distributed under the same licence as the original (MIT); the licence text is in
-LICENSE. Built against Horizon's exact-build SDK dd67b76ff23e28c6d8e21859df600d31572f81a0.
+to 26.4.1's formats. This port is distributed under the same licence as the original (MIT); the licence text is in
+LICENSE. Built against Horizon's exact-build SDK ee172b7b26ebc080a62d0914363e5e3c4de68c84.

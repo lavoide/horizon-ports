@@ -8,11 +8,11 @@
             {
               "add": false,
               "condition": {
-                "block": "mythicupgrades:topaz_schist_slab",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "mythicupgrades:topaz_schist_slab",
+                "state": {
                   "type": "double"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2.0,
               "type": "minecraft:set_count"

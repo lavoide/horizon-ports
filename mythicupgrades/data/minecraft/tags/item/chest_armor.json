@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_chestplate",
-    "mythicupgrades:citrine_chestplate",
-    "mythicupgrades:topaz_chestplate",
-    "mythicupgrades:peridot_chestplate",
-    "mythicupgrades:ruby_chestplate",
-    "mythicupgrades:sapphire_chestplate",
-    "mythicupgrades:jade_chestplate",
-    "mythicupgrades:ametrine_chestplate"
+    {
+      "id": "mythicupgrades:aquamarine_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_chestplate",
+      "required": false
+    }
   ]
 }

@@ -1,36 +1,132 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_helmet",
-    "mythicupgrades:aquamarine_chestplate",
-    "mythicupgrades:aquamarine_leggings",
-    "mythicupgrades:aquamarine_boots",
-    "mythicupgrades:citrine_helmet",
-    "mythicupgrades:citrine_chestplate",
-    "mythicupgrades:citrine_leggings",
-    "mythicupgrades:citrine_boots",
-    "mythicupgrades:topaz_helmet",
-    "mythicupgrades:topaz_chestplate",
-    "mythicupgrades:topaz_leggings",
-    "mythicupgrades:topaz_boots",
-    "mythicupgrades:peridot_helmet",
-    "mythicupgrades:peridot_chestplate",
-    "mythicupgrades:peridot_leggings",
-    "mythicupgrades:peridot_boots",
-    "mythicupgrades:ruby_helmet",
-    "mythicupgrades:ruby_chestplate",
-    "mythicupgrades:ruby_leggings",
-    "mythicupgrades:ruby_boots",
-    "mythicupgrades:sapphire_helmet",
-    "mythicupgrades:sapphire_chestplate",
-    "mythicupgrades:sapphire_leggings",
-    "mythicupgrades:sapphire_boots",
-    "mythicupgrades:jade_helmet",
-    "mythicupgrades:jade_chestplate",
-    "mythicupgrades:jade_leggings",
-    "mythicupgrades:jade_boots",
-    "mythicupgrades:ametrine_helmet",
-    "mythicupgrades:ametrine_chestplate",
-    "mythicupgrades:ametrine_leggings",
-    "mythicupgrades:ametrine_boots"
+    {
+      "id": "mythicupgrades:aquamarine_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:aquamarine_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:aquamarine_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:aquamarine_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_boots",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_chestplate",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_leggings",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_boots",
+      "required": false
+    }
   ]
 }

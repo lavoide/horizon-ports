@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_hoe",
-    "mythicupgrades:citrine_hoe",
-    "mythicupgrades:topaz_hoe",
-    "mythicupgrades:peridot_hoe",
-    "mythicupgrades:ruby_hoe",
-    "mythicupgrades:sapphire_hoe",
-    "mythicupgrades:jade_hoe",
-    "mythicupgrades:ametrine_hoe"
+    {
+      "id": "mythicupgrades:aquamarine_hoe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_hoe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_hoe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_hoe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_hoe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_hoe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_hoe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_hoe",
+      "required": false
+    }
   ]
 }

@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_axe",
-    "mythicupgrades:citrine_axe",
-    "mythicupgrades:topaz_axe",
-    "mythicupgrades:peridot_axe",
-    "mythicupgrades:ruby_axe",
-    "mythicupgrades:sapphire_axe",
-    "mythicupgrades:jade_axe",
-    "mythicupgrades:ametrine_axe"
+    {
+      "id": "mythicupgrades:aquamarine_axe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_axe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_axe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_axe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_axe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_axe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_axe",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_axe",
+      "required": false
+    }
   ]
 }

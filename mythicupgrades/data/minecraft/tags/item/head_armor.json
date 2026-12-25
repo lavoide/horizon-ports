@@ -1,12 +1,36 @@
 {
   "values": [
-    "mythicupgrades:aquamarine_helmet",
-    "mythicupgrades:citrine_helmet",
-    "mythicupgrades:topaz_helmet",
-    "mythicupgrades:peridot_helmet",
-    "mythicupgrades:ruby_helmet",
-    "mythicupgrades:sapphire_helmet",
-    "mythicupgrades:jade_helmet",
-    "mythicupgrades:ametrine_helmet"
+    {
+      "id": "mythicupgrades:aquamarine_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:citrine_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:topaz_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:peridot_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ruby_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:sapphire_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:jade_helmet",
+      "required": false
+    },
+    {
+      "id": "mythicupgrades:ametrine_helmet",
+      "required": false
+    }
   ]
 }
