@@ -4,7 +4,7 @@
 // and enchantments (SOME), tool picking holds tools and picks from the whole inventory.
 //
 // Mouse Wheelie's default keys: whole stack Shift, all of a kind Ctrl, drop Alt, deposit and restock
-// Space, sort the middle button. Every action is plain slot clicks through `tweak_click`, which
+// Space, sort the middle button. Every action is plain slot clicks through `click`, which
 // predicts and sends them on a server and runs them in the menu engine otherwise.
 use super::*;
 use core::ops::ControlFlow;
@@ -43,10 +43,26 @@ fn on(game: &Game<'_>) -> bool {
         return false;
     }
     if game.remote.is_some() {
-        game.remote_menu_type().is_none_or(super::extras::mouse_tweaks::tweak_menu)
+        game.remote_menu_type().is_none_or(menu_ok)
     } else {
         matches!(game.container_kind(), None | Some(BlockEntity::Chest(_)))
     }
+}
+
+/// The remote menus whose slots are plain storage (the list the engine's Mouse Tweaks used).
+fn menu_ok(name: &str) -> bool {
+    name == "inventory"
+        || name.starts_with("minecraft:generic_9x")
+        || matches!(
+            name,
+            "minecraft:shulker_box"
+                | "minecraft:hopper"
+                | "minecraft:generic_3x3"
+                | "minecraft:furnace"
+                | "minecraft:blast_furnace"
+                | "minecraft:smoker"
+                | "minecraft:crafting"
+        )
 }
 
 /// InventoryScreen (PlayerInventoryFocusedContainerScreenHelper) rather than a container's screen.
@@ -126,8 +142,18 @@ fn same_kind(a: &ItemStack, b: &ItemStack) -> bool {
     strip(a) == strip(b)
 }
 
+/// One ordinary click on a slot: predicted and sent on a server, run in the menu engine otherwise.
 fn click(game: &mut Game<'_>, slot: usize, button: i32, input: Input) -> bool {
-    game.tweak_click(slot, button, input)
+    if game.remote.is_some() {
+        return game.remote_menu_ops(&[(Some(slot), button, input)]);
+    }
+    if !game.click_open_inventory(Some(slot), button, input) {
+        return false;
+    }
+    if let Some(key) = game.container {
+        game.container_changed(key);
+    }
+    true
 }
 
 fn send_stack(game: &mut Game<'_>, slot: usize) {
@@ -434,11 +460,11 @@ fn scroll_slot(game: &mut Game<'_>, slot: usize, up: bool) {
     }
 }
 
-pub(super) fn scroll(game: &mut Game<'_>, delta: f32, slot: Option<usize>) -> ControlFlow<bool> {
+pub(super) fn scroll(game: &mut Game<'_>, delta: f32) -> ControlFlow<()> {
     if !on(game) || game.carried.is_some() {
         return ControlFlow::Continue(());
     }
-    let Some(slot) = slot else {
+    let Some(slot) = game.inventory_target().0 else {
         *WHEEL.lock().unwrap() = 0.0;
         return ControlFlow::Continue(());
     };
@@ -455,7 +481,7 @@ pub(super) fn scroll(game: &mut Game<'_>, delta: f32, slot: Option<usize>) -> Co
     for _ in 0..steps.abs() as u32 {
         scroll_slot(game, slot, steps > 0.0);
     }
-    ControlFlow::Break(true)
+    ControlFlow::Break(())
 }
 
 pub(super) fn press(game: &mut Game<'_>, right: bool) -> ControlFlow<()> {
@@ -497,7 +523,6 @@ pub(super) fn release(game: &mut Game<'_>, right: bool) -> ControlFlow<()> {
     if right || !PRESSED.swap(false, Ordering::Relaxed) {
         return ControlFlow::Continue(());
     }
-    game.tweak_release();
     ControlFlow::Break(())
 }
 
@@ -529,6 +554,92 @@ pub(super) fn drag(game: &mut Game<'_>) -> ControlFlow<()> {
     ControlFlow::Break(())
 }
 
+/// A sort key: creative order (or 0) and a name.
+type Rank = (usize, String);
+
+/// The slots as left clicks see them (PICKUP): take, put, merge up to the stack size, or swap.
+struct Sim<'a> {
+    slots: Vec<Option<ItemStack>>,
+    hand: Option<ItemStack>,
+    max: &'a dyn Fn(&ItemStack) -> u32,
+    clicks: Vec<usize>,
+}
+
+impl Sim<'_> {
+    fn click(&mut self, i: usize) {
+        self.clicks.push(i);
+        let slot = self.slots[i].take();
+        match (self.hand.take(), slot) {
+            (None, s) => self.hand = s,
+            (Some(h), None) => self.slots[i] = Some(h),
+            (Some(mut h), Some(mut s)) if s.same_item_same_components(&h) => {
+                let n = (self.max)(&s).saturating_sub(s.count).min(h.count);
+                s.count += n;
+                h.count -= n;
+                self.slots[i] = Some(s);
+                self.hand = (h.count > 0).then_some(h);
+            }
+            (Some(h), Some(s)) => {
+                self.slots[i] = Some(h);
+                self.hand = Some(s);
+            }
+        }
+    }
+
+    fn partial(&self, i: usize) -> Option<&ItemStack> {
+        self.slots[i].as_ref().filter(|s| s.count < (self.max)(s))
+    }
+
+    /// Moves slot `j`'s stack to `i` (swapping or merging), the hand empty after.
+    fn bring(&mut self, j: usize, i: usize) {
+        self.click(j);
+        self.click(i);
+        if self.hand.is_some() {
+            self.click(j);
+        }
+    }
+}
+
+/// InventorySorter.sort as left clicks: partial stacks of a kind merged, then the stacks ordered by
+/// `rank` (the bigger first on a tie), empty slots last. Empty when the clicks can't reach that.
+fn plan(slots: &[Option<ItemStack>], rank: &dyn Fn(&ItemStack) -> Rank, max: &dyn Fn(&ItemStack) -> u32) -> Vec<usize> {
+    let n = slots.len();
+    let mut sim = Sim { slots: slots.to_vec(), hand: None, max, clicks: Vec::new() };
+    for i in 0..n {
+        for j in i + 1..n {
+            let Some(s) = sim.partial(i) else {
+                break;
+            };
+            if sim.partial(j).is_some_and(|t| t.same_item_same_components(s)) {
+                sim.bring(j, i);
+            }
+        }
+    }
+    let stacks: Vec<ItemStack> = sim.slots.iter().flatten().cloned().collect();
+    let ranks: Vec<Rank> = stacks.iter().map(rank).collect();
+    let mut order: Vec<usize> = (0..stacks.len()).collect();
+    order.sort_by(|&a, &b| ranks[a].cmp(&ranks[b]).then(stacks[b].count.cmp(&stacks[a].count)));
+    let target: Vec<Option<ItemStack>> = order
+        .iter()
+        .map(|&i| Some(stacks[i].clone()))
+        .chain(std::iter::repeat(None))
+        .take(n)
+        .collect();
+    for i in 0..n {
+        if sim.slots[i] == target[i] {
+            continue;
+        }
+        let Some(j) = (i + 1..n).find(|&j| sim.slots[j] == target[i]) else {
+            return Vec::new();
+        };
+        sim.bring(j, i);
+    }
+    if sim.hand.is_some() || sim.slots != target {
+        return Vec::new();
+    }
+    sim.clicks
+}
+
 #[derive(Clone, Copy)]
 enum SortMode {
     Creative,
@@ -536,7 +647,7 @@ enum SortMode {
     Alphabet,
 }
 
-/// InventorySorter: the part under `slot` merged and sorted with `inv_sort::plan`'s left clicks.
+/// InventorySorter: the part under `slot` merged and sorted with `plan`'s left clicks.
 /// Only parts that are plain storage: the inventory's (hotbar and main apart) or a chest's.
 fn sort(game: &mut Game<'_>, slot: usize, mode: SortMode) -> bool {
     let Some(sc) = scope(game, slot, true) else {
@@ -558,7 +669,7 @@ fn sort(game: &mut Game<'_>, slot: usize, mode: SortMode) -> bool {
                 None => totals.push((v.item.clone(), u64::from(v.count))),
             }
         }
-        let rank = |s: &ItemStack| -> horizon_client::inv_sort::Rank {
+        let rank = |s: &ItemStack| -> Rank {
             match mode {
                 SortMode::Creative => (order(s), name(s)),
                 SortMode::Alphabet => (0, name(s).to_lowercase()),
@@ -569,7 +680,7 @@ fn sort(game: &mut Game<'_>, slot: usize, mode: SortMode) -> bool {
             }
         };
         let max = |s: &ItemStack| game.max_stack(s);
-        horizon_client::inv_sort::plan(&views, &rank, &max)
+        plan(&views, &rank, &max)
     };
     for i in clicks {
         click(game, slots[i], 0, Input::Pickup);
@@ -577,8 +688,8 @@ fn sort(game: &mut Game<'_>, slot: usize, mode: SortMode) -> bool {
     true
 }
 
-pub(super) fn sort_press(game: &mut Game<'_>, button: MouseButton) -> ControlFlow<bool> {
-    if button != MouseButton::Middle || !on(game) || game.carried.is_some() {
+pub(super) fn sort_press(game: &mut Game<'_>, name: &str) -> ControlFlow<bool> {
+    if name != "key.mouse.middle" || !on(game) || game.carried.is_some() {
         return ControlFlow::Continue(());
     }
     let Some(slot) = game.inventory_target().0 else {
@@ -677,7 +788,7 @@ fn pick_slot(game: &mut Game<'_>, index: usize) {
         .map(|i| (game.selected + i) % 9)
         .find(|&i| game.inventory[i].is_none())
         .unwrap_or(game.selected);
-    if game.tweak_click(index, target as i32, Input::Swap) {
+    if click(game, index, target as i32, Input::Swap) {
         game.selected = target;
     }
 }

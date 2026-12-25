@@ -14,10 +14,11 @@
 # - Pick block while holding a tool or weapon picks the best tool for the block (or a weapon for an
 #   entity) from the inventory.
 #
-# Everything is ordinary slot clicks (the game's own `tweak_click`), so it runs on any server.
+# Everything is ordinary slot clicks, so it runs on any server. The wheel hooks the inventory screen's
+# scroll (`station_scroll`), the middle button the GUI key press (`hud_editor_key_press`).
 id = "mousewheelie"
 name = "mousewheelie"
-version = "0.4.1"
+version = "0.5.0"
 description = ""
 authors = []
 # A native mod: Rust in src/, compiled by the launcher against the game build [native] pins, beside data/ and assets/.
@@ -27,9 +28,9 @@ side = "both"
 capabilities = ["registries"]
 
 [native]
-game = "26.3"
-horizon = "dd67b76ff23e28c6d8e21859df600d31572f81a0"
-mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+game = "26.4.1"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
 id = "runtime"
@@ -41,12 +42,11 @@ source = "src/runtime.rs"
 id = "scroll"
 kind = "HEAD"
 cancellable = true
-target = "horizon_client::game::extras::mouse_tweaks::Game<'_>::tweak_scroll"
+target = "horizon_client::game::stations::Game<'_>::station_scroll"
 helper = "src/mixins/scroll.rs"
 bindings = [
   { name = "game", ty = "&mut Game<'_>", value = "self" },
-  { name = "delta", ty = "f32", value = "delta" },
-  { name = "slot", ty = "Option<usize>", value = "slot" },
+  { name = "delta", ty = "f32", value = "d" },
 ]
 
 [[native.mixin]]
@@ -83,11 +83,11 @@ bindings = [{ name = "game", ty = "&mut Game<'_>", value = "self" }]
 id = "sort"
 kind = "HEAD"
 cancellable = true
-target = "horizon_client::game::extras::sorting::Game<'_>::sort_mouse_press"
+target = "horizon_client::game::hud_editor::Game<'_>::hud_editor_key_press"
 helper = "src/mixins/sort.rs"
 bindings = [
   { name = "game", ty = "&mut Game<'_>", value = "self" },
-  { name = "button", ty = "MouseButton", value = "button" },
+  { name = "name", ty = "&str", value = "name" },
 ]
 
 [[native.mixin]]
