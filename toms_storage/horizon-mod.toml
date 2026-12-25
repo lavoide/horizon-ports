@@ -9,7 +9,7 @@
 # - Wireless and advanced wireless terminals open a terminal from afar.
 id = "toms_storage"
 name = "Tom's Simple Storage"
-version = "0.4.0"
+version = "0.4.1"
 description = "Tom's Simple Storage: storage and crafting terminals over every connected inventory, cables, trims and wireless terminals (by tom5454)"
 authors = ["tom5454"]
 api = "0.2"

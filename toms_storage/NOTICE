@@ -1,4 +1,4 @@
-Tom's Simple Storage for Horizon 26.4.1 (version 0.4.0)
+Tom's Simple Storage for Horizon 26.4.1 (version 0.4.1)
 
 A port of Tom's Simple Storage 1.7.1 by tom5454.
 Original source: https://github.com/tom5454/Toms-Storage
@@ -9,3 +9,7 @@ content (items, blocks, textures, models, data) is carried over from the origina
 against Horizon's exact-build SDK ee172b7b26ebc080a62d0914363e5e3c4de68c84.
 
 LICENSE is the original repository's file (the jar has none).
+
+Textures the original based on Minecraft's own are not in this package: the layers.json files list them, and
+src/layers.rs builds them from the player's own game files when the resources load. The PNGs under their names hold
+only the mod's own pixels.

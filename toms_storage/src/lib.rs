@@ -25,6 +25,8 @@
 //! The config values are Homestead's `config/toms_storage.json`. Not ported: the inventory hopper, level
 //! emitter, open crate, filters and filtered connector rules, inventory link channels, the beacon range bonus,
 //! painted blocks; the terminal's own screen (search history, JEI/REI fill, terminal sizes).
+mod layers;
+
 use std::collections::{HashMap, HashSet};
 use std::sync::{Arc, Mutex};
 
@@ -1128,6 +1130,18 @@ fn bound(stack: &ItemStack) -> Option<(String, [i32; 3])> {
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("toms_storage", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("toms_storage", event);
+    }
+
     fn register(&self, r: &mut dyn Registrar, _cx: &RegistrationContext) {
         for b in [TERMINAL, CRAFTING].iter().chain(CABLE_CONNECTORS.iter()).chain(SIX_WAY.iter()).chain(["toms_storage:ts.level_emitter"].iter()) {
             let key = r.block_key(b);

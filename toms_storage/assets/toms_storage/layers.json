@@ -1,0 +1,4 @@
+{
+  "block/inventory_proxy_filter": {"base": "item/paper", "ramp": ["aeaeaeff", "aeaeaeff", "aeaeaeff", "aeaeaeff", "aeaeaeff", "fcfcf2ff"], "overlay": true, "crc": 2108498237},
+  "block/opencrate_side": {"base": "block/barrel_side", "overlay": true, "crc": 1494590305}
+}
