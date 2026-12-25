@@ -1,6 +1,7 @@
 {
-  "sprite": "spelunkery:block/spring_water",
+  "sprite": "minecraft:block/water_still",
   "world": {
     "source_conversion": false
-  }
+  },
+  "tint": 7208959
 }

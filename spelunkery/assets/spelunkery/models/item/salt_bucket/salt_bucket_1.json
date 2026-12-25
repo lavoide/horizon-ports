@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "spelunkery:item/salt_bucket/salt_bucket_1"
+    "layer0": "minecraft:item/bucket",
+    "layer1": "spelunkery:item/salt_bucket/salt_bucket_1"
   }
 }

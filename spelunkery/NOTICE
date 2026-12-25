@@ -1,4 +1,4 @@
-Spelunkery for Horizon 26.4.1 (version 0.2.3)
+Spelunkery for Horizon 26.4.1 (version 0.2.4)
 
 A port of Spelunkery 1.20.1-0.3.16 (Fabric) by Ordana and Keybounce, with contributions from Bobisnotaperson,
 ElBones, Nerjal Nosk, ChromaPIE and Mikeliro (fabric.mod.json).
@@ -19,3 +19,7 @@ Sound attributions (from the original repository's ATTRIBUTIONS file):
   (https://creativecommons.org/licenses/by/3.0/).
 - The bell jangle sound (assets/spelunkery/sounds/entity/jangle*.ogg) is modified from "bell 5.wav" by patchytherat,
   https://freesound.org/s/534260/, Creative Commons 0.
+
+Textures the original based on Minecraft's own are not in this package: assets/spelunkery/layers.json lists them, and
+src/layers.rs builds them from the player's own game files when the resources load. The PNGs under their names hold
+only the mod's own pixels.

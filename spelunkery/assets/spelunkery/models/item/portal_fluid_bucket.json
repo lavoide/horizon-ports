@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "spelunkery:item/portal_fluid_bucket"
+    "layer0": "minecraft:item/bucket",
+    "layer1": "spelunkery:item/portal_fluid_bucket"
   }
 }

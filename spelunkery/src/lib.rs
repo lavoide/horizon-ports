@@ -49,6 +49,7 @@ use mod_api::{
     StateForPlacementEvent, Tag, UpdateShapeEvent, UseItemOnEvent, UseWithoutItemEvent,
 };
 
+mod layers;
 mod classes;
 mod loot;
 
@@ -1234,6 +1235,18 @@ struct Mod;
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("spelunkery", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("spelunkery", event);
+    }
+
     fn register(&self, r: &mut dyn Registrar, _cx: &RegistrationContext) {
         for (name, ..) in classes::BLOCKS {
             let key = r.block_key(&format!("{NS}{name}"));

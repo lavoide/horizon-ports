@@ -7,6 +7,9 @@
     {
       "type": "single",
       "resource": "spelunkery:block/portal_fluid_s"
+    },
+    {
+      "type": "spelunkery:layers"
     }
   ]
 }
