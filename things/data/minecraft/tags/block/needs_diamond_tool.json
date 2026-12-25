@@ -1,6 +1,12 @@
 {
   "values": [
-    "things:gleaming_ore",
-    "things:deepslate_gleaming_ore"
+    {
+      "id": "things:gleaming_ore",
+      "required": false
+    },
+    {
+      "id": "things:deepslate_gleaming_ore",
+      "required": false
+    }
   ]
 }

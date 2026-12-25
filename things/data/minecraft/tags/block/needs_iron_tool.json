@@ -1,5 +1,8 @@
 {
   "values": [
-    "things:diamond_pressure_plate"
+    {
+      "id": "things:diamond_pressure_plate",
+      "required": false
+    }
   ]
 }
