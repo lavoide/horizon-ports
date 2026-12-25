@@ -1,8 +1,20 @@
 {
   "values": [
-    "nethersdelight:iron_machete",
-    "nethersdelight:golden_machete",
-    "nethersdelight:diamond_machete",
-    "nethersdelight:netherite_machete"
+    {
+      "id": "nethersdelight:iron_machete",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:golden_machete",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:diamond_machete",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:netherite_machete",
+      "required": false
+    }
   ]
 }

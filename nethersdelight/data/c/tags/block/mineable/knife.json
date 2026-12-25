@@ -1,5 +1,8 @@
 {
   "values": [
-    "nethersdelight:propelplant_cane"
+    {
+      "id": "nethersdelight:propelplant_cane",
+      "required": false
+    }
   ]
 }

@@ -41,5 +41,7 @@
   "nethersdelight.jei.composition.accelerators": "Процесс ускоряется посредством добавления активаторов (см. ниже)",
   "nethersdelight.jei.composition.fluid": "Процесс ускоряется близлежащей лавой",
   "nethersdelight.jei.composition.light": "Процесс ускоряется близлежащим пламенем (см. ниже)",
-  "nethersdelight.jei.composition.nether": "Разлагается только в Незере"
+  "nethersdelight.jei.composition.nether": "Разлагается только в Незере",
+  "item.nethersdelight.crimson_fungus_colony": "Колония багровых грибов",
+  "item.nethersdelight.warped_fungus_colony": "Колония искажённых грибов"
 }

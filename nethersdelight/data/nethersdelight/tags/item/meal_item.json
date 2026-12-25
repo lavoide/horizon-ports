@@ -4,38 +4,137 @@
     "minecraft:beetroot_soup",
     "minecraft:rabbit_stew",
     "minecraft:suspicious_stew",
-    "farmersdelight:tomato_sauce",
-    "farmersdelight:fruit_salad",
-    "farmersdelight:mixed_salad",
-    "farmersdelight:nether_salad",
-    "farmersdelight:cooked_rice",
-    "farmersdelight:beef_stew",
-    "farmersdelight:chicken_soup",
-    "farmersdelight:vegetable_soup",
-    "farmersdelight:fish_stew",
-    "farmersdelight:fried_rice",
-    "farmersdelight:pumpkin_soup",
-    "farmersdelight:baked_cod_stew",
-    "farmersdelight:noodle_soup",
-    "farmersdelight:bacon_and_eggs",
-    "farmersdelight:pasta_with_meatballs",
-    "farmersdelight:pasta_with_mutton_chop",
-    "farmersdelight:roasted_mutton_chops",
-    "farmersdelight:vegetable_noodles",
-    "farmersdelight:steak_and_potatoes",
-    "farmersdelight:ratatouille",
-    "farmersdelight:squid_ink_pasta",
-    "farmersdelight:grilled_salmon",
-    "farmersdelight:roast_chicken",
-    "farmersdelight:stuffed_pumpkin",
-    "farmersdelight:stuffed_potato",
-    "farmersdelight:honey_glazed_ham",
-    "farmersdelight:shepherds_pie",
-    "nethersdelight:warped_moldy_meat",
-    "nethersdelight:grilled_strider",
-    "nethersdelight:strider_moss_stew",
-    "nethersdelight:plate_of_stuffed_hoglin_snout",
-    "nethersdelight:plate_of_stuffed_hoglin_ham",
-    "nethersdelight:plate_of_stuffed_hoglin_roast"
+    {
+      "id": "farmersdelight:tomato_sauce",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fruit_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mixed_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:nether_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:vegetable_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fish_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fried_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pumpkin_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:baked_cod_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:noodle_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon_and_eggs",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pasta_with_meatballs",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pasta_with_mutton_chop",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roasted_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:vegetable_noodles",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:steak_and_potatoes",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:ratatouille",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:squid_ink_pasta",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:grilled_salmon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roast_chicken",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_pumpkin",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_potato",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_glazed_ham",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:shepherds_pie",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:warped_moldy_meat",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:grilled_strider",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:strider_moss_stew",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:plate_of_stuffed_hoglin_snout",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:plate_of_stuffed_hoglin_ham",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:plate_of_stuffed_hoglin_roast",
+      "required": false
+    }
   ]
 }

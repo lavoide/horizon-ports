@@ -2,12 +2,12 @@
   "pools": [
     {
       "condition": {
-        "block": "nethersdelight:stuffed_hoglin",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "nethersdelight:stuffed_hoglin",
+        "state": {
           "part": "head",
           "servings": "11"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {
@@ -21,11 +21,11 @@
     {
       "condition": {
         "term": {
-          "block": "nethersdelight:stuffed_hoglin",
-          "properties": {
+          "type": "minecraft:match_block",
+          "blocks": "nethersdelight:stuffed_hoglin",
+          "state": {
             "servings": "11"
-          },
-          "type": "minecraft:block_state_property"
+          }
         },
         "type": "minecraft:inverted"
       },

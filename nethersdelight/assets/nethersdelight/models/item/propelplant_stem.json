@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "nethersdelight:block/propelplant_berry_stem"
+    "layer0": "nethersdelight:block/propelplant_stem"
   }
 }

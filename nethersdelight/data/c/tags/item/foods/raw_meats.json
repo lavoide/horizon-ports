@@ -1,7 +1,16 @@
 {
   "values": [
-    "nethersdelight:hoglin_loin",
-    "nethersdelight:strider_slice",
-    "nethersdelight:ground_strider"
+    {
+      "id": "nethersdelight:hoglin_loin",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:strider_slice",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:ground_strider",
+      "required": false
+    }
   ]
 }

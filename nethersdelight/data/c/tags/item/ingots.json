@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:ingots/iron"
+    {
+      "id": "#c:ingots/iron",
+      "required": false
+    }
   ]
 }

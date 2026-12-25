@@ -1,8 +1,20 @@
 {
   "values": [
-    "nethersdelight:blackstone_stove",
-    "nethersdelight:blackstone_furnace",
-    "nethersdelight:nether_brick_smoker",
-    "nethersdelight:blackstone_blast_furnace"
+    {
+      "id": "nethersdelight:blackstone_stove",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:blackstone_furnace",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:nether_brick_smoker",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:blackstone_blast_furnace",
+      "required": false
+    }
   ]
 }

@@ -1,16 +1,52 @@
 {
   "values": [
-    "#c:foods/cooked_meats",
-    "#c:foods/raw_meats",
-    "nethersdelight:warped_moldy_meat",
-    "nethersdelight:grilled_strider",
-    "nethersdelight:strider_moss_stew",
-    "nethersdelight:hoglin_ear",
-    "nethersdelight:plate_of_stuffed_hoglin_snout",
-    "nethersdelight:plate_of_stuffed_hoglin_ham",
-    "nethersdelight:plate_of_stuffed_hoglin_roast",
-    "nethersdelight:propelpearl",
-    "nethersdelight:nether_skewer",
-    "nethersdelight:magma_gelatin"
+    {
+      "id": "#c:foods/cooked_meats",
+      "required": false
+    },
+    {
+      "id": "#c:foods/raw_meats",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:warped_moldy_meat",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:grilled_strider",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:strider_moss_stew",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:hoglin_ear",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:plate_of_stuffed_hoglin_snout",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:plate_of_stuffed_hoglin_ham",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:plate_of_stuffed_hoglin_roast",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:propelpearl",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:nether_skewer",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:magma_gelatin",
+      "required": false
+    }
   ]
 }

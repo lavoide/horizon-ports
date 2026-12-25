@@ -1,5 +1,8 @@
 {
   "values": [
-    "#nethersdelight:tools/machetes"
+    {
+      "id": "#nethersdelight:tools/machetes",
+      "required": false
+    }
   ]
 }

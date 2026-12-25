@@ -1,5 +1,8 @@
 {
   "values": [
-    "nethersdelight:hoglin_trophy"
+    {
+      "id": "nethersdelight:hoglin_trophy",
+      "required": false
+    }
   ]
 }

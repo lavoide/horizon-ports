@@ -41,5 +41,7 @@
   "nethersdelight.jei.composition.accelerators": "Acelerado por activadores adyacentes (ver abajo)",
   "nethersdelight.jei.composition.fluid": "Acelerado por lava adyacente",
   "nethersdelight.jei.composition.light": "Acelerado por llamas adyacentes (ver abajo)",
-  "nethersdelight.jei.composition.nether": "Solo se compone en el Nether"
+  "nethersdelight.jei.composition.nether": "Solo se compone en el Nether",
+  "item.nethersdelight.crimson_fungus_colony": "Colonia de hongos carmesí",
+  "item.nethersdelight.warped_fungus_colony": "Colonia de hongos deformados"
 }

@@ -1,6 +1,12 @@
 {
   "values": [
-    "nethersdelight:hoglin_loin",
-    "nethersdelight:hoglin_sirloin"
+    {
+      "id": "nethersdelight:hoglin_loin",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:hoglin_sirloin",
+      "required": false
+    }
   ]
 }

@@ -11,11 +11,11 @@
           "children": [
             {
               "condition": {
-                "block": "nethersdelight:crimson_fungus_colony",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "nethersdelight:crimson_fungus_colony",
+                "state": {
                   "age": "0"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -28,11 +28,11 @@
             },
             {
               "condition": {
-                "block": "nethersdelight:crimson_fungus_colony",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "nethersdelight:crimson_fungus_colony",
+                "state": {
                   "age": "1"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -45,11 +45,11 @@
             },
             {
               "condition": {
-                "block": "nethersdelight:crimson_fungus_colony",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "nethersdelight:crimson_fungus_colony",
+                "state": {
                   "age": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "modifier": [
                 {
@@ -64,11 +64,11 @@
               "condition": {
                 "terms": [
                   {
-                    "block": "nethersdelight:crimson_fungus_colony",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "nethersdelight:crimson_fungus_colony",
+                    "state": {
                       "age": "3"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   {
                     "term": {
@@ -95,11 +95,11 @@
               "condition": {
                 "terms": [
                   {
-                    "block": "nethersdelight:crimson_fungus_colony",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "nethersdelight:crimson_fungus_colony",
+                    "state": {
                       "age": "3"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   {
                     "predicate": {

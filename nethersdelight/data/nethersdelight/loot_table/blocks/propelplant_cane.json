@@ -4,11 +4,11 @@
       "condition": {
         "terms": [
           {
-            "block": "nethersdelight:propelplant_cane",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "nethersdelight:propelplant_cane",
+            "state": {
               "cut": "true"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "predicate": {
@@ -29,11 +29,11 @@
     },
     {
       "condition": {
-        "block": "nethersdelight:propelplant_cane",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "nethersdelight:propelplant_cane",
+        "state": {
           "pearl": "true"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

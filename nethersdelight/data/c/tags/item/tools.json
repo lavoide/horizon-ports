@@ -1,5 +1,8 @@
 {
   "values": [
-    "#c:tools/machetes"
+    {
+      "id": "#c:tools/machetes",
+      "required": false
+    }
   ]
 }

@@ -41,5 +41,7 @@
   "nethersdelight.jei.composition.accelerators": "Sped up by adjacent activators (see below)",
   "nethersdelight.jei.composition.fluid": "Sped up by adjacent lava",
   "nethersdelight.jei.composition.light": "Sped up by adjacent flames (see below)",
-  "nethersdelight.jei.composition.nether": "Will only compose in the nether"
+  "nethersdelight.jei.composition.nether": "Will only compose in the nether",
+  "item.nethersdelight.crimson_fungus_colony": "Crimson Fungus Colony",
+  "item.nethersdelight.warped_fungus_colony": "Warped Fungus Colony"
 }

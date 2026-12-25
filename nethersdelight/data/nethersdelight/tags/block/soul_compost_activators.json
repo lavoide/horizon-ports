@@ -4,9 +4,21 @@
     "minecraft:warped_fungus",
     "minecraft:bone_block",
     "minecraft:nether_wart",
-    "nethersdelight:soul_compost",
-    "nethersdelight:crimson_fungus_colony",
-    "nethersdelight:warped_fungus_colony",
-    "nethersdelight:rich_soul_soil"
+    {
+      "id": "nethersdelight:soul_compost",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:crimson_fungus_colony",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:warped_fungus_colony",
+      "required": false
+    },
+    {
+      "id": "nethersdelight:rich_soul_soil",
+      "required": false
+    }
   ]
 }

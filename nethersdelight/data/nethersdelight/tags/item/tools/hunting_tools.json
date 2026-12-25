@@ -1,6 +1,12 @@
 {
   "values": [
-    "#c:tools/knives",
-    "#nethersdelight:tools/machetes"
+    {
+      "id": "#c:tools/knives",
+      "required": false
+    },
+    {
+      "id": "#nethersdelight:tools/machetes",
+      "required": false
+    }
   ]
 }

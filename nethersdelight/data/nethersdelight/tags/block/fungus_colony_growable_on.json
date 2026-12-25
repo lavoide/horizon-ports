@@ -1,5 +1,8 @@
 {
   "values": [
-    "nethersdelight:rich_soul_soil"
+    {
+      "id": "nethersdelight:rich_soul_soil",
+      "required": false
+    }
   ]
 }
