@@ -1,6 +1,8 @@
 //! Obsidian Equipment Reworked's chest loot (ModLootTableModifiers, LootTableEvents.MODIFY):
 //! a pool of one roll with a chance of the obsidian horse armour or the obsidian upgrade
 //! smithing template, added to vanilla's chests.
+mod layers;
+
 use mod_api::serde_json::{Value, json};
 use mod_api::{DataLoadContext, Hooks, LootTableLoadEvent};
 
@@ -50,6 +52,18 @@ struct Mod;
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("obsidianequipmentrework", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("obsidianequipmentrework", event);
+    }
+
     fn loot_table_load(&self, _context: &dyn DataLoadContext, event: &mut LootTableLoadEvent<'_>) {
         let extras = extras(event.id);
         if extras.is_empty() {

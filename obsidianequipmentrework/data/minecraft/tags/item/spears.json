@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "obsidianequipmentrework:obsidian_spear"
+    {
+      "id": "obsidianequipmentrework:obsidian_spear",
+      "required": false
+    }
   ]
 }

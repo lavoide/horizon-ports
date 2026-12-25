@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "obsidianequipmentrework:obsidian_hoe"
+    {
+      "id": "obsidianequipmentrework:obsidian_hoe",
+      "required": false
+    }
   ]
 }

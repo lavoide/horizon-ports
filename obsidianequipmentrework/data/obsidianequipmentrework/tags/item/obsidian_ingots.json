@@ -1,5 +1,8 @@
 {
   "values": [
-    "obsidianequipmentrework:obsidian_ingot"
+    {
+      "id": "obsidianequipmentrework:obsidian_ingot",
+      "required": false
+    }
   ]
 }

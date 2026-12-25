@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "obsidianequipmentrework:obsidian_axe"
+    {
+      "id": "obsidianequipmentrework:obsidian_axe",
+      "required": false
+    }
   ]
 }

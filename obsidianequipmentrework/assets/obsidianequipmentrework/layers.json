@@ -1,0 +1,10 @@
+{
+  "item/obsidian_axe": {"base": "item/copper_axe", "ramp": ["281e0bff", "09090bff", "493615ff", "170730ff", "684e1eff", "000001ff", "896727ff", "100c1cff", "1e182bff", "30244aff"], "overlay": true, "crc": 2309287078},
+  "item/obsidian_hoe": {"base": "item/copper_hoe", "ramp": ["281e0bff", "09090bff", "493615ff", "170730ff", "684e1eff", "896727ff", "100c1cff", "1e182bff", "30244aff"], "crc": 2992818936},
+  "item/obsidian_horse_armor": {"base": "item/golden_horse_armor", "ramp": ["00070fff", "000812ff", "010b16ff", "0c083eff", "1b0b4dff", "2b1062ff", "381269ff", "4c0984ff"], "crc": 1418267717},
+  "item/obsidian_ingot": {"base": "item/gold_ingot", "ramp": ["070714ff", "170730ff", "170730ff", "2f0e4cff", "25074bff", "372148ff", "3d2650ff", "3d2650ff"], "overlay": true, "crc": 1248334606},
+  "item/obsidian_pickaxe": {"base": "item/copper_pickaxe", "ramp": ["281e0bff", "09090bff", "493615ff", "170730ff", "684e1eff", "896727ff", "100c1cff", "1e182bff", "30244aff"], "crc": 2992818936},
+  "item/obsidian_shovel": {"base": "item/copper_shovel", "ramp": ["281e0bff", "09090bff", "493615ff", "170730ff", "684e1eff", "896727ff", "100c1cff", "1e182bff", "30244aff"], "crc": 2992818936},
+  "item/obsidian_sword": {"base": "item/copper_sword", "ramp": ["281e0bff", "09090bff", "493615ff", "170730ff", "101015ff", "684e1eff", "1b1528ff", "896727ff", "1e182bff", "30244aff", "443368ff"], "overlay": true, "crc": 3963250591},
+  "item/obsidian_upgrade_smithing_template": {"base": "item/netherite_upgrade_smithing_template", "ramp": ["131313ff", "1d1d1dff", "282828ff", "2f2f2fff", "393939ff", "170730ff", "36185dff", "48296fff"], "overlay": true, "crc": 1175482461}
+}

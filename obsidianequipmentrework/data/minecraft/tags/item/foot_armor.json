@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "obsidianequipmentrework:obsidian_boots"
+    {
+      "id": "obsidianequipmentrework:obsidian_boots",
+      "required": false
+    }
   ]
 }

@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-    "obsidianequipmentrework:obsidian_helmet",
-    "obsidianequipmentrework:obsidian_chestplate",
-    "obsidianequipmentrework:obsidian_leggings",
-    "obsidianequipmentrework:obsidian_boots"
+    {
+      "id": "obsidianequipmentrework:obsidian_helmet",
+      "required": false
+    },
+    {
+      "id": "obsidianequipmentrework:obsidian_chestplate",
+      "required": false
+    },
+    {
+      "id": "obsidianequipmentrework:obsidian_leggings",
+      "required": false
+    },
+    {
+      "id": "obsidianequipmentrework:obsidian_boots",
+      "required": false
+    }
   ]
 }
