@@ -1,9 +1,88 @@
 {
   "parent": "minecraft:block/orientable_with_bottom",
   "textures": {
-    "side": "nethersdelight:block/blackstone_stove_side",
-    "front": "nethersdelight:block/blackstone_stove_front",
-    "bottom": "nethersdelight:block/blackstone_stove_bottom",
-    "top": "nethersdelight:block/blackstone_stove_top"
-  }
+    "side": "minecraft:block/polished_blackstone_bricks",
+    "front": "minecraft:block/polished_blackstone_bricks",
+    "bottom": "minecraft:block/polished_blackstone_bricks",
+    "top": "nethersdelight:block/blackstone_stove_top",
+    "particle": "minecraft:block/polished_blackstone_bricks",
+    "side_over": "nethersdelight:block/blackstone_stove_side",
+    "front_over": "nethersdelight:block/blackstone_stove_front",
+    "bottom_over": "nethersdelight:block/blackstone_stove_bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#top",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#bottom",
+          "cullface": "down"
+        },
+        "north": {
+          "texture": "#front",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#side",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#side",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bottom_over",
+          "cullface": "down"
+        },
+        "north": {
+          "texture": "#front_over",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#side_over",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#side_over",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#side_over",
+          "cullface": "west"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
 }

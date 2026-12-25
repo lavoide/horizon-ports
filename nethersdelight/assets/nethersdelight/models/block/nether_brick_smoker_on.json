@@ -2,8 +2,49 @@
   "parent": "minecraft:block/orientable",
   "textures": {
     "top": "nethersdelight:block/nether_brick_smoker_top",
-    "bottom": "nethersdelight:block/nether_brick_smoker_bottom",
+    "bottom": "minecraft:block/blackstone_top",
     "front": "nethersdelight:block/nether_brick_smoker_front_on",
-    "side": "nethersdelight:block/nether_brick_smoker_side"
-  }
+    "side": "nethersdelight:block/nether_brick_smoker_side",
+    "particle": "nethersdelight:block/nether_brick_smoker_front_on"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#top",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#top",
+          "cullface": "down"
+        },
+        "north": {
+          "texture": "#front",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#side",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#side",
+          "cullface": "west"
+        }
+      }
+    }
+  ]
 }
