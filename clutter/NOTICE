@@ -1,4 +1,4 @@
-Clutter for Horizon 26.4.1 (version 0.3.0)
+Clutter for Horizon 26.4.1 (version 0.3.1)
 
 A port of Clutter 1.20-0.6.2 by EmilSG.
 Original source: https://github.com/EmilsGithub/Clutter-Mod-Repository
@@ -10,3 +10,7 @@ against Horizon's exact-build SDK ee172b7b26ebc080a62d0914363e5e3c4de68c84.
 
 LICENSE is the original repository's file (the jar has none; the repository's LICENSE on main, "Copyright (c) 2023 EmilSG").
 The original's mobs, its two TerraBlender biomes, the brick kiln and some smaller features are left out of this port.
+
+Textures the original based on Minecraft's own are not in this package: the layers.json files list them, and
+src/layers.rs builds them from the player's own game files when the resources load. The PNGs under their names hold
+only the mod's own pixels.

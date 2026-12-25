@@ -39,6 +39,7 @@ use mod_api::{
     StateForPlacementEvent, Tag, TickBlockEvent, UpdateShapeEvent, UseItemOnEvent, UseWithoutItemEvent,
 };
 
+mod layers;
 mod classes;
 
 const NS: &str = "clutter:";
@@ -1384,6 +1385,18 @@ struct Mod;
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("clutter", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("clutter", event);
+    }
+
     fn register(&self, r: &mut dyn Registrar, _cx: &RegistrationContext) {
         let mut by_type: HashMap<&str, Vec<String>> = HashMap::new();
         for (name, cls) in classes::CLASSES {
