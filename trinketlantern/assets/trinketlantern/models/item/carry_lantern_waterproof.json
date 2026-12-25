@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "trinketlantern:item/carry_lantern_waterproof"
+    "layer0": "minecraft:item/lantern",
+    "layer1": "trinketlantern:item/carry_lantern_waterproof"
   }
 }

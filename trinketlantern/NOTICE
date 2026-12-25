@@ -1,4 +1,4 @@
-Wearable lanterns for Horizon 26.3 (version 1.0.1-horizon.2)
+Wearable lanterns for Horizon 26.4.1 (version 1.0.1-horizon.3)
 
 A port of Wearable lanterns (trinketlantern) 1.0.1 by tsuki, Absent Abigail.
 Original source: https://github.com/AbsentAbigail/WearableLantern
@@ -15,3 +15,6 @@ installed too.
 The jar's fabric.mod.json names MIT; the licence file in the jar (LICENSE_trinketlantern, kept here as
 LICENSE-CC0) and the repository's LICENSE are the CC0 1.0 text. This port uses MIT, which either allows;
 LICENSE is the MIT text with the authors' names.
+
+Where the original's textures were based on Minecraft's own, this package holds only the mod's own pixels, drawn over
+the player's own game textures by the models.

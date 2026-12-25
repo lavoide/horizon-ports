@@ -2,7 +2,7 @@
 # Licence: MIT
 id = "trinketlantern"
 name = "Wearable lanterns"
-version = "1.0.1-horizon.2"
+version = "1.0.1-horizon.3"
 license = "MIT"
 api = "0.2"
 side = "both"
