@@ -496,11 +496,10 @@ pub(crate) fn open(game: &mut Game<'_>) -> bool {
             None => rest.push(s),
         }
     }
-    for mut s in rest {
-        let max = game.res.items().get(&s.item).map_or(64, |i| i.max_stack);
-        let selected = game.selected;
-        if inventory_add(&mut game.inventory, &mut game.offhand, selected, max, &mut s) {
-            game.pop_resource(g.pos, s);
+    for s in rest {
+        // Inventory.add (Nightly c666da0's inventory_add also takes instabuild, damaged and the hotbar pop).
+        if let Some(left) = game.add_stack_to_inventory(s) {
+            game.pop_resource(g.pos, left);
         }
     }
     game.apply_equipment();
@@ -542,17 +541,22 @@ fn spill(game: &mut Game<'_>, g: UgGrave) {
 /// Once a tick: a grave whose skull is gone (an explosion, a piston, a command) drops what it
 /// held there, as the grave block's removal does in the original, and its owner hears of it.
 pub(crate) fn watch(game: &mut Game<'_>) {
-    // Once a tick per dimension: game time is the same in every dimension, so keyed on it alone the
-    // first dimension to tick would starve the others.
-    static LAST: std::sync::Mutex<Vec<(&'static str, i64)>> = std::sync::Mutex::new(Vec::new());
+    // Once a tick for each thread that ticks part of a dimension: Horizon ticks its regions (far apart parts of a
+    // level) on threads of their own, each seeing only its own chunks, so a guard for the whole dimension would let
+    // the first region starve the others.
+    static LAST: std::sync::Mutex<Vec<(&'static str, std::thread::ThreadId, i64)>> = std::sync::Mutex::new(Vec::new());
     let now = game.world.game_time;
     let dim = game.dim.id();
+    let thread = std::thread::current().id();
     {
         let mut last = LAST.lock().unwrap_or_else(|e| e.into_inner());
-        match last.iter_mut().find(|(d, _)| *d == dim) {
-            Some((_, t)) if *t == now => return,
-            Some((_, t)) => *t = now,
-            None => last.push((dim, now)),
+        match last.iter_mut().find(|(d, th, _)| *d == dim && *th == thread) {
+            Some((_, _, t)) if *t == now => return,
+            Some((_, _, t)) => *t = now,
+            None => {
+                last.retain(|(_, _, t)| (now - *t).abs() < 1200);
+                last.push((dim, thread, now));
+            }
         }
     }
     if !GRAVES.has(game, mod_api::Holder::Level).unwrap_or(false) {
