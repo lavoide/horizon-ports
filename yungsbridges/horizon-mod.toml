@@ -4,7 +4,7 @@
 # listens to `level_tick_post`, so the game calls the level tick hook point the tick mixin uses.
 id = "yungsbridges"
 name = "YUNG's Bridges"
-version = "0.4.1"
+version = "0.4.2"
 description = "Bridges over rivers (YUNG's Bridges 4.0.3 by YungNickYoung, LGPLv3)"
 authors = []
 api = "0.2"
@@ -12,9 +12,9 @@ side = "both"
 capabilities = ["registries"]
 
 [native]
-game = "26.3"
-horizon = "dd67b76ff23e28c6d8e21859df600d31572f81a0"
-mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+game = "26.4.1"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
 id = "data"
@@ -48,3 +48,11 @@ kind = "HEAD"
 target = "horizon_client::game::native_hooks::base::Game<'_>::native_level_tick_post"
 helper = "src/mixins/tick.rs"
 bindings = [{ name = "game", ty = "&mut Game<'_>", value = "&mut *self" }]
+
+# A world opens: nothing queued in the last one is left.
+[[native.mixin]]
+id = "start"
+kind = "HEAD"
+target = "horizon_client::game::native_hooks::base::Game<'_>::native_server_about_to_start"
+helper = "src/mixins/start.rs"
+bindings = []

@@ -18,7 +18,9 @@ use super::*;
 use super::structure_blocks::TemplateEntry;
 use super::yungsbridges_data::{BRIDGES, Bridge, TEMPLATES, Template};
 use std::cell::RefCell;
-use std::collections::{HashMap, HashSet, VecDeque};
+use std::collections::{BTreeMap, HashMap, HashSet, VecDeque};
+use std::sync::atomic::{AtomicI64, Ordering};
+use std::sync::{Mutex, MutexGuard, OnceLock};
 
 /// Level.getSeaLevel() in the overworld.
 const SEA_LEVEL: i32 = 63;
@@ -26,7 +28,7 @@ const SEA_LEVEL: i32 = 63;
 const PER_TICK: usize = 64;
 const MAX_QUEUE: usize = 8192;
 /// How long, in overworld ticks, a newly generated chunk may still take a bridge.
-const FRESH_TICKS: u64 = 6000;
+const FRESH_TICKS: i64 = 6000;
 /// The pillar markers (DynamicLegProcessor): legs go down from them.
 const LEG_MARKERS: &[&str] = &[
     "minecraft:yellow_stained_glass", "minecraft:warped_fence", "minecraft:pink_stained_glass",
@@ -34,35 +36,45 @@ const LEG_MARKERS: &[&str] = &[
     "minecraft:prismarine_wall",
 ];
 
+/// Shared by the whole server: a chunk's load and the ticks around it can run on different threads (Horizon ticks
+/// far apart parts of a level, its regions, on threads of their own). `NOW` is the level's game time as last ticked.
+static QUEUE: Mutex<VecDeque<[i32; 2]>> = Mutex::new(VecDeque::new());
+/// The chunks generated new, and the game time they came at.
+static FRESH: Mutex<BTreeMap<[i32; 2], i64>> = Mutex::new(BTreeMap::new());
+static NOW: AtomicI64 = AtomicI64::new(0);
+/// With YUNGSBRIDGES_LOG: chunks queued, decorated, in a river, crossings, past the rarity,
+/// opaque starts, banks, refused for a block in the way, refused for an old chunk.
+static STATS: Mutex<[u32; 9]> = Mutex::new([0; 9]);
+/// YUNGSBRIDGES_FORCE="cx,cz;..." (testing): those chunks are queued once, and the biome
+/// filter and rarity are skipped.
+static FORCED: OnceLock<bool> = OnceLock::new();
 thread_local! {
-    static QUEUE: RefCell<VecDeque<[i32; 2]>> = RefCell::new(VecDeque::new());
     static ENTRIES: RefCell<HashMap<usize, Option<TemplateEntry>>> = RefCell::new(HashMap::new());
-    /// The chunks generated new, and the tick they came on.
-    static FRESH: RefCell<HashMap<[i32; 2], u64>> = RefCell::new(HashMap::new());
-    static TICKS: std::cell::Cell<u64> = const { std::cell::Cell::new(0) };
-    /// With YUNGSBRIDGES_LOG: chunks queued, decorated, in a river, crossings, past the rarity,
-    /// opaque starts, banks, refused for a block in the way, refused for an old chunk.
-    static STATS: RefCell<[u32; 9]> = const { RefCell::new([0; 9]) };
-    /// YUNGSBRIDGES_FORCE="cx,cz;..." (testing): those chunks are queued once, and the biome
-    /// filter and rarity are skipped.
-    static FORCED: std::cell::Cell<Option<bool>> = const { std::cell::Cell::new(None) };
+}
+
+fn lock<T>(m: &Mutex<T>) -> MutexGuard<'_, T> {
+    m.lock().unwrap_or_else(|e| e.into_inner())
+}
+
+/// A server starts: nothing of the last world's waits (its chunks' positions mean nothing here).
+pub(crate) fn reset() {
+    lock(&QUEUE).clear();
+    lock(&FRESH).clear();
 }
 
 fn forced() -> bool {
-    FORCED.get().unwrap_or(false)
+    FORCED.get().copied().unwrap_or(false)
 }
 
 fn stat(i: usize) {
     if std::env::var_os("YUNGSBRIDGES_LOG").is_none() {
         return;
     }
-    STATS.with(|s| {
-        let mut s = s.borrow_mut();
-        s[i] += 1;
-        if i == 1 && s[1] % 100 == 0 {
-            eprintln!("yungsbridges stats: queued {} decorated {} river {} crossings {} past rarity {} (opaque starts {}, banks {}) refused: blocked {} old chunk {}", s[0], s[1], s[2], s[3], s[4], s[5], s[6], s[7], s[8]);
-        }
-    });
+    let mut s = lock(&STATS);
+    s[i] += 1;
+    if i == 1 && s[1] % 100 == 0 {
+        eprintln!("yungsbridges stats: queued {} decorated {} river {} crossings {} past rarity {} (opaque starts {}, banks {}) refused: blocked {} old chunk {}", s[0], s[1], s[2], s[3], s[4], s[5], s[6], s[7], s[8]);
+    }
 }
 
 /// Whether block `name` is in the world's merged block tag `tag` (Dispenser's `in_block_tag`).
@@ -75,14 +87,18 @@ pub(crate) fn chunk_loaded(dimension: &str, chunk: [i32; 2], new: bool) {
     if !new || dimension != "minecraft:overworld" {
         return;
     }
-    FRESH.with(|f| f.borrow_mut().insert(chunk, TICKS.get()));
-    QUEUE.with(|q| {
-        let mut q = q.borrow_mut();
-        if q.len() < MAX_QUEUE {
+    lock(&FRESH).insert(chunk, NOW.load(Ordering::Relaxed));
+    let queued = {
+        let mut q = lock(&QUEUE);
+        let room = q.len() < MAX_QUEUE;
+        if room {
             q.push_back(chunk);
-            stat(0);
         }
-    });
+        room
+    };
+    if queued {
+        stat(0);
+    }
 }
 
 /// Each server tick: the queued chunks whose surroundings are loaded get their chance.
@@ -92,26 +108,23 @@ pub(crate) fn tick(game: &mut Game<'_>) {
     }
     if FORCED.get().is_none() {
         let list = std::env::var("YUNGSBRIDGES_FORCE").unwrap_or_default();
-        FORCED.set(Some(!list.is_empty()));
-        // Once per process, not per thread: FORCED is thread-local.
-        static TAKEN: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
-        let first = !TAKEN.swap(true, std::sync::atomic::Ordering::Relaxed);
+        let first = FORCED.set(!list.is_empty()).is_ok();
         for pair in list.split(';').filter(|p| first && !p.is_empty()) {
             if let Some((x, z)) = pair.split_once(',')
                 && let (Ok(x), Ok(z)) = (x.trim().parse(), z.trim().parse())
             {
-                QUEUE.with(|q| q.borrow_mut().push_front([x, z]));
+                lock(&QUEUE).push_front([x, z]);
             }
         }
     }
-    let now = TICKS.get() + 1;
-    TICKS.set(now);
+    let now = game.world.game_time;
+    NOW.store(now, Ordering::Relaxed);
     if now % 200 == 0 {
-        FRESH.with(|f| f.borrow_mut().retain(|_, at| now - *at <= FRESH_TICKS));
+        lock(&FRESH).retain(|_, at| now - *at <= FRESH_TICKS);
     }
-    let n = QUEUE.with(|q| q.borrow().len()).min(PER_TICK);
+    let n = lock(&QUEUE).len().min(PER_TICK);
     for _ in 0..n {
-        let Some(chunk) = QUEUE.with(|q| q.borrow_mut().pop_front()) else {
+        let Some(chunk) = lock(&QUEUE).pop_front() else {
             return;
         };
         // Too long waiting for its surroundings: the chunk may have been built on since.
@@ -124,7 +137,7 @@ pub(crate) fn tick(game: &mut Game<'_>) {
         let ready = (chunk[0] - 1..=chunk[0] + 3)
             .all(|x| (chunk[1] - 1..=chunk[1] + 3).all(|z| game.world.chunks.contains_key(&(x, z))));
         if !ready {
-            QUEUE.with(|q| q.borrow_mut().push_back(chunk));
+            lock(&QUEUE).push_back(chunk);
             continue;
         }
         decorate(game, chunk);
@@ -133,8 +146,8 @@ pub(crate) fn tick(game: &mut Game<'_>) {
 
 /// Whether `chunk` was generated new within `FRESH_TICKS`.
 fn fresh(chunk: [i32; 2]) -> bool {
-    let now = TICKS.get();
-    FRESH.with(|f| f.borrow().get(&chunk).is_some_and(|at| now - *at <= FRESH_TICKS))
+    let now = NOW.load(Ordering::Relaxed);
+    lock(&FRESH).get(&chunk).is_some_and(|at| now - *at <= FRESH_TICKS)
 }
 
 /// What a bridge may write over: what Java's went over, generated terrain before the vegetal
