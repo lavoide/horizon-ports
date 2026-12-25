@@ -16,7 +16,7 @@
 #   broken, tier-upgraded in place, packed with packing tape and reached by hoppers here (src/storage.rs).
 id = "sophisticatedcore"
 name = "Sophisticated Backpacks and Storage"
-version = "0.5.0"
+version = "0.5.1"
 description = "Sophisticated Core: storage contents, upgrades and menus for Sophisticated Backpacks and Sophisticated Storage (by P3pp3rF1y, Salandora)"
 authors = ["P3pp3rF1y", "Ridanisaurus", "Salandora"]
 api = "0.2"

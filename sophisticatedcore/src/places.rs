@@ -35,7 +35,7 @@ pub enum Loc {
     /// A trinkets slot id.
     Worn(String),
     /// A placed storage block's block entity (its one slot holds the item).
-    Block { dim: String, pos: [i32; 3] },
+    Placed { dim: String, pos: [i32; 3] },
 }
 
 pub fn worn(host: &mut dyn Host, uuid: u128, slot: &str) -> Option<ItemStack> {
@@ -115,7 +115,7 @@ pub fn read(host: &mut dyn ServerHost, uuid: u128, loc: &Loc) -> Option<ItemStac
             inventory(host, p).get(*slot as usize).cloned().flatten()
         }
         Loc::Worn(slot) => worn(host, uuid, slot),
-        Loc::Block { dim, pos } => {
+        Loc::Placed { dim, pos } => {
             let level = host.level(dim)?;
             let be = host.block_entity(level, *pos)?;
             be.item_slot(&*host, 0).ok().flatten()
@@ -130,7 +130,7 @@ pub fn write(host: &mut dyn ServerHost, uuid: u128, loc: &Loc, stack: Option<Ite
             None => false,
         },
         Loc::Worn(slot) => set_worn(host, uuid, slot, stack),
-        Loc::Block { dim, pos } => {
+        Loc::Placed { dim, pos } => {
             let Some(level) = host.level(dim) else { return false };
             let Some(be) = host.block_entity(level, *pos) else { return false };
             let ok = host.transaction(|host, tx| be.set_item_slot(host, tx, 0, stack.clone()).map_err(|_| ())).is_ok();

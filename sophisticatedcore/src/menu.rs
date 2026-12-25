@@ -223,7 +223,7 @@ pub fn render(host: &mut dyn ServerHost, s: &Session, c: &Contents) -> Vec<Optio
 
 fn player_level(host: &dyn ServerHost, s: &Session, uuid: u128) -> Option<mod_api::LevelRef> {
     let dim = match &s.loc {
-        Loc::Block { dim, .. } => dim.clone(),
+        Loc::Placed { dim, .. } => dim.clone(),
         _ => host.player(uuid)?.dimension(host)?.to_string(),
     };
     host.level(&dim)

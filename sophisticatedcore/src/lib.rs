@@ -111,7 +111,7 @@ impl Shared {
         }
         if let Some(s) = menu::open(host, uuid, loc, replace) {
             let placed = match &s.loc {
-                Loc::Block { dim, pos } => host.level(dim).map(|l| (l, *pos)),
+                Loc::Placed { dim, pos } => host.level(dim).map(|l| (l, *pos)),
                 _ => None,
             };
             match (placed, s.kind.family) {
@@ -146,7 +146,7 @@ impl Shared {
 
     /// A menu on a placed storage closed: a barrel shuts when nobody else has it open.
     fn closed_block(&self, host: &mut dyn ServerHost, loc: &Loc) {
-        let Loc::Block { dim, pos } = loc else { return };
+        let Loc::Placed { dim, pos } = loc else { return };
         if lock(&self.sessions).values().any(|s| &s.loc == loc) {
             return;
         }
@@ -330,7 +330,7 @@ fn place(host: &mut dyn ServerHost, uuid: u128, hand: Hand, pos: [i32; 3], face:
     } else {
         contents::ensure_uuid(&mut placed);
     }
-    if !places::write(host, uuid, &Loc::Block { dim: dim.clone(), pos: target }, Some(placed)) {
+    if !places::write(host, uuid, &Loc::Placed { dim: dim.clone(), pos: target }, Some(placed)) {
         eprintln!("[sophisticatedcore] the placed backpack's block entity took nothing at {target:?}");
     }
     if !creative && let Some(slot) = hand_slot(&*host, uuid, hand) {
@@ -343,7 +343,7 @@ fn place(host: &mut dyn ServerHost, uuid: u128, hand: Hand, pos: [i32; 3], face:
 
 /// BackpackBlock.putInPlayersHandAndRemove: a sneak-click with an empty hand takes the backpack.
 fn pick_up(host: &mut dyn ServerHost, uuid: u128, dim: &str, pos: [i32; 3]) -> bool {
-    let loc = Loc::Block { dim: dim.to_string(), pos };
+    let loc = Loc::Placed { dim: dim.to_string(), pos };
     let Some(st) = places::read(host, uuid, &loc) else { return false };
     let Some(player) = host.player(uuid) else { return false };
     let Some(level) = host.level(dim) else { return false };
@@ -438,7 +438,7 @@ impl BlockPart for StorageBlockPart {
             return None;
         }
         let dim = click.dimension.key().id().to_string();
-        self.0.queue(Job::Open(click.player, Loc::Block { dim, pos: click.pos }));
+        self.0.queue(Job::Open(click.player, Loc::Placed { dim, pos: click.pos }));
         Some(InteractionResult::Success)
     }
 
@@ -451,7 +451,7 @@ impl BlockPart for StorageBlockPart {
         if places::sneaking(&*host, click.player) {
             pick_up(host, click.player, &dim, click.pos);
         } else {
-            self.0.queue(Job::Open(click.player, Loc::Block { dim, pos: click.pos }));
+            self.0.queue(Job::Open(click.player, Loc::Placed { dim, pos: click.pos }));
         }
         Some(InteractionResult::Success)
     }

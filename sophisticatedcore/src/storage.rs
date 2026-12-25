@@ -1100,7 +1100,7 @@ pub fn tick(host: &mut dyn ServerHost, placed: &Placed, n: u64) {
 
 /// The location the menu reads for the storage at `pos` (a double chest's main half).
 pub fn menu_loc(host: &dyn Host, dim: &str, level: LevelRef, pos: [i32; 3]) -> Loc {
-    Loc::Block { dim: dim.to_string(), pos: main_pos(host, level, pos) }
+    Loc::Placed { dim: dim.to_string(), pos: main_pos(host, level, pos) }
 }
 
 #[cfg(test)]
