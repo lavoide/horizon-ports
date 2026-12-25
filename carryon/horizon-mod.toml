@@ -8,7 +8,7 @@
 #   (blocks); the state rides the `carryon:carried` channel.
 id = "carryon"
 name = "Carry On"
-version = "0.3.1"
+version = "0.3.2"
 description = "Carry On: pick up chests and other blocks with their contents, and mobs, carry them and set them down (by Tschipp)"
 authors = ["Tschipp", "Purplicious_Cow", "cy4n"]
 api = "0.2"

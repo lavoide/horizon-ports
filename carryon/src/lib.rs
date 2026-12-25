@@ -298,7 +298,7 @@ enum Job {
 /// What a client draws for one carrying player.
 #[derive(Clone)]
 enum Shown {
-    Block { id: String, props: Vec<(String, String)> },
+    Placed { id: String, props: Vec<(String, String)> },
     Entity { kind: String, data: Compound },
 }
 
@@ -342,7 +342,7 @@ impl IPayloadHandler for CarriedHandler {
             i += len;
             if kind == 0 {
                 let (bid, props) = parse_state(&String::from_utf8_lossy(body));
-                map.insert(id, Shown::Block { id: bid, props });
+                map.insert(id, Shown::Placed { id: bid, props });
             } else if let Some(z) = body.iter().position(|c| *c == 0) {
                 let kind = String::from_utf8_lossy(&body[..z]).to_string();
                 let data = match Tag::from_network_bytes(&body[z + 1..], None) {
@@ -1011,7 +1011,7 @@ impl Hooks for Mod {
     fn render_hand(&self, host: &dyn ClientHost, event: &mut RenderHandEvent<'_, '_>) -> Flow {
         let Some(what) = lock(shown()).get(&(event.render.player_entity_id as u32)).cloned() else { return Flow::Continue };
         if matches!(event.render.hand, Hand::Main) {
-            if let Shown::Block { id, props } = what {
+            if let Shown::Placed { id, props } = what {
                 let draw = &mut *event.draw;
                 draw.push();
                 // Low in front, the front turned to the player (facePlayer false draws a chest's lid side out,
@@ -1034,7 +1034,7 @@ impl Hooks for Mod {
         let draw = &mut *event.draw;
         draw.push();
         match what {
-            Shown::Block { id, props } => {
+            Shown::Placed { id, props } => {
                 let size = 0.7;
                 draw.translate([-size / 2.0, 0.75, 0.3]);
                 draw.scale([size, size, size]);
