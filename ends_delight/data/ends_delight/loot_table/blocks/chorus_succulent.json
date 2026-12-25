@@ -12,22 +12,22 @@
               "count": 2,
               "type": "minecraft:set_count",
               "condition": {
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "ends_delight:chorus_succulent",
+                "state": {
                   "succulent": "2"
-                },
-                "block": "ends_delight:chorus_succulent",
-                "type": "minecraft:block_state_property"
+                }
               }
             },
             {
               "count": 3,
               "type": "minecraft:set_count",
               "condition": {
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "ends_delight:chorus_succulent",
+                "state": {
                   "succulent": "3"
-                },
-                "block": "ends_delight:chorus_succulent",
-                "type": "minecraft:block_state_property"
+                }
               }
             },
             {

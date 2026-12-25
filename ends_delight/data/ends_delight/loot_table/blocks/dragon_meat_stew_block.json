@@ -11,11 +11,11 @@
         }
       ],
       "condition": {
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "ends_delight:dragon_meat_stew_block",
+        "state": {
           "servings": "4"
-        },
-        "block": "ends_delight:dragon_meat_stew_block",
-        "type": "minecraft:block_state_property"
+        }
       }
     },
     {
@@ -29,11 +29,11 @@
       ],
       "condition": {
         "term": {
-          "properties": {
+          "type": "minecraft:match_block",
+          "blocks": "ends_delight:dragon_meat_stew_block",
+          "state": {
             "servings": "4"
-          },
-          "block": "ends_delight:dragon_meat_stew_block",
-          "type": "minecraft:block_state_property"
+          }
         },
         "type": "minecraft:inverted"
       }

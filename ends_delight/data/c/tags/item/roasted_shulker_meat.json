@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "ends_delight:roasted_shulker_meat",
-    "ends_delight:roasted_shulker_meat_slice"
+    {
+      "id": "ends_delight:roasted_shulker_meat",
+      "required": false
+    },
+    {
+      "id": "ends_delight:roasted_shulker_meat_slice",
+      "required": false
+    }
   ]
 }

@@ -1,4 +1,4 @@
-End's Delight for Horizon 26.3 (version 2.5-horizon.4)
+End's Delight for Horizon 26.4.1 (version 2.5-horizon.5)
 
 A port of End's Delight refabricated-1.20.1-2.5 by FoggyHillside.
 Original source: https://github.com/FoggyHillside/End-s-Delight (branch 1.20.1-Refabricated)
@@ -10,3 +10,6 @@ feasts, dragon leg, chorus succulent, sneak-teleporting foods and loot run on th
 package (Farmer's Delight for Horizon) 0.5 or later, which it needs. This port is distributed under
 the same licence as the original (MIT); the jar has no licence file, so LICENSE is the original
 repository's (branch 1.20.1-Refabricated).
+
+Where the original's textures were based on Minecraft's own, this package holds only the mod's own pixels, drawn over
+the player's own game textures by the models.

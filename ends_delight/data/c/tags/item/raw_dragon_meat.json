@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "ends_delight:raw_dragon_meat_cuts",
-    "ends_delight:raw_dragon_meat"
+    {
+      "id": "ends_delight:raw_dragon_meat_cuts",
+      "required": false
+    },
+    {
+      "id": "ends_delight:raw_dragon_meat",
+      "required": false
+    }
   ]
 }

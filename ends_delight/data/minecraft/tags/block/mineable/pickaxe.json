@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "ends_delight:end_stove"
+    {
+      "id": "ends_delight:end_stove",
+      "required": false
+    }
   ]
 }

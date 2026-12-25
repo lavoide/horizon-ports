@@ -1,6 +1,4 @@
 {
   "parent": "item/generated",
-  "textures": {
-    "layer0": "ends_delight:item/dragon_egg_shell"
-  }
+  "textures": {}
 }

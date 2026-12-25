@@ -11,12 +11,12 @@
         }
       ],
       "condition": {
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "ends_delight:dragon_leg_with_sauce_block",
+        "state": {
           "servings": "6",
           "part": "head"
-        },
-        "block": "ends_delight:dragon_leg_with_sauce_block",
-        "type": "minecraft:block_state_property"
+        }
       }
     },
     {
@@ -30,11 +30,11 @@
       ],
       "condition": {
         "term": {
-          "properties": {
+          "type": "minecraft:match_block",
+          "blocks": "ends_delight:dragon_leg_with_sauce_block",
+          "state": {
             "servings": "6"
-          },
-          "block": "ends_delight:dragon_leg_with_sauce_block",
-          "type": "minecraft:block_state_property"
+          }
         },
         "type": "minecraft:inverted"
       }

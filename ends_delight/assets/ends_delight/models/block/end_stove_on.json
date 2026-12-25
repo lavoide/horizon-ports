@@ -1,9 +1,133 @@
 {
   "parent": "minecraft:block/orientable_with_bottom",
   "textures": {
-    "side": "ends_delight:block/end_stove_side",
+    "side": "minecraft:block/end_stone_bricks",
     "front": "ends_delight:block/end_stove_front_on",
-    "bottom": "ends_delight:block/end_stove_bottom",
-    "top": "ends_delight:block/end_stove_top_on"
-  }
+    "bottom": "minecraft:block/end_stone_bricks",
+    "top": "minecraft:block/purpur_pillar_top",
+    "particle": "ends_delight:block/end_stove_front_on",
+    "side_band": "minecraft:block/purpur_pillar_top",
+    "side_over": "ends_delight:block/end_stove_side",
+    "bottom_over": "ends_delight:block/end_stove_bottom",
+    "top_over": "ends_delight:block/end_stove_top_on"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#top",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#bottom",
+          "cullface": "down"
+        },
+        "north": {
+          "texture": "#front",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#side",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#side",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        12,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "south": {
+          "texture": "#side_band",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#side_band",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#side_band",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#top_over",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#bottom_over",
+          "cullface": "down"
+        },
+        "south": {
+          "texture": "#side_over",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#side_over",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#side_over",
+          "cullface": "west"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
 }

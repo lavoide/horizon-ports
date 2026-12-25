@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "ends_delight:chorus_fruit_crate"
+    {
+      "id": "ends_delight:chorus_fruit_crate",
+      "required": false
+    }
   ]
 }
