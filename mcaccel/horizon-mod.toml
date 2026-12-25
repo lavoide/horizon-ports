@@ -11,7 +11,7 @@
 # - src/lib.rs: `enderman_anger` (a worn carved face hides the stare), on the server.
 id = "mcaccel"
 name = "Minecraft Accelerated"
-version = "0.4.2"
+version = "0.4.3"
 description = "Shears carve faces into pumpkins (Minecraft Accelerated 1.0.0 by mari, CC0-1.0)"
 authors = []
 api = "0.2"

@@ -8,6 +8,8 @@
 //! blur. Here:
 //! - `enderman_anger` (EndermanEntityMixin): a player wearing one of the mod's carved faces isn't
 //!   staring.
+mod layers;
+
 use mod_api::{EndermanAngerEvent, Flow, Hooks, Host};
 
 pub const FACES: [&str; 9] = ["x", "smile", "derp", "check", "creeper", "herobrine", "evil", "heart", "shout"];
@@ -54,6 +56,18 @@ struct Mod;
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("mcaccel", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("mcaccel", event);
+    }
+
     fn enderman_anger(&self, host: &dyn Host, event: &mut EndermanAngerEvent) -> Flow {
         let worn = event
             .player
