@@ -327,7 +327,7 @@ fn fell(game: &mut Game<'_>, at: [i32; 3], log: &str) {
             continue;
         }
         let entity = game.loot_block_entity(*p, &name);
-        drops.extend(game.block_loot_at(*p, state, Some(&tool), entity));
+        drops.extend(game.block_loot_at(*p, state, Some(&tool), entity, None));
         let _ = game.level_set(*p, air);
     }
     for stack in drops {
@@ -563,7 +563,7 @@ pub(crate) fn loot(
     shears.item = std::sync::Arc::from("minecraft:shears");
     shears.damage = 0;
     LOOT.set(true);
-    let drops = game.block_loot_at(pos, state, Some(&shears), entity.clone());
+    let drops = game.block_loot_at(pos, state, Some(&shears), entity.clone(), None);
     LOOT.set(false);
     ControlFlow::Break(drops)
 }
@@ -838,7 +838,7 @@ fn chisel(game: &mut Game<'_>, block_hit: Option<&Hit>, mut held: ItemStack, pic
     };
     for slot in candidates {
         let entity = game.loot_block_entity(pos, &facts.name);
-        let drops = game.block_loot_at(pos, state, Some(&tool), entity);
+        let drops = game.block_loot_at(pos, state, Some(&tool), entity, None);
         if game.level_set(pos, air).is_err() {
             break;
         }

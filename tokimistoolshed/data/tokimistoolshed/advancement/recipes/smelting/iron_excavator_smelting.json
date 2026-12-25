@@ -4,7 +4,11 @@
     "has_iron_excavator": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:iron_excavator" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:iron_excavator"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_iron_excavator", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_iron_excavator",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:iron_excavator_smelting"]
+    "recipes": [
+      "tokimistoolshed:iron_excavator_smelting"
+    ]
   }
 }

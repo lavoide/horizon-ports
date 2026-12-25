@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "tokimistoolshed:iron_chisel",
-    "tokimistoolshed:diamond_chisel"
+    {
+      "id": "tokimistoolshed:iron_chisel",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_chisel",
+      "required": false
+    }
   ]
 }

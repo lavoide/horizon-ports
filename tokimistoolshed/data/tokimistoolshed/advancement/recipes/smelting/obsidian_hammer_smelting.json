@@ -4,7 +4,11 @@
     "has_obsidian_hammer": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:obsidian_hammer" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:obsidian_hammer"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_obsidian_hammer", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_obsidian_hammer",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:obsidian_hammer_smelting"]
+    "recipes": [
+      "tokimistoolshed:obsidian_hammer_smelting"
+    ]
   }
 }

@@ -4,7 +4,11 @@
     "has_gold_nugget": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "minecraft:gold_nugget" }]
+        "items": [
+          {
+            "items": "minecraft:gold_nugget"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -15,9 +19,14 @@
     }
   },
   "requirements": [
-    ["has_gold_nugget", "has_the_recipe"]
+    [
+      "has_gold_nugget",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:abacus"]
+    "recipes": [
+      "tokimistoolshed:abacus"
+    ]
   }
 }

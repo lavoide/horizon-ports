@@ -4,13 +4,21 @@
     "has_diamond": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "minecraft:diamond" }]
+        "items": [
+          {
+            "items": "minecraft:diamond"
+          }
+        ]
       }
     },
     "has_stick": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "minecraft:stick" }]
+        "items": [
+          {
+            "items": "minecraft:stick"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -21,9 +29,15 @@
     }
   },
   "requirements": [
-    ["has_diamond", "has_stick", "has_the_recipe"]
+    [
+      "has_diamond",
+      "has_stick",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:diamond_hammer"]
+    "recipes": [
+      "tokimistoolshed:diamond_hammer"
+    ]
   }
 }

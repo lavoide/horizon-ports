@@ -4,7 +4,11 @@
     "has_diamond_excavator": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:diamond_excavator" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:diamond_excavator"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_diamond_excavator", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_diamond_excavator",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:diamond_excavator_smelting"]
+    "recipes": [
+      "tokimistoolshed:diamond_excavator_smelting"
+    ]
   }
 }

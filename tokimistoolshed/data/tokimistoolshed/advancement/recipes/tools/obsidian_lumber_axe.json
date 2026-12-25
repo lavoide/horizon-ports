@@ -4,7 +4,11 @@
     "has_obsidian_ingot": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "obsidianequipmentrework:obsidian_ingot" }]
+        "items": [
+          {
+            "items": "obsidianequipmentrework:obsidian_ingot"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -15,9 +19,14 @@
     }
   },
   "requirements": [
-    ["has_obsidian_ingot", "has_the_recipe"]
+    [
+      "has_obsidian_ingot",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:obsidian_lumber_axe"]
+    "recipes": [
+      "tokimistoolshed:obsidian_lumber_axe"
+    ]
   }
 }

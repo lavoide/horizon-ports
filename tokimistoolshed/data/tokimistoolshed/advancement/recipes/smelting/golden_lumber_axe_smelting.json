@@ -4,7 +4,11 @@
     "has_golden_lumber_axe": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:golden_lumber_axe" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:golden_lumber_axe"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_golden_lumber_axe", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_golden_lumber_axe",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:golden_lumber_axe_smelting"]
+    "recipes": [
+      "tokimistoolshed:golden_lumber_axe_smelting"
+    ]
   }
 }

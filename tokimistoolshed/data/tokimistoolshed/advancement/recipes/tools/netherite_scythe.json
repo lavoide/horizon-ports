@@ -4,13 +4,21 @@
     "has_netherite": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "minecraft:netherite_ingot" }]
+        "items": [
+          {
+            "items": "minecraft:netherite_ingot"
+          }
+        ]
       }
     },
     "has_diamond_scythe": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:diamond_scythe" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:diamond_scythe"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -21,9 +29,15 @@
     }
   },
   "requirements": [
-    ["has_netherite", "has_diamond_scythe", "has_the_recipe"]
+    [
+      "has_netherite",
+      "has_diamond_scythe",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:netherite_scythe_smithing"]
+    "recipes": [
+      "tokimistoolshed:netherite_scythe_smithing"
+    ]
   }
 }

@@ -1,33 +1,117 @@
 {
   "values": [
-    "tokimistoolshed:wooden_excavator",
-    "tokimistoolshed:stone_excavator",
-    "tokimistoolshed:iron_excavator",
-    "tokimistoolshed:golden_excavator",
-    "tokimistoolshed:diamond_excavator",
-    "tokimistoolshed:netherite_excavator",
-    "tokimistoolshed:wooden_hammer",
-    "tokimistoolshed:stone_hammer",
-    "tokimistoolshed:iron_hammer",
-    "tokimistoolshed:golden_hammer",
-    "tokimistoolshed:diamond_hammer",
-    "tokimistoolshed:netherite_hammer",
-    "tokimistoolshed:wooden_scythe",
-    "tokimistoolshed:stone_scythe",
-    "tokimistoolshed:iron_scythe",
-    "tokimistoolshed:golden_scythe",
-    "tokimistoolshed:diamond_scythe",
-    "tokimistoolshed:netherite_scythe",
-    "tokimistoolshed:wooden_lumber_axe",
-    "tokimistoolshed:stone_lumber_axe",
-    "tokimistoolshed:iron_lumber_axe",
-    "tokimistoolshed:golden_lumber_axe",
-    "tokimistoolshed:diamond_lumber_axe",
-    "tokimistoolshed:netherite_lumber_axe",
-    "tokimistoolshed:clippers",
-    "tokimistoolshed:trowel",
-    "tokimistoolshed:abacus",
-    "tokimistoolshed:chisel",
+    {
+      "id": "tokimistoolshed:wooden_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:stone_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:iron_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:golden_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:netherite_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:wooden_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:stone_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:iron_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:golden_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:netherite_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:wooden_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:stone_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:iron_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:golden_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:netherite_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:wooden_lumber_axe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:stone_lumber_axe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:iron_lumber_axe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:golden_lumber_axe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_lumber_axe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:netherite_lumber_axe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:clippers",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:trowel",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:abacus",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:chisel",
+      "required": false
+    },
     {
       "id": "tokimistoolshed:obsidian_excavator",
       "required": false

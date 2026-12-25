@@ -4,7 +4,11 @@
     "has_iron_scythe": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:iron_scythe" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:iron_scythe"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_iron_scythe", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_iron_scythe",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:iron_scythe_smelting"]
+    "recipes": [
+      "tokimistoolshed:iron_scythe_smelting"
+    ]
   }
 }

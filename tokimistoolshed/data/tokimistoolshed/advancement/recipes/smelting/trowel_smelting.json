@@ -4,7 +4,11 @@
     "has_trowel": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:trowel" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:trowel"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -15,9 +19,14 @@
     }
   },
   "requirements": [
-    ["has_trowel", "has_the_recipe"]
+    [
+      "has_trowel",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:trowel_smelting"]
+    "recipes": [
+      "tokimistoolshed:trowel_smelting"
+    ]
   }
 }

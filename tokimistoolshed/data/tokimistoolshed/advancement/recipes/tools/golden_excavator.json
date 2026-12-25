@@ -4,13 +4,21 @@
     "has_gold_ingot": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "minecraft:gold_ingot" }]
+        "items": [
+          {
+            "items": "minecraft:gold_ingot"
+          }
+        ]
       }
     },
     "has_stick": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "minecraft:stick" }]
+        "items": [
+          {
+            "items": "minecraft:stick"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -21,9 +29,15 @@
     }
   },
   "requirements": [
-    ["has_gold_ingot", "has_stick", "has_the_recipe"]
+    [
+      "has_gold_ingot",
+      "has_stick",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:golden_excavator"]
+    "recipes": [
+      "tokimistoolshed:golden_excavator"
+    ]
   }
 }

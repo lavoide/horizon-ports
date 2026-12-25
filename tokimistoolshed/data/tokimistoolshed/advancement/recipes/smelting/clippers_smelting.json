@@ -4,7 +4,11 @@
     "has_clippers": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:clippers" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:clippers"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -15,9 +19,14 @@
     }
   },
   "requirements": [
-    ["has_clippers", "has_the_recipe"]
+    [
+      "has_clippers",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:clippers_smelting"]
+    "recipes": [
+      "tokimistoolshed:clippers_smelting"
+    ]
   }
 }

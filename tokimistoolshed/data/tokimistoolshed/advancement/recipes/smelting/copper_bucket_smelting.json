@@ -4,7 +4,11 @@
     "has_copper_bucket": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:copper_bucket" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:copper_bucket"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_copper_bucket", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_copper_bucket",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:copper_bucket_smelting"]
+    "recipes": [
+      "tokimistoolshed:copper_bucket_smelting"
+    ]
   }
 }

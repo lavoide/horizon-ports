@@ -1,12 +1,30 @@
 {
   "replace": false,
   "values": [
-    "tokimistoolshed:wooden_scythe",
-    "tokimistoolshed:stone_scythe",
-    "tokimistoolshed:iron_scythe",
-    "tokimistoolshed:golden_scythe",
-    "tokimistoolshed:diamond_scythe",
-    "tokimistoolshed:netherite_scythe",
+    {
+      "id": "tokimistoolshed:wooden_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:stone_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:iron_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:golden_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_scythe",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:netherite_scythe",
+      "required": false
+    },
     {
       "id": "tokimistoolshed:obsidian_scythe",
       "required": false

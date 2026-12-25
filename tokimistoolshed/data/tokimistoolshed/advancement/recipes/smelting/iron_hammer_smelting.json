@@ -4,7 +4,11 @@
     "has_iron_hammer": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:iron_hammer" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:iron_hammer"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_iron_hammer", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_iron_hammer",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:iron_hammer_smelting"]
+    "recipes": [
+      "tokimistoolshed:iron_hammer_smelting"
+    ]
   }
 }

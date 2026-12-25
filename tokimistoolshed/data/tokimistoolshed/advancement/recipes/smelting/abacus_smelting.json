@@ -4,7 +4,11 @@
     "has_abacus": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:abacus" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:abacus"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -15,9 +19,14 @@
     }
   },
   "requirements": [
-    ["has_abacus", "has_the_recipe"]
+    [
+      "has_abacus",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:abacus_smelting"]
+    "recipes": [
+      "tokimistoolshed:abacus_smelting"
+    ]
   }
 }

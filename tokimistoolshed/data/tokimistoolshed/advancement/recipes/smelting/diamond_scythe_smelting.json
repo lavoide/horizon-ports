@@ -4,7 +4,11 @@
     "has_diamond_scythe": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:diamond_scythe" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:diamond_scythe"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_diamond_scythe", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_diamond_scythe",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:diamond_scythe_smelting"]
+    "recipes": [
+      "tokimistoolshed:diamond_scythe_smelting"
+    ]
   }
 }

@@ -1,12 +1,30 @@
 {
   "replace": false,
   "values": [
-    "tokimistoolshed:wooden_hammer",
-    "tokimistoolshed:stone_hammer",
-    "tokimistoolshed:iron_hammer",
-    "tokimistoolshed:golden_hammer",
-    "tokimistoolshed:diamond_hammer",
-    "tokimistoolshed:netherite_hammer",
+    {
+      "id": "tokimistoolshed:wooden_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:stone_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:iron_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:golden_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:netherite_hammer",
+      "required": false
+    },
     {
       "id": "tokimistoolshed:obsidian_hammer",
       "required": false

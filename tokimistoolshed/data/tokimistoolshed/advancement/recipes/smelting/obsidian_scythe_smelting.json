@@ -4,7 +4,11 @@
     "has_obsidian_scythe": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:obsidian_scythe" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:obsidian_scythe"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_obsidian_scythe", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_obsidian_scythe",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:obsidian_scythe_smelting"]
+    "recipes": [
+      "tokimistoolshed:obsidian_scythe_smelting"
+    ]
   }
 }

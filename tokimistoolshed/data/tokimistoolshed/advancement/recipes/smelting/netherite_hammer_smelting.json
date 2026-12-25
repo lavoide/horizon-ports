@@ -4,7 +4,11 @@
     "has_netherite_hammer": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:netherite_hammer" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:netherite_hammer"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_netherite_hammer", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_netherite_hammer",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:netherite_hammer_smelting"]
+    "recipes": [
+      "tokimistoolshed:netherite_hammer_smelting"
+    ]
   }
 }

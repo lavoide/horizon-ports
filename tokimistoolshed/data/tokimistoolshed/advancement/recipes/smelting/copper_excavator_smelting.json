@@ -4,7 +4,11 @@
     "has_copper_excavator": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "tokimistoolshed:copper_excavator" }]
+        "items": [
+          {
+            "items": "tokimistoolshed:copper_excavator"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -14,8 +18,15 @@
       }
     }
   },
-  "requirements": [["has_copper_excavator", "has_the_recipe"]],
+  "requirements": [
+    [
+      "has_copper_excavator",
+      "has_the_recipe"
+    ]
+  ],
   "rewards": {
-    "recipes": ["tokimistoolshed:copper_excavator_smelting"]
+    "recipes": [
+      "tokimistoolshed:copper_excavator_smelting"
+    ]
   }
 }

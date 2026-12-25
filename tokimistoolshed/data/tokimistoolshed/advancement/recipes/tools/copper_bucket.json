@@ -4,7 +4,11 @@
     "has_copper_ingot": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{ "item": "minecraft:copper_ingot" }]
+        "items": [
+          {
+            "items": "minecraft:copper_ingot"
+          }
+        ]
       }
     },
     "has_the_recipe": {
@@ -15,9 +19,14 @@
     }
   },
   "requirements": [
-    ["has_copper_ingot", "has_the_recipe"]
+    [
+      "has_copper_ingot",
+      "has_the_recipe"
+    ]
   ],
   "rewards": {
-    "recipes": ["tokimistoolshed:copper_bucket"]
+    "recipes": [
+      "tokimistoolshed:copper_bucket"
+    ]
   }
 }

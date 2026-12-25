@@ -1,12 +1,30 @@
 {
   "replace": false,
   "values": [
-    "tokimistoolshed:wooden_excavator",
-    "tokimistoolshed:stone_excavator",
-    "tokimistoolshed:iron_excavator",
-    "tokimistoolshed:golden_excavator",
-    "tokimistoolshed:diamond_excavator",
-    "tokimistoolshed:netherite_excavator",
+    {
+      "id": "tokimistoolshed:wooden_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:stone_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:iron_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:golden_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:diamond_excavator",
+      "required": false
+    },
+    {
+      "id": "tokimistoolshed:netherite_excavator",
+      "required": false
+    },
     {
       "id": "tokimistoolshed:obsidian_excavator",
       "required": false
