@@ -11,7 +11,7 @@
 #   dirty chimney clean (soot_scraping: black dye at its chance).
 id = "sootychimneys"
 name = "sootychimneys"
-version = "0.5.1"
+version = "0.5.2"
 description = ""
 authors = []
 # A native mod: Rust in src/, compiled by the launcher against the game build [native] pins, beside data/ and assets/.
