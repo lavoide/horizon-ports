@@ -141,6 +141,8 @@ pub(crate) fn wings(
     let Some(uuid) = wearer(game, m) else { return false };
     let Some((_, stack)) = worn_glider(game, &worn_view(game, uuid)) else { return false };
     game.wings_geometry(
+        Some(m),
+        partial,
         Some(&*stack.item),
         Some(&stack),
         m.cape.as_deref(),
