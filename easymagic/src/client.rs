@@ -93,7 +93,7 @@ pub(crate) fn draw(game: &mut Game<'_>, batch: &mut HudBatch) -> Option<bool> {
         return Some(shown);
     }
     let (ox, oy) = game.inventory_origin(batch);
-    let local = (game.cursor.0 - ox, game.cursor.1 - oy);
+    let local = (game.cursor.input().0 - ox, game.cursor.input().1 - oy);
     let hover = on_button(local);
     let usable = can_reroll(game);
     let ok = affordable(game);
@@ -163,7 +163,7 @@ pub(crate) fn draw(game: &mut Game<'_>, batch: &mut HudBatch) -> Option<bool> {
                 shade(points >= XP_COST),
             ));
         }
-        game.draw_tooltip_lines(batch, &lines, game.cursor.0, game.cursor.1);
+        game.draw_tooltip_lines(batch, &lines, game.cursor.input().0, game.cursor.input().1);
     }
     Some(shown)
 }
@@ -177,7 +177,7 @@ pub(crate) fn click(game: &mut Game<'_>, right: bool) -> Option<bool> {
     let size = game.renderer.as_ref().map(|r| [r.config.width, r.config.height])?;
     let batch = HudBatch::new(size, game.settings.gui_scale_inputs());
     let (ox, oy) = game.inventory_origin(&batch);
-    if !on_button((game.cursor.0 - ox, game.cursor.1 - oy)) {
+    if !on_button((game.cursor.input().0 - ox, game.cursor.input().1 - oy)) {
         return None;
     }
     if !can_reroll(game) || !affordable(game) {

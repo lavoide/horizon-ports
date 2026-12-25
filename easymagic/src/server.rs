@@ -225,17 +225,22 @@ pub(crate) fn restore(game: &mut Game<'_>, conn: u32) {
 /// Once a tick: a table that is gone (broken, blown up) drops what it kept
 /// (Containers.dropContents in onRemove).
 pub(crate) fn watch(game: &mut Game<'_>) {
-    // Once a tick per dimension: game time is the same in every dimension, so keyed on it alone the
-    // first dimension to tick would starve the others (as universalgraves' was before 0.4.2).
-    static LAST: std::sync::Mutex<Vec<(&'static str, i64)>> = std::sync::Mutex::new(Vec::new());
+    // Once a tick for each thread that ticks part of a dimension: Horizon ticks its regions (far apart parts of a
+    // level) on threads of their own, each seeing only its own chunks, so a guard for the whole dimension would let
+    // the first region starve the others.
+    static LAST: std::sync::Mutex<Vec<(&'static str, std::thread::ThreadId, i64)>> = std::sync::Mutex::new(Vec::new());
     let now = game.world.game_time;
     let dim = game.dim.id();
+    let thread = std::thread::current().id();
     {
         let mut last = LAST.lock().unwrap_or_else(|e| e.into_inner());
-        match last.iter_mut().find(|(d, _)| *d == dim) {
-            Some((_, t)) if *t == now => return,
-            Some((_, t)) => *t = now,
-            None => last.push((dim, now)),
+        match last.iter_mut().find(|(d, th, _)| *d == dim && *th == thread) {
+            Some((_, _, t)) if *t == now => return,
+            Some((_, _, t)) => *t = now,
+            None => {
+                last.retain(|(_, _, t)| (now - *t).abs() < 1200);
+                last.push((dim, thread, now));
+            }
         }
     }
     if !TABLES.has(game, mod_api::Holder::Level).unwrap_or(false) {

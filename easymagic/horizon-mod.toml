@@ -12,7 +12,7 @@
 # on the table, hoppers and comparators, the hint list option.
 id = "easymagic"
 name = "easymagic"
-version = "0.4.2"
+version = "0.4.3"
 description = ""
 authors = []
 # A native mod: Rust in src/, compiled by the launcher against the game build [native] pins, beside data/ and assets/.
@@ -22,9 +22,9 @@ side = "both"
 capabilities = ["registries"]
 
 [native]
-game = "26.3"
-horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
-mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+game = "26.4.1"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
 id = "client"
@@ -104,7 +104,7 @@ bindings = [
 [[native.mixin]]
 id = "restore"
 kind = "HEAD"
-target = "horizon_client::game::lan_stations::Game<'_>::lan_send_station"
+target = "horizon_client::game::lan_stations::Game<'_>::lan_send_station_as"
 helper = "src/mixins/restore.rs"
 bindings = [
   { name = "game", ty = "&mut Game<'_>", value = "&mut *self" },
