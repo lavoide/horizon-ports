@@ -1,1 +1,14 @@
-{"parent":"sophisticatedstorage:block/template/barrel_0","textures":{"particle":"sophisticatedstorage:block/spruce_barrel_top_open","top":"sophisticatedstorage:block/spruce_barrel_top_open","top_trim":"sophisticatedstorage:block/spruce_barrel_top_open","side":"sophisticatedstorage:block/spruce_barrel_side","bottom":"sophisticatedstorage:block/spruce_barrel_bottom","t_top":"sophisticatedstorage:block/copper_barrel_top","t_top_trim":"sophisticatedstorage:block/copper_barrel_top","t_side":"sophisticatedstorage:block/copper_barrel_side","t_bottom":"sophisticatedstorage:block/copper_barrel_bottom"}}
+{
+  "parent": "sophisticatedstorage:block/template/barrel_0",
+  "textures": {
+    "particle": "minecraft:block/barrel_top_open",
+    "top": "minecraft:block/barrel_top_open",
+    "top_trim": "minecraft:block/barrel_top_open",
+    "side": "minecraft:block/barrel_side",
+    "bottom": "minecraft:block/barrel_bottom",
+    "t_top": "sophisticatedstorage:block/copper_barrel_top",
+    "t_top_trim": "sophisticatedstorage:block/copper_barrel_top",
+    "t_side": "sophisticatedstorage:block/copper_barrel_side",
+    "t_bottom": "sophisticatedstorage:block/copper_barrel_bottom"
+  }
+}

@@ -21,6 +21,7 @@
 //! jukebox, tank, battery, pump, XP pump, tool swapper, stonecutter, anvil, smithing, inception, everlasting and
 //! infinity upgrades (they sit in their slot and do nothing), the filter upgrade (it filters automation, and a
 //! placed backpack offers none), the backpack's render on the player's back, mobs spawning with backpacks.
+mod layers;
 mod contents;
 mod crafting;
 mod menu;
@@ -596,6 +597,18 @@ struct Mod {
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("sophisticatedcore", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("sophisticatedcore", event);
+    }
+
     fn register(&self, r: &mut dyn Registrar, cx: &RegistrationContext) {
         let has = |ns: &str| cx.mods().iter().any(|p| p.namespaces().any(|n| n == ns));
         let backpacks = has("sophisticatedbackpacks");

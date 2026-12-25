@@ -1,0 +1,8 @@
+{
+  "sources": [
+    {
+      "type": "sophisticatedcore:layers",
+      "mod": "sophisticatedstorage"
+    }
+  ]
+}

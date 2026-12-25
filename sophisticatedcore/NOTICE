@@ -1,4 +1,4 @@
-Sophisticated Backpacks and Storage for Horizon 26.4.1 (package sophisticatedcore, version 0.5.1)
+Sophisticated Backpacks and Storage for Horizon 26.4.1 (package sophisticatedcore, version 0.5.2)
 
 A port of three Fabric 1.20.1 mods, in one package:
 - Sophisticated Core 1.2.7.15.166 by P3pp3rF1y, Salandora (https://github.com/Salandora/SophisticatedCore)
@@ -13,3 +13,7 @@ their content (items, blocks, textures, models, recipes and other data) is carri
 under their own namespaces. This port is distributed under the same licence as the originals (GPL-3.0); the
 licence text is the original repositories' LICENSE (the jars have none). Built against Horizon's exact-build
 SDK ee172b7b26ebc080a62d0914363e5e3c4de68c84.
+
+Textures the original based on Minecraft's own are not in this package: the layers.json files list them, and
+src/layers.rs builds them from the player's own game files when the resources load. The PNGs under their names hold
+only the mod's own pixels.
