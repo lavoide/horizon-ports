@@ -1,0 +1,4 @@
+{
+  "block/deepslate_gleaming_ore": {"base": "block/deepslate", "overlay": true, "crc": 2713106072},
+  "block/gleaming_ore": {"base": "block/stone", "overlay": true, "crc": 572102115}
+}

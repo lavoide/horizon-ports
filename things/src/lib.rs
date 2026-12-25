@@ -8,6 +8,8 @@
 //!
 //! Effects are commands run at the server tick's end, refreshed every 10 ticks with 2 s left
 //! (Java gives 5 ticks every tick), so one lingers up to 2 s after the trinket comes off.
+mod layers;
+
 use std::collections::{HashMap, HashSet};
 use std::sync::{Arc, Mutex};
 use std::time::{SystemTime, UNIX_EPOCH};
@@ -554,6 +556,18 @@ fn other_half(host: &dyn Host, level: mod_api::LevelRef, p: [i32; 3]) -> Option<
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("things", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("things", event);
+    }
+
     fn register(&self, registrar: &mut dyn Registrar, _: &RegistrationContext) {
         registrar.register_key_mapping(
             KeyRegistration::new("toggle_socks_jump_boost", "key.keyboard.caps.lock").label("key.things.toggle_socks_jump_boost"),

@@ -1,4 +1,4 @@
-Things for Horizon 26.4.1 (version 0.4.2)
+Things for Horizon 26.4.1 (version 0.4.3)
 
 A port of Things 0.3.3 by glisco.
 Original source: https://github.com/glisco03/things
@@ -10,3 +10,7 @@ content (items, blocks, textures, models, data) is carried over from the origina
 against Horizon's exact-build SDK 0342a42bd8279d6d5ba4b06ef6f3271b797f5667.
 
 LICENSE is the original jar's LICENSE_things.
+
+Textures the original based on Minecraft's own are not in this package: assets/things/layers.json lists them, and
+src/layers.rs builds them from the player's own game files when the resources load. The PNGs under their names hold
+only the mod's own pixels.
