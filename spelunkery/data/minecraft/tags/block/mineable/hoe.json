@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:phosphor_shroomlight",
-    "spelunkery:tangle_roots_block"
+    {
+      "id": "spelunkery:phosphor_shroomlight",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tangle_roots_block",
+      "required": false
+    }
   ]
 }

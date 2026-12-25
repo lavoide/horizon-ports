@@ -1,14 +1,41 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:inkcap_mushroom",
-    "spelunkery:white_inkcap_mushroom",
-    "spelunkery:button_mushroom",
-    "spelunkery:crimini",
-    "spelunkery:portabella",
-    "spelunkery:conk_fungus",
-    "spelunkery:phosphor_fungus",
-    "spelunkery:mushgloom",
-    "spelunkery:milly_bubcap"
+    {
+      "id": "spelunkery:inkcap_mushroom",
+      "required": false
+    },
+    {
+      "id": "spelunkery:white_inkcap_mushroom",
+      "required": false
+    },
+    {
+      "id": "spelunkery:button_mushroom",
+      "required": false
+    },
+    {
+      "id": "spelunkery:crimini",
+      "required": false
+    },
+    {
+      "id": "spelunkery:portabella",
+      "required": false
+    },
+    {
+      "id": "spelunkery:conk_fungus",
+      "required": false
+    },
+    {
+      "id": "spelunkery:phosphor_fungus",
+      "required": false
+    },
+    {
+      "id": "spelunkery:mushgloom",
+      "required": false
+    },
+    {
+      "id": "spelunkery:milly_bubcap",
+      "required": false
+    }
   ]
 }

@@ -8,11 +8,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:nephrite_slab",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:nephrite_slab",
+                "state": {
                   "type": "double"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2,
               "type": "minecraft:set_count"

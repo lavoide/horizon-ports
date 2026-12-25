@@ -12,7 +12,10 @@
     "minecraft:cooked_cod",
     "minecraft:cooked_salmon",
     "minecraft:cooked_mutton",
-    "spelunkery:grilled_portabella",
+    {
+      "id": "spelunkery:grilled_portabella",
+      "required": false
+    },
     "minecraft:rotten_flesh"
   ]
 }

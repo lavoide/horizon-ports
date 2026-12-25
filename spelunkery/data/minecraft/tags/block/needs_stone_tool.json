@@ -1,32 +1,113 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:rough_lazurite_block",
-    "spelunkery:sandstone_lapis_ore",
-    "spelunkery:rough_quartz_block",
-    "spelunkery:nephrite",
-    "spelunkery:carved_nephrite",
-    "spelunkery:nephrite_fountain",
-    "spelunkery:nephrite_siphon",
-    "spelunkery:granite_iron_ore",
-    "spelunkery:diorite_iron_ore",
-    "spelunkery:andesite_iron_ore",
-    "spelunkery:tuff_iron_ore",
-    "spelunkery:granite_copper_ore",
-    "spelunkery:diorite_copper_ore",
-    "spelunkery:andesite_copper_ore",
-    "spelunkery:tuff_copper_ore",
-    "spelunkery:granite_lapis_ore",
-    "spelunkery:diorite_lapis_ore",
-    "spelunkery:andesite_lapis_ore",
-    "spelunkery:tuff_lapis_ore",
-    "spelunkery:granite_coal_ore",
-    "spelunkery:diorite_coal_ore",
-    "spelunkery:andesite_coal_ore",
-    "spelunkery:tuff_coal_ore",
-    "spelunkery:granite_lead_ore",
-    "spelunkery:diorite_lead_ore",
-    "spelunkery:andesite_lead_ore",
-    "spelunkery:tuff_lead_ore"
+    {
+      "id": "spelunkery:rough_lazurite_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:sandstone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rough_quartz_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:carved_nephrite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_fountain",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_siphon",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_lead_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_lead_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_lead_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_lead_ore",
+      "required": false
+    }
   ]
 }

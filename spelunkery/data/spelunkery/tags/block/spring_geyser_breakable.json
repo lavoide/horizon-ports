@@ -2,7 +2,10 @@
   "values": [
     "#minecraft:overworld_carver_replaceables",
     "#minecraft:snow",
-    "spelunkery:rock_salt_block",
+    {
+      "id": "spelunkery:rock_salt_block",
+      "required": false
+    },
     "minecraft:smooth_basalt",
     "minecraft:blue_ice"
   ]

@@ -1,12 +1,33 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:salt_block",
-    "spelunkery:dust_block",
-    "spelunkery:saltpeter_block",
-    "spelunkery:sulfur_block",
-    "spelunkery:dust",
-    "spelunkery:sulfur",
-    "spelunkery:saltpeter"
+    {
+      "id": "spelunkery:salt_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:dust_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:saltpeter_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:sulfur_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:dust",
+      "required": false
+    },
+    {
+      "id": "spelunkery:sulfur",
+      "required": false
+    },
+    {
+      "id": "spelunkery:saltpeter",
+      "required": false
+    }
   ]
 }

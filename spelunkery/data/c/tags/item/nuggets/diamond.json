@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:diamond_shard"
+    {
+      "id": "spelunkery:diamond_shard",
+      "required": false
+    }
   ]
 }

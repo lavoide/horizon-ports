@@ -1,7 +1,10 @@
 {
   "condition": {
-    "modid": "oreganized",
-    "type": "forge:mod_loaded"
+    "type": "minecraft:inverted",
+    "term": {
+      "type": "minecraft:random_chance",
+      "chance": 1.0
+    }
   },
   "pools": [
     {

@@ -1,17 +1,53 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:wooden_rail",
-    "spelunkery:rope_ladder",
-    "spelunkery:inkcap_mushroom_block",
-    "spelunkery:white_inkcap_mushroom_block",
-    "spelunkery:portabella_block",
-    "spelunkery:conk_fungus_block",
-    "spelunkery:milly_bubcap_block",
-    "spelunkery:phosphor_fungus_block",
-    "spelunkery:mushgloom_block",
-    "spelunkery:cave_mushroom_stem",
-    "spelunkery:wooden_channel",
-    "spelunkery:wooden_sluice"
+    {
+      "id": "spelunkery:wooden_rail",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rope_ladder",
+      "required": false
+    },
+    {
+      "id": "spelunkery:inkcap_mushroom_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:white_inkcap_mushroom_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:portabella_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:conk_fungus_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:milly_bubcap_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:phosphor_fungus_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:mushgloom_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:cave_mushroom_stem",
+      "required": false
+    },
+    {
+      "id": "spelunkery:wooden_channel",
+      "required": false
+    },
+    {
+      "id": "spelunkery:wooden_sluice",
+      "required": false
+    }
   ]
 }

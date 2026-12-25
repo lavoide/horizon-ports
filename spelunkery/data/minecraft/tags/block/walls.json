@@ -1,11 +1,29 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:rock_salt_wall",
-    "spelunkery:polished_rock_salt_wall",
-    "spelunkery:rock_salt_brick_wall",
-    "spelunkery:nephrite_wall",
-    "spelunkery:polished_nephrite_wall",
-    "spelunkery:polished_nephrite_brick_wall"
+    {
+      "id": "spelunkery:rock_salt_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_brick_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_brick_wall",
+      "required": false
+    }
   ]
 }

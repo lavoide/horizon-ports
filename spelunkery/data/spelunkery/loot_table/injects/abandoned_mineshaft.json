@@ -12,12 +12,16 @@
               },
               "modifier": [
                 {
+                  "type": "minecraft:set_components",
+                  "components": {
+                    "minecraft:custom_data": {
+                      "used": 1
+                    }
+                  },
                   "condition": {
                     "chance": 0.75,
                     "type": "minecraft:random_chance"
-                  },
-                  "tag": "{used:1b}",
-                  "type": "minecraft:set_nbt"
+                  }
                 },
                 {
                   "add": false,

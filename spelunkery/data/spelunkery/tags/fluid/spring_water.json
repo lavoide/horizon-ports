@@ -1,6 +1,12 @@
 {
   "values": [
-    "spelunkery:spring_water",
-    "spelunkery:flowing_spring_water"
+    {
+      "id": "spelunkery:spring_water",
+      "required": false
+    },
+    {
+      "id": "spelunkery:flowing_spring_water",
+      "required": false
+    }
   ]
 }

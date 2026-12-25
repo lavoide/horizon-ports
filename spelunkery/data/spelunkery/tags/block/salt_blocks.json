@@ -1,18 +1,60 @@
 {
   "values": [
-    "spelunkery:salt",
-    "spelunkery:salt_block",
-    "spelunkery:rock_salt_block",
-    "spelunkery:rock_salt_slab",
-    "spelunkery:rock_salt_stairs",
-    "spelunkery:rock_salt_wall",
-    "spelunkery:polished_rock_salt",
-    "spelunkery:polished_rock_salt_slab",
-    "spelunkery:polished_rock_salt_stairs",
-    "spelunkery:polished_rock_salt_wall",
-    "spelunkery:rock_salt_bricks",
-    "spelunkery:rock_salt_brick_slab",
-    "spelunkery:rock_salt_brick_stairs",
-    "spelunkery:rock_salt_brick_wall"
+    {
+      "id": "spelunkery:salt",
+      "required": false
+    },
+    {
+      "id": "spelunkery:salt_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_bricks",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_brick_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_brick_wall",
+      "required": false
+    }
   ]
 }

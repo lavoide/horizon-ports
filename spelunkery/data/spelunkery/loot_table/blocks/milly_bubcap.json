@@ -8,11 +8,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:milly_bubcap",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:milly_bubcap",
+                "state": {
                   "caps": "2"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 2,
               "type": "minecraft:set_count"
@@ -20,11 +20,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:milly_bubcap",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:milly_bubcap",
+                "state": {
                   "caps": "3"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 3,
               "type": "minecraft:set_count"
@@ -32,11 +32,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:milly_bubcap",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:milly_bubcap",
+                "state": {
                   "caps": "4"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 4,
               "type": "minecraft:set_count"
@@ -44,11 +44,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:milly_bubcap",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:milly_bubcap",
+                "state": {
                   "caps": "5"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 5,
               "type": "minecraft:set_count"
@@ -56,11 +56,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:milly_bubcap",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:milly_bubcap",
+                "state": {
                   "caps": "6"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 6,
               "type": "minecraft:set_count"
@@ -68,11 +68,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:milly_bubcap",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:milly_bubcap",
+                "state": {
                   "caps": "7"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 7,
               "type": "minecraft:set_count"
@@ -80,11 +80,11 @@
             {
               "add": false,
               "condition": {
-                "block": "spelunkery:milly_bubcap",
-                "properties": {
+                "type": "minecraft:match_block",
+                "blocks": "spelunkery:milly_bubcap",
+                "state": {
                   "caps": "8"
-                },
-                "type": "minecraft:block_state_property"
+                }
               },
               "count": 8,
               "type": "minecraft:set_count"

@@ -1,6 +1,12 @@
 {
   "values": [
-    "spelunkery:wooden_sluice",
-    "spelunkery:stone_sluice"
+    {
+      "id": "spelunkery:wooden_sluice",
+      "required": false
+    },
+    {
+      "id": "spelunkery:stone_sluice",
+      "required": false
+    }
   ]
 }

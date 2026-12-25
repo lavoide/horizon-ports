@@ -1,6 +1,12 @@
 {
   "values": [
-    "spelunkery:rough_diamond_shard",
-    "spelunkery:diamond_shard"
+    {
+      "id": "spelunkery:rough_diamond_shard",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diamond_shard",
+      "required": false
+    }
   ]
 }

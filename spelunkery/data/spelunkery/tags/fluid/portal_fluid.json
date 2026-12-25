@@ -1,6 +1,12 @@
 {
   "values": [
-    "spelunkery:portal_fluid",
-    "spelunkery:flowing_portal_fluid"
+    {
+      "id": "spelunkery:portal_fluid",
+      "required": false
+    },
+    {
+      "id": "spelunkery:flowing_portal_fluid",
+      "required": false
+    }
   ]
 }

@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:sulfur_block"
+    {
+      "id": "spelunkery:sulfur_block",
+      "required": false
+    }
   ]
 }

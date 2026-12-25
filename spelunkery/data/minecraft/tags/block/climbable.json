@@ -1,8 +1,17 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:rope_ladder",
-    "spelunkery:tangle_roots",
-    "spelunkery:tangle_roots_plant"
+    {
+      "id": "spelunkery:rope_ladder",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tangle_roots",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tangle_roots_plant",
+      "required": false
+    }
   ]
 }

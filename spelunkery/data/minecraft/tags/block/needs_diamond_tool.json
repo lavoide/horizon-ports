@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:compression_blast_miner"
+    {
+      "id": "spelunkery:compression_blast_miner",
+      "required": false
+    }
   ]
 }

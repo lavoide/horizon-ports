@@ -1,84 +1,318 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:portal_cauldron",
-    "spelunkery:stone_channel",
-    "spelunkery:stone_sluice",
-    "spelunkery:compression_blast_miner",
-    "spelunkery:rock_salt",
-    "spelunkery:rock_salt_block",
-    "spelunkery:rock_salt_slab",
-    "spelunkery:rock_salt_stairs",
-    "spelunkery:rock_salt_wall",
-    "spelunkery:polished_rock_salt",
-    "spelunkery:polished_rock_salt_slab",
-    "spelunkery:polished_rock_salt_stairs",
-    "spelunkery:polished_rock_salt_wall",
-    "spelunkery:rock_salt_bricks",
-    "spelunkery:rock_salt_brick_slab",
-    "spelunkery:rock_salt_brick_stairs",
-    "spelunkery:rock_salt_brick_wall",
-    "spelunkery:rough_lazurite_block",
-    "spelunkery:rough_cinnabar_block",
-    "spelunkery:rough_diamond_block",
-    "spelunkery:rough_emerald_block",
-    "spelunkery:rough_quartz_block",
-    "spelunkery:cinnabar_block",
-    "spelunkery:sandstone_lapis_ore",
-    "spelunkery:calcite_redstone_ore",
-    "spelunkery:smooth_basalt_diamond_ore",
-    "spelunkery:andesite_emerald_ore",
-    "spelunkery:carved_nephrite",
-    "spelunkery:nephrite_fountain",
-    "spelunkery:nephrite_siphon",
-    "spelunkery:nephrite_diode",
-    "spelunkery:raw_nephrite",
-    "spelunkery:nephrite",
-    "spelunkery:nephrite_slab",
-    "spelunkery:nephrite_stairs",
-    "spelunkery:nephrite_wall",
-    "spelunkery:polished_nephrite",
-    "spelunkery:polished_nephrite_slab",
-    "spelunkery:polished_nephrite_stairs",
-    "spelunkery:polished_nephrite_wall",
-    "spelunkery:polished_nephrite_bricks",
-    "spelunkery:polished_nephrite_brick_slab",
-    "spelunkery:polished_nephrite_brick_stairs",
-    "spelunkery:polished_nephrite_brick_wall",
-    "spelunkery:diamond_grindstone",
-    "spelunkery:raw_magnetite_block",
-    "spelunkery:andesite_coal_ore",
-    "spelunkery:diorite_coal_ore",
-    "spelunkery:granite_coal_ore",
-    "spelunkery:tuff_coal_ore",
-    "spelunkery:andesite_iron_ore",
-    "spelunkery:diorite_iron_ore",
-    "spelunkery:granite_iron_ore",
-    "spelunkery:tuff_iron_ore",
-    "spelunkery:andesite_gold_ore",
-    "spelunkery:diorite_gold_ore",
-    "spelunkery:granite_gold_ore",
-    "spelunkery:tuff_gold_ore",
-    "spelunkery:andesite_copper_ore",
-    "spelunkery:diorite_copper_ore",
-    "spelunkery:granite_copper_ore",
-    "spelunkery:tuff_copper_ore",
-    "spelunkery:andesite_redstone_ore",
-    "spelunkery:diorite_redstone_ore",
-    "spelunkery:granite_redstone_ore",
-    "spelunkery:tuff_redstone_ore",
-    "spelunkery:andesite_lapis_ore",
-    "spelunkery:diorite_lapis_ore",
-    "spelunkery:granite_lapis_ore",
-    "spelunkery:tuff_lapis_ore",
-    "spelunkery:andesite_emerald_ore",
-    "spelunkery:diorite_emerald_ore",
-    "spelunkery:granite_emerald_ore",
-    "spelunkery:tuff_emerald_ore",
-    "spelunkery:andesite_diamond_ore",
-    "spelunkery:diorite_diamond_ore",
-    "spelunkery:granite_diamond_ore",
-    "spelunkery:tuff_diamond_ore",
+    {
+      "id": "spelunkery:portal_cauldron",
+      "required": false
+    },
+    {
+      "id": "spelunkery:stone_channel",
+      "required": false
+    },
+    {
+      "id": "spelunkery:stone_sluice",
+      "required": false
+    },
+    {
+      "id": "spelunkery:compression_blast_miner",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_rock_salt_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_bricks",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_brick_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_brick_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rough_lazurite_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rough_cinnabar_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rough_diamond_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rough_emerald_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rough_quartz_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:cinnabar_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:sandstone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:calcite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:smooth_basalt_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:carved_nephrite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_fountain",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_siphon",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_diode",
+      "required": false
+    },
+    {
+      "id": "spelunkery:raw_nephrite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_bricks",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_nephrite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diamond_grindstone",
+      "required": false
+    },
+    {
+      "id": "spelunkery:raw_magnetite_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_gold_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:andesite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:diorite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:granite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "spelunkery:tuff_diamond_ore",
+      "required": false
+    },
     {
       "id": "spelunkery:granite_zinc_ore",
       "required": false

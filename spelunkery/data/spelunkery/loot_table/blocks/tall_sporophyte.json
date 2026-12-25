@@ -5,11 +5,11 @@
       "condition": {
         "terms": [
           {
-            "block": "spelunkery:tall_sporophyte",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "spelunkery:tall_sporophyte",
+            "state": {
               "half": "lower"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": 1,
@@ -54,11 +54,11 @@
       "condition": {
         "terms": [
           {
-            "block": "spelunkery:tall_sporophyte",
-            "properties": {
+            "type": "minecraft:match_block",
+            "blocks": "spelunkery:tall_sporophyte",
+            "state": {
               "half": "upper"
-            },
-            "type": "minecraft:block_state_property"
+            }
           },
           {
             "offsetY": -1,

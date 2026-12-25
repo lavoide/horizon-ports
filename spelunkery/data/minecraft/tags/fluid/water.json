@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:spring_water",
-    "spelunkery:flowing_spring_water",
-    "spelunkery:portal_fluid",
-    "spelunkery:flowing_portal_fluid"
+    {
+      "id": "spelunkery:spring_water",
+      "required": false
+    },
+    {
+      "id": "spelunkery:flowing_spring_water",
+      "required": false
+    },
+    {
+      "id": "spelunkery:portal_fluid",
+      "required": false
+    },
+    {
+      "id": "spelunkery:flowing_portal_fluid",
+      "required": false
+    }
   ]
 }

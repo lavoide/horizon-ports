@@ -3,7 +3,7 @@
     "minecraft:enderman",
     "minecraft:endermite",
     "minecraft:ender_dragon",
-    "minecraft:boat",
-    "minecraft:chest_boat"
+    "minecraft:oak_boat",
+    "minecraft:oak_chest_boat"
   ]
 }

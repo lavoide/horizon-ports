@@ -34,10 +34,22 @@
     "minecraft:cooked_mutton",
     "minecraft:tropical_fish",
     "minecraft:pufferfish",
-    "spelunkery:button_mushroom",
-    "spelunkery:crimini",
-    "spelunkery:portabella",
-    "spelunkery:grilled_portabella",
+    {
+      "id": "spelunkery:button_mushroom",
+      "required": false
+    },
+    {
+      "id": "spelunkery:crimini",
+      "required": false
+    },
+    {
+      "id": "spelunkery:portabella",
+      "required": false
+    },
+    {
+      "id": "spelunkery:grilled_portabella",
+      "required": false
+    },
     "minecraft:rotten_flesh"
   ]
 }

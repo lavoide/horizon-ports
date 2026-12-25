@@ -9,22 +9,22 @@
               "children": [
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "1"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "name": "spelunkery:saltpeter",
                   "type": "minecraft:item"
                 },
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "2"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "modifier": [
                     {
@@ -38,11 +38,11 @@
                 },
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "3"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "modifier": [
                     {
@@ -56,11 +56,11 @@
                 },
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "4"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "modifier": [
                     {
@@ -74,11 +74,11 @@
                 },
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "5"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "modifier": [
                     {
@@ -92,11 +92,11 @@
                 },
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "6"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "modifier": [
                     {
@@ -110,11 +110,11 @@
                 },
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "7"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "modifier": [
                     {
@@ -128,11 +128,11 @@
                 },
                 {
                   "condition": {
-                    "block": "spelunkery:saltpeter",
-                    "properties": {
+                    "type": "minecraft:match_block",
+                    "blocks": "spelunkery:saltpeter",
+                    "state": {
                       "layers": "8"
-                    },
-                    "type": "minecraft:block_state_property"
+                    }
                   },
                   "modifier": [
                     {

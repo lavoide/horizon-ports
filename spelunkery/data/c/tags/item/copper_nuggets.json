@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:copper_nugget"
+    {
+      "id": "spelunkery:copper_nugget",
+      "required": false
+    }
   ]
 }

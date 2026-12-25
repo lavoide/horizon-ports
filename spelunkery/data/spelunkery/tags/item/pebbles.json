@@ -1,11 +1,32 @@
 {
   "values": [
-    "spelunkery:stone_pebble",
-    "spelunkery:deepslate_pebble",
-    "spelunkery:netherrack_pebble",
-    "spelunkery:blackstone_pebble",
-    "spelunkery:basalt_pebble",
-    "spelunkery:end_stone_pebble",
-    "spelunkery:magma_pebble"
+    {
+      "id": "spelunkery:stone_pebble",
+      "required": false
+    },
+    {
+      "id": "spelunkery:deepslate_pebble",
+      "required": false
+    },
+    {
+      "id": "spelunkery:netherrack_pebble",
+      "required": false
+    },
+    {
+      "id": "spelunkery:blackstone_pebble",
+      "required": false
+    },
+    {
+      "id": "spelunkery:basalt_pebble",
+      "required": false
+    },
+    {
+      "id": "spelunkery:end_stone_pebble",
+      "required": false
+    },
+    {
+      "id": "spelunkery:magma_pebble",
+      "required": false
+    }
   ]
 }

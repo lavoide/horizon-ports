@@ -397,7 +397,7 @@ fn place(level: &dyn LevelHost, event: &StateForPlacementEvent<'_>) -> Option<Op
             let above = lst(level, at(pos, "up"));
             let mut s = st.with("waterlogged", b(wet));
             let mut found = None;
-            let looking = opposite(horizontal(ctx.yaw));
+            let looking = opposite(horizontal(place_yaw(ctx)));
             let mut order = vec![looking];
             order.extend(HORIZONTALS.iter().copied().filter(|d| *d != looking));
             for d in order {
@@ -424,7 +424,7 @@ fn place(level: &dyn LevelHost, event: &StateForPlacementEvent<'_>) -> Option<Op
             let s = st.with("facing", face);
             if st.get("waterlogged").is_some() { s.with("waterlogged", b(wet)) } else { s }
         }
-        "NephriteFountainBlock" => st.with("facing", opposite(horizontal(ctx.yaw))),
+        "NephriteFountainBlock" => st.with("facing", opposite(horizontal(place_yaw(ctx)))),
         _ => return None,
     };
     Some(Some(n))
@@ -1346,4 +1346,31 @@ mod tests {
         assert_eq!(face_name([0, 1, 0]), "up");
         assert_eq!(horizontal(0.0), "south");
     }
+}
+
+// Since Nightly c666da0 (2026-12-20) a placement's view is in `source`: a player's yaw, pitch and sneaking, or a
+// directional placer's direction (dispensers). These read it as UseOnContext/DirectionalPlaceContext do.
+#[allow(dead_code)]
+fn place_yaw(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { yaw, .. } => yaw,
+        mod_api::PlacementSource::Directional { direction } => match direction {
+            mod_api::Direction::South => 0.0, mod_api::Direction::West => 90.0, mod_api::Direction::East => 270.0,
+            _ => 180.0,
+        },
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_pitch(c: &mod_api::PlacementContext) -> f32 {
+    match c.source {
+        mod_api::PlacementSource::Player { pitch, .. } => pitch,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Up } => -90.0,
+        mod_api::PlacementSource::Directional { direction: mod_api::Direction::Down } => 90.0,
+        _ => 0.0,
+    }
+}
+#[allow(dead_code)]
+fn place_sneaking(c: &mod_api::PlacementContext) -> bool {
+    matches!(c.source, mod_api::PlacementSource::Player { sneaking: true, .. })
 }

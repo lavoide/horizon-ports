@@ -1,8 +1,17 @@
 {
   "values": [
-    "spelunkery:rough_cinnabar",
-    "spelunkery:rough_lazurite",
-    "spelunkery:rock_salt",
+    {
+      "id": "spelunkery:rough_cinnabar",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rough_lazurite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt",
+      "required": false
+    },
     "minecraft:lapis_lazuli",
     "minecraft:andesite",
     "minecraft:andesite_stairs",
@@ -23,13 +32,37 @@
     "minecraft:blackstone_stairs",
     "minecraft:blackstone_slab",
     "minecraft:blackstone_wall",
-    "spelunkery:nephrite",
-    "spelunkery:nephrite_stairs",
-    "spelunkery:nephrite_slab",
-    "spelunkery:nephrite_wall",
-    "spelunkery:rock_salt_block",
-    "spelunkery:rock_salt_stairs",
-    "spelunkery:rock_salt_slab",
-    "spelunkery:rock_salt_wall"
+    {
+      "id": "spelunkery:nephrite",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_wall",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_stairs",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_slab",
+      "required": false
+    },
+    {
+      "id": "spelunkery:rock_salt_wall",
+      "required": false
+    }
   ]
 }

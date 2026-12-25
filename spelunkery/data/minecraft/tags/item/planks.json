@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:conk_fungus"
+    {
+      "id": "spelunkery:conk_fungus",
+      "required": false
+    }
   ]
 }

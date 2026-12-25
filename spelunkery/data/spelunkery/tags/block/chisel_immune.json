@@ -1,6 +1,9 @@
 {
   "values": [
-    "spelunkery:diamond_grindstone",
+    {
+      "id": "spelunkery:diamond_grindstone",
+      "required": false
+    },
     "minecraft:spawner",
     "minecraft:budding_amethyst",
     "minecraft:reinforced_deepslate",

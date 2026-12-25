@@ -1,8 +1,20 @@
 {
   "values": [
-    "spelunkery:sulfur_geyser",
-    "spelunkery:polished_quartz_block",
-    "spelunkery:nephrite_charm",
-    "spelunkery:handheld_compactor"
+    {
+      "id": "spelunkery:sulfur_geyser",
+      "required": false
+    },
+    {
+      "id": "spelunkery:polished_quartz_block",
+      "required": false
+    },
+    {
+      "id": "spelunkery:nephrite_charm",
+      "required": false
+    },
+    {
+      "id": "spelunkery:handheld_compactor",
+      "required": false
+    }
   ]
 }

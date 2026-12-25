@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:wooden_rail"
+    {
+      "id": "spelunkery:wooden_rail",
+      "required": false
+    }
   ]
 }

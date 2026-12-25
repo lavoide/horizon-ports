@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:dust_bunny",
+    {
+      "id": "spelunkery:dust_bunny",
+      "required": false
+    },
     "minecraft:rabbit"
   ]
 }
