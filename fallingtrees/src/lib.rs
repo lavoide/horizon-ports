@@ -72,7 +72,7 @@ pub fn axe_durability(item: &str) -> Option<u32> {
 
 /// What the finder needs to know about a block.
 #[derive(Debug, Clone, PartialEq, Default)]
-pub struct Block {
+pub struct TreeBlock {
     pub name: String,
     /// The leaves' `distance`, if the block has one.
     pub distance: Option<u32>,
@@ -95,7 +95,7 @@ fn add(a: [i32; 3], b: [i32; 3]) -> [i32; 3] {
 }
 
 /// The tree whose log at `start` is chopped, or None if it isn't one (no leaves, too big).
-pub fn find_tree(start: [i32; 3], read: &dyn Fn([i32; 3]) -> Block) -> Option<Tree> {
+pub fn find_tree(start: [i32; 3], read: &dyn Fn([i32; 3]) -> TreeBlock) -> Option<Tree> {
     // gatherLogs: breadth-first through dx, dz in -1..=1, dy in 0..=1.
     let mut logs = Vec::new();
     let mut seen = HashSet::from([start]);
@@ -248,8 +248,8 @@ struct Mod {
     queue: Mutex<Vec<Felling>>,
 }
 
-fn read_block(host: &dyn Host, level: LevelRef, pos: [i32; 3]) -> Block {
-    Block {
+fn read_block(host: &dyn Host, level: LevelRef, pos: [i32; 3]) -> TreeBlock {
+    TreeBlock {
         name: level.block(host, pos).map(|k| k.id(host)).unwrap_or_default(),
         distance: level.block_property(host, pos, "distance").and_then(|d| d.parse().ok()),
         persistent: level.block_property(host, pos, "persistent").as_deref() == Some("true"),
@@ -303,15 +303,15 @@ mod tests {
     use super::*;
     use std::collections::HashMap;
 
-    fn world(blocks: &[([i32; 3], &str, Option<u32>)]) -> HashMap<[i32; 3], Block> {
+    fn world(blocks: &[([i32; 3], &str, Option<u32>)]) -> HashMap<[i32; 3], TreeBlock> {
         blocks
             .iter()
-            .map(|&(p, n, d)| (p, Block { name: n.into(), distance: d, persistent: false }))
+            .map(|&(p, n, d)| (p, TreeBlock { name: n.into(), distance: d, persistent: false }))
             .collect()
     }
 
-    fn reader(w: &HashMap<[i32; 3], Block>) -> impl Fn([i32; 3]) -> Block + '_ {
-        |p| w.get(&p).cloned().unwrap_or(Block { name: "minecraft:air".into(), ..Block::default() })
+    fn reader(w: &HashMap<[i32; 3], TreeBlock>) -> impl Fn([i32; 3]) -> TreeBlock + '_ {
+        |p| w.get(&p).cloned().unwrap_or(TreeBlock { name: "minecraft:air".into(), ..TreeBlock::default() })
     }
 
     #[test]
@@ -362,7 +362,7 @@ mod tests {
             ([0, 1, 0], "minecraft:oak_log", None),
         ]);
         assert_eq!(find_tree([0, 0, 0], &reader(&w)), None);
-        w.insert([0, 2, 0], Block { name: "minecraft:oak_leaves".into(), distance: Some(1), persistent: true });
+        w.insert([0, 2, 0], TreeBlock { name: "minecraft:oak_leaves".into(), distance: Some(1), persistent: true });
         assert_eq!(find_tree([0, 0, 0], &reader(&w)), None);
     }
 
@@ -370,7 +370,7 @@ mod tests {
     fn too_big_is_no_tree() {
         let mut w = world(&[([0, 300, 0], "minecraft:oak_leaves", Some(1))]);
         for y in 0..300 {
-            w.insert([0, y, 0], Block { name: "minecraft:oak_log".into(), ..Block::default() });
+            w.insert([0, y, 0], TreeBlock { name: "minecraft:oak_log".into(), ..TreeBlock::default() });
         }
         assert_eq!(find_tree([0, 0, 0], &reader(&w)), None);
     }
