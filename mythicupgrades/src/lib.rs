@@ -43,6 +43,7 @@ use mod_api::{
     Registrar, RegistrationContext, ServerHost, ServerTickEvent, ServerTickPhase, SoundSource,
 };
 
+mod layers;
 mod classes;
 
 const NS: &str = "mythicupgrades:";
@@ -1033,6 +1034,18 @@ struct Mod;
 
 #[mod_api::horizon_mod]
 impl Hooks for Mod {
+    fn register_sprite_sources(
+        &self,
+        _: &mod_api::RegistrationContext,
+        event: &mut mod_api::RegisterSpriteSourcesEvent<'_>,
+    ) {
+        layers::register("mythicupgrades", event);
+    }
+
+    fn sprite_source_read(&self, _: &mod_api::RegistrationContext, event: &mut mod_api::SpriteSourceReadEvent<'_>) {
+        layers::answer("mythicupgrades", event);
+    }
+
     fn register(&self, r: &mut dyn Registrar, _cx: &RegistrationContext) {
         for (name, ..) in classes::BLOCKS {
             let key = r.block_key(&format!("{NS}{name}"));

@@ -4,7 +4,7 @@
 # no game module and no mixin. Licence text in LICENSE (MIT), credits in NOTICE.
 id = "mythicupgrades"
 name = "Mythic Upgrades"
-version = "0.2.1"
+version = "0.2.2"
 description = "Mythic Upgrades: eight gems and necoium, their ores, crystal geodes and caves, and gear whose armour sets and tools each have their own effect (by TriQue)"
 authors = ["TriQue"]
 api = "0.2"

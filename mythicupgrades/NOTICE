@@ -1,4 +1,4 @@
-Mythic Upgrades for Horizon 26.4.1 (version 0.2.1)
+Mythic Upgrades for Horizon 26.4.1 (version 0.2.2)
 
 A port of Mythic Upgrades 5.1.1 (Fabric, Minecraft 1.20.1) by TriQue (fabric.mod.json "authors", gradle.properties
 mod_author).
@@ -12,3 +12,7 @@ effects, the end city loot) are re-implemented in Rust on Horizon's mod API, and
 textures, models, sounds, loot, recipes, tags, trims, worldgen) is carried over from the original jar and converted
 to 26.4.1's formats. This port is distributed under the same licence as the original (MIT); the licence text is in
 LICENSE. Built against Horizon's exact-build SDK ee172b7b26ebc080a62d0914363e5e3c4de68c84.
+
+Textures the original based on Minecraft's own are not in this package: assets/mythicupgrades/layers.json lists them, and
+src/layers.rs builds them from the player's own game files when the resources load. The PNGs under their names hold
+only the mod's own pixels.
