@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "expandeddelight:glow_berry_juice"
+    {
+      "id": "expandeddelight:glow_berry_juice",
+      "required": false
+    }
   ]
 }

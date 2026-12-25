@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-	"expandeddelight:wild_asparagus",
-	"expandeddelight:wild_sweet_potatoes",
-	"expandeddelight:wild_chili_pepper",
-	"expandeddelight:wild_peanuts"
+    {
+      "id": "expandeddelight:wild_asparagus",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:wild_sweet_potatoes",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:wild_chili_pepper",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:wild_peanuts",
+      "required": false
+    }
   ]
 }

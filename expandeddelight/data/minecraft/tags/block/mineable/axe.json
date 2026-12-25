@@ -1,10 +1,25 @@
 {
   "replace": false,
   "values": [
-    "expandeddelight:asparagus_crate",
-    "expandeddelight:sweet_potato_crate",
-    "expandeddelight:chili_pepper_crate",
-    "expandeddelight:cinnamon_log",
-    "expandeddelight:juicer"
+    {
+      "id": "expandeddelight:asparagus_crate",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:sweet_potato_crate",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:chili_pepper_crate",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:cinnamon_log",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:juicer",
+      "required": false
+    }
   ]
 }

@@ -1,5 +1,8 @@
 {
   "values": [
-    "expandeddelight:ground_salt"
+    {
+      "id": "expandeddelight:ground_salt",
+      "required": false
+    }
   ]
 }

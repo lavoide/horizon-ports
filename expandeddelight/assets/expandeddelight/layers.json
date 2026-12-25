@@ -1,0 +1,18 @@
+{
+  "block/cinnamon_log": {"base": "block/oak_log", "overlay": true, "crc": 1323486903},
+  "block/cinnamon_log_top": {"base": "block/oak_log_top", "overlay": true, "crc": 2088942969},
+  "block/cinnamon_sapling": {"base": "block/oak_sapling", "overlay": true, "crc": 2827035284},
+  "block/deepslate_salt_ore": {"base": "block/deepslate", "overlay": true, "crc": 3210627090},
+  "block/salt_ore": {"base": "block/stone", "overlay": true, "crc": 1350073572},
+  "block/sweet_potatoes_crop_stage2": {"base": "block/potatoes_stage1", "ramp": ["143e18ff", "194b1dff", "386a1bff", "632700ff", "438620ff"], "overlay": true, "crc": 1169059568},
+  "block/sweet_potatoes_crop_stage4": {"base": "block/potatoes_stage2", "ramp": ["143e18ff", "194b1dff", "632700ff", "386a1bff", "823600ff", "438620ff", "d38748ff"], "overlay": true, "crc": 2600401139},
+  "item/asparagus_soup": {"base": "item/beetroot_soup", "ramp": ["1f1502ff", "302109ff", "3a2706ff", "3f2b0bff", "4b6b1bff", "45320dff", "5f8e33ff", "533909ff", "714f0fff", "70aa4eff"], "overlay": true, "crc": 3880159352},
+  "item/asparagus_soup_creamy": {"base": "item/beetroot_soup", "ramp": ["1f1502ff", "302109ff", "3a2706ff", "3f2b0bff", "7b994cff", "45320dff", "83af57ff", "533909ff", "714f0fff", "93c673ff"], "overlay": true, "crc": 3708928886},
+  "item/chocolate_cookie": {"base": "item/cookie", "ramp": ["311e0dff", "2e180eff", "321b0fff", "1e1009ff", "2b180eff", "4b2817ff", "562e1aff"], "overlay": true, "crc": 1400434978},
+  "item/cinnamon_apples": {"base": "item/bowl", "ramp": ["1f1502ff", "302109ff", "3a2706ff", "cea085ff", "a57557ff", "533909ff", "714f0fff"], "overlay": true, "crc": 3485075007},
+  "item/ground_cinnamon": {"base": "item/gunpowder", "ramp": ["672b0fff", "833610ff", "9f5224ff", "833610ff", "b4672fff", "c97c44ff", "c97c44ff"], "overlay": true, "crc": 2403315120},
+  "item/mac_and_cheese": {"base": "item/bowl", "ramp": ["1f1502ff", "302109ff", "3a2706ff", "3f2b0bff", "ffdc7cff", "533909ff", "714f0fff"], "overlay": true, "crc": 1820667016},
+  "item/mortar_and_pestle": {"base": "item/bowl", "ramp": ["282828ff", "282828ff", "3f3f3fff", "3f3f3fff", "494949ff", "686868ff", "8f8f8fff"], "overlay": true, "crc": 800069488},
+  "item/peanut_butter": {"base": "item/bowl", "ramp": ["1f1502ff", "302109ff", "3a2706ff", "3f2b0bff", "916641ff", "533909ff", "714f0fff"], "overlay": true, "crc": 3710625767},
+  "item/peanut_honey_soup": {"base": "item/mushroom_stew", "ramp": ["1f1502ff", "302109ff", "533909ff", "3f2b0bff", "3a2706ff", "533909ff", "714f0fff", "b78c21ff", "cc9a26ff", "e2ab2bff"], "overlay": true, "crc": 1822158211}
+}

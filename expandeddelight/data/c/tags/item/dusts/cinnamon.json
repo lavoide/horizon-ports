@@ -1,5 +1,8 @@
 {
   "values": [
-    "expandeddelight:ground_cinnamon"
+    {
+      "id": "expandeddelight:ground_cinnamon",
+      "required": false
+    }
   ]
 }

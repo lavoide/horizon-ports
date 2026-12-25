@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "expandeddelight:chili_pepper"
+    {
+      "id": "expandeddelight:chili_pepper",
+      "required": false
+    }
   ]
 }

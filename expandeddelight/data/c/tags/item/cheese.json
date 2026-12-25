@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "expandeddelight:cheese_slice"
+    {
+      "id": "expandeddelight:cheese_slice",
+      "required": false
+    }
   ]
 }

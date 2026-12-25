@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "expandeddelight:sweet_potato"
+    {
+      "id": "expandeddelight:sweet_potato",
+      "required": false
+    }
   ]
 }

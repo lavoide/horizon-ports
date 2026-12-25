@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "#c:jams/sweet_berry",
-    "#c:jams/glow_berry"
+    {
+      "id": "#c:jams/sweet_berry",
+      "required": false
+    },
+    {
+      "id": "#c:jams/glow_berry",
+      "required": false
+    }
   ]
 }

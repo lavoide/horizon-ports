@@ -1,7 +1,16 @@
 {
-    "values": [
-      "#c:foods/vegetables/asparagus",
-      "#c:foods/vegetables/sweet_potato",
-      "#c:foods/vegetables/chili_pepper"
-    ]
-  }
+  "values": [
+    {
+      "id": "#c:foods/vegetables/asparagus",
+      "required": false
+    },
+    {
+      "id": "#c:foods/vegetables/sweet_potato",
+      "required": false
+    },
+    {
+      "id": "#c:foods/vegetables/chili_pepper",
+      "required": false
+    }
+  ]
+}

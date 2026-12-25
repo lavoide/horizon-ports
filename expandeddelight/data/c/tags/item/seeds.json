@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "#c:seeds/asparagus",
-    "#c:seeds/chili_pepper"
+    {
+      "id": "#c:seeds/asparagus",
+      "required": false
+    },
+    {
+      "id": "#c:seeds/chili_pepper",
+      "required": false
+    }
   ]
 }

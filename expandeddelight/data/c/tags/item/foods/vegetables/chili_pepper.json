@@ -1,5 +1,8 @@
 {
-    "values": [
-      "expandeddelight:chili_pepper"
-    ]
-  }
+  "values": [
+    {
+      "id": "expandeddelight:chili_pepper",
+      "required": false
+    }
+  ]
+}

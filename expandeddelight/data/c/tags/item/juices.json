@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "#c:juices/apple"
+    {
+      "id": "#c:juices/apple",
+      "required": false
+    }
   ]
 }

@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-	"expandeddelight:cinnamon_sapling"
+    {
+      "id": "expandeddelight:cinnamon_sapling",
+      "required": false
+    }
   ]
 }

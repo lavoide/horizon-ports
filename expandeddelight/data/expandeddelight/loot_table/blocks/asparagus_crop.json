@@ -7,11 +7,11 @@
   "pools": [
     {
       "condition": {
-        "block": "expandeddelight:asparagus_crop",
-        "properties": {
+        "type": "minecraft:match_block",
+        "blocks": "expandeddelight:asparagus_crop",
+        "state": {
           "age": "7"
-        },
-        "type": "minecraft:block_state_property"
+        }
       },
       "entries": [
         {

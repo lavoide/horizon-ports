@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "expandeddelight:sweet_berry_jelly"
+    {
+      "id": "expandeddelight:sweet_berry_jelly",
+      "required": false
+    }
   ]
 }

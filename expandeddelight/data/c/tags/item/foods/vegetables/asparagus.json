@@ -1,5 +1,8 @@
 {
-    "values": [
-      "expandeddelight:asparagus"
-    ]
-  }
+  "values": [
+    {
+      "id": "expandeddelight:asparagus",
+      "required": false
+    }
+  ]
+}

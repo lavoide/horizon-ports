@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "expandeddelight:asparagus_seeds"
+    {
+      "id": "expandeddelight:asparagus_seeds",
+      "required": false
+    }
   ]
 }

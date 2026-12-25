@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-	"expandeddelight:asparagus_crop",
-	"expandeddelight:chili_pepper_crop",
-	"expandeddelight:peanut_crop",
-	"expandeddelight:sweet_potatoes_crop"
+    {
+      "id": "expandeddelight:asparagus_crop",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:chili_pepper_crop",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:peanut_crop",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:sweet_potatoes_crop",
+      "required": false
+    }
   ]
 }

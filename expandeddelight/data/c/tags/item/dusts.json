@@ -1,6 +1,12 @@
 {
   "values": [
-    "#c:dusts/salt",
-    "#c:dusts/cinnamon"
+    {
+      "id": "#c:dusts/salt",
+      "required": false
+    },
+    {
+      "id": "#c:dusts/cinnamon",
+      "required": false
+    }
   ]
 }
