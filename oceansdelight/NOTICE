@@ -1,4 +1,4 @@
-Ocean's Delight for Horizon 26.3 (version 1.0.2-horizon.3)
+Ocean's Delight for Horizon 26.4.1 (version 1.0.2-horizon.4)
 
 A port of Ocean's Delight fdrf-fabric-1.0.2-1.20 by Scouter.
 Original source: https://github.com/Scouter456/Oceans_Delight
@@ -13,3 +13,6 @@ licence as the original (MIT); the licence text is in LICENSE.
 The jar's fabric.mod.json names MIT; the licence file in the jar (LICENSE_oceansdelight, kept here as
 LICENSE-CC0) and the 1.20 Fabric branch's file are the CC0 1.0 text of the Fabric template. This port
 uses MIT, which either allows; LICENSE is the MIT text with the author's name.
+
+Where the original's textures were based on Minecraft's own, this package holds only the mod's own pixels, drawn over
+the player's own game textures by the models.

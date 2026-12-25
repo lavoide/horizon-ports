@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "oceansdelight:item/stuffed_cod"
+    "layer0": "minecraft:item/cod",
+    "layer1": "oceansdelight:item/stuffed_cod"
   }
 }

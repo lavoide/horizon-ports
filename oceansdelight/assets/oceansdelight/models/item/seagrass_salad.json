@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "oceansdelight:item/seagrass_salad"
+    "layer0": "minecraft:item/bowl",
+    "layer1": "oceansdelight:item/seagrass_salad"
   }
 }

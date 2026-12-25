@@ -1,5 +1,8 @@
 {
   "values": [
-    "oceansdelight:guardian_soup"
+    {
+      "id": "oceansdelight:guardian_soup",
+      "required": false
+    }
   ]
 }
