@@ -7,6 +7,6 @@ Original licence: MIT
 Ported to Horizon by lavoide: the rules are re-implemented in Rust as a Horizon native mod (the mod API plus
 the [[native.mixin]] patches and game modules listed in horizon-mod.toml; no Java code is included), and the
 content (items, blocks, textures, models, data) is carried over from the original jar. This port is distributed under the same licence as the original (MIT); the licence text is in LICENSE. Built
-against Horizon's exact-build SDK 0342a42bd8279d6d5ba4b06ef6f3271b797f5667.
+against Horizon's exact-build SDK a397caeaceaf33013856fcc42e439022effa5edb.
 
 LICENSE is the original jar's LICENSE_trinkets.
