@@ -14,7 +14,7 @@
 # upgraded socks stay in the result slot).
 id = "things"
 name = "Things"
-version = "0.4.3"
+version = "0.4.4"
 description = "Trinkets and tools (Things 0.3.3 by glisco, MIT)"
 authors = []
 api = "0.2"
@@ -23,7 +23,7 @@ capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
-horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+horizon = "a397caeaceaf33013856fcc42e439022effa5edb"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
