@@ -6,7 +6,7 @@
 # lumber axe does) and listens to player_tick_post for the Abacus HUD.
 id = "tokimistoolshed"
 name = "Tokimi's Toolshed"
-version = "0.5.1"
+version = "0.5.2"
 description = "Hammers, excavators, scythes, clippers, lumber axes, copper buckets, trowel, chisels, abacus (Tokimi's Toolshed 1.8 by Cozy Studios)"
 authors = []
 api = "0.2"
@@ -15,7 +15,7 @@ capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
-horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+horizon = "a397caeaceaf33013856fcc42e439022effa5edb"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
