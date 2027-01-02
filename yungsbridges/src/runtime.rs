@@ -327,7 +327,7 @@ fn entry(index: usize, template: &Template) -> Option<TemplateEntry> {
                 let raw = horizon_world::compression::Compression::Gzip.decode(template.nbt, 1 << 28).ok()?;
                 let (named, _) =
                     horizon_core::nbt::read_named(&raw, horizon_core::nbt::Limits::templates()).ok()?;
-                Some(TemplateEntry { tag: named.tag, author: "?".to_owned() })
+                Some(TemplateEntry { tag: named.tag, author: "?".to_owned(), order: Default::default() })
             })
             .clone()
     })
@@ -363,7 +363,7 @@ fn place(game: &mut Game<'_>, b: &Bridge, at: [i32; 3]) -> bool {
         return false;
     }
     // The markers as placed (rotated), before any processor changes them: StructureBlockInfo.
-    let reg = game.pack.assets.registry;
+    let reg = &game.pack.assets.registry.clone();
     let infos: Vec<([i32; 3], &str, Option<horizon_world::chunk::BlockState>)> = template
         .markers
         .iter()
@@ -395,7 +395,7 @@ fn preflight(
 ) -> Option<HashSet<[i32; 3]>> {
     use horizon_world::worldgen::structure::{Mirror, StructureTemplate};
     let transforms = game.state_transforms()?;
-    let parsed = StructureTemplate::from_nbt(&entry.tag, game.pack.assets.registry, transforms);
+    let parsed = StructureTemplate::from_nbt(&entry.tag, &game.pack.assets.registry, transforms);
     let written: HashSet<[i32; 3]> = parsed
         .palettes()
         .iter()
@@ -492,7 +492,7 @@ impl Processors<'_, '_> {
     /// get<Kind>BlockWithState: the template's value, else its default), when the block has them.
     fn state(&self, name: &str, source: Option<&horizon_world::chunk::BlockState>, keys: &[(&str, &str)]) -> Option<BlockStateId> {
         let name = if name.contains(':') { name.to_owned() } else { format!("minecraft:{name}") };
-        let reg = self.game.pack.assets.registry;
+        let reg = &self.game.pack.assets.registry.clone();
         let mut state = reg.state(reg.default_state(&name)?)?.clone();
         for (key, default) in keys {
             if state.properties.contains_key(*key) {
@@ -628,7 +628,7 @@ impl Processors<'_, '_> {
             } else {
                 let north_open = !opaque(self.game, north);
                 let west_open = !opaque(self.game, west);
-                let reg = self.game.pack.assets.registry;
+                let reg = &self.game.pack.assets.registry.clone();
                 let Some(mut state) = self.state(&fence, s.as_ref(), FENCE).and_then(|id| reg.state(id).cloned()) else { continue };
                 if north_open { state.properties.insert("north".into(), "false".into()); }
                 if west_open { state.properties.insert("west".into(), "false".into()); }
@@ -644,7 +644,7 @@ impl Processors<'_, '_> {
         if !self.written.contains(&p) {
             return;
         }
-        let reg = self.game.pack.assets.registry;
+        let reg = &self.game.pack.assets.registry.clone();
         let Some(mut state) = reg.state(self.game.world.block(p[0], p[1], p[2])).cloned() else { return };
         if state.properties.get(side).is_some_and(|v| v == "true") {
             state.properties.insert(side.into(), "false".into());
