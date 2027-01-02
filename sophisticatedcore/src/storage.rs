@@ -324,7 +324,7 @@ pub fn placed(host: &mut dyn ServerHost, player: Option<PlayerRef>, pos: [i32; 3
     let had_contents = d.has(contents::INVENTORY) || d.has(contents::UPGRADES);
     d.del(PACKED);
     if places::creative(&*host, player.uuid()) && d.has("contentsUuid") {
-        put(&mut d, "contentsUuid", Tag::IntArray(contents::new_uuid().to_vec()));
+        put(&mut d, "contentsUuid", Tag::IntArray(contents::new_uuid(&*host).to_vec()));
     }
     set_custom_data(&mut st, d);
     if !write_be(host, level, pos, Some(st.clone())) {

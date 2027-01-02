@@ -588,7 +588,7 @@ fn click_crafting(
 pub fn open(host: &mut dyn ServerHost, uuid: u128, loc: Loc, replace: MenuReplace) -> Option<Session> {
     let (mut st, kind) = places::storage_at(host, uuid, &loc)?;
     let had = contents::uuid(&st);
-    let id = contents::ensure_uuid(&mut st);
+    let id = contents::ensure_uuid(&*host, &mut st);
     if had.is_none() && !places::write(host, uuid, &loc, Some(st.clone())) {
         return None;
     }

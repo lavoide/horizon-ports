@@ -326,10 +326,10 @@ fn place(host: &mut dyn ServerHost, uuid: u128, hand: Hand, pos: [i32; 3], face:
     let creative = places::creative(&*host, uuid);
     if creative {
         let mut d = contents::custom_data(&placed);
-        contents::put(&mut d, "contentsUuid", mod_api::Tag::IntArray(contents::new_uuid().to_vec()));
+        contents::put(&mut d, "contentsUuid", mod_api::Tag::IntArray(contents::new_uuid(&*host).to_vec()));
         contents::set_custom_data(&mut placed, d);
     } else {
-        contents::ensure_uuid(&mut placed);
+        contents::ensure_uuid(&*host, &mut placed);
     }
     if !places::write(host, uuid, &Loc::Placed { dim: dim.clone(), pos: target }, Some(placed)) {
         eprintln!("[sophisticatedcore] the placed backpack's block entity took nothing at {target:?}");

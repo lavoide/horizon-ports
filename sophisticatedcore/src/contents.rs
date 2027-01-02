@@ -7,7 +7,7 @@
 //!   upgrades). An entry in the 1.20 form (`Count`/`realCount`, `tag`) is read too, so the jar's own contents can be
 //!   copied in as they are (notes/ports/sophisticatedbackpacks.md, the live world).
 use mod_api::serde_json::Value;
-use mod_api::{Compound, Host, ItemStack, Tag};
+use mod_api::{Compound, Host, ItemStack, RandomSource, Tag};
 
 use crate::storage_items::{Family, StorageItem};
 
@@ -84,12 +84,20 @@ pub fn uuid(stack: &ItemStack) -> Option<[i32; 4]> {
     }
 }
 
-/// A new `contentsUuid` (version-4 shaped, from the clock and a counter: no random source here).
-pub fn new_uuid() -> [i32; 4] {
+/// A new `contentsUuid` (version-4 shaped), from the overworld's random as it stands and a counter. Not from the
+/// system clock: a WebAssembly build has none, and reading it stops the mod.
+pub fn new_uuid(host: &dyn Host) -> [i32; 4] {
+    let level = host.level("minecraft:overworld");
+    let random = level.and_then(|l| l.random(host)).map_or(0, |mut r| r.next_long() as u64);
+    let age = level.and_then(|l| l.game_time(host)).unwrap_or(0) as u64;
+    uuid_from(random ^ age.rotate_left(32))
+}
+
+/// A version-4 shaped uuid from `seed` and a counter, so that two from one seed differ.
+fn uuid_from(seed: u64) -> [i32; 4] {
     use std::sync::atomic::{AtomicU64, Ordering};
     static N: AtomicU64 = AtomicU64::new(0x9E37_79B9_7F4A_7C15);
-    let t = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_nanos() as u64).unwrap_or(0);
-    let mut x = t ^ N.fetch_add(0x9E37_79B9_7F4A_7C15, Ordering::Relaxed);
+    let mut x = seed ^ N.fetch_add(0x9E37_79B9_7F4A_7C15, Ordering::Relaxed);
     let mut next = || {
         // splitmix64
         x = x.wrapping_add(0x9E37_79B9_7F4A_7C15);
@@ -105,11 +113,11 @@ pub fn new_uuid() -> [i32; 4] {
 }
 
 /// Gives the stack a `contentsUuid` if it has none; its uuid.
-pub fn ensure_uuid(stack: &mut ItemStack) -> [i32; 4] {
+pub fn ensure_uuid(host: &dyn Host, stack: &mut ItemStack) -> [i32; 4] {
     if let Some(u) = uuid(stack) {
         return u;
     }
-    let u = new_uuid();
+    let u = new_uuid(host);
     let mut data = custom_data(stack);
     put(&mut data, "contentsUuid", Tag::IntArray(u.to_vec()));
     set_custom_data(stack, data);
@@ -344,7 +352,7 @@ impl Contents {
         put(&mut data, "inventorySlots", Tag::Int(self.slots.len() as i32));
         put(&mut data, "upgradeSlots", Tag::Int(kind.upgrades as i32));
         if !data.has("contentsUuid") {
-            put(&mut data, "contentsUuid", Tag::IntArray(new_uuid().to_vec()));
+            put(&mut data, "contentsUuid", Tag::IntArray(new_uuid(host).to_vec()));
         }
         set_custom_data(stack, data);
         if stack.components().is_some_and(|c| c.as_nbt().has("minecraft:container")) {
@@ -457,8 +465,8 @@ mod tests {
 
     #[test]
     fn uuids_differ() {
-        let a = new_uuid();
-        let b = new_uuid();
+        let a = uuid_from(7);
+        let b = uuid_from(7);
         assert_ne!(a, b);
         assert_eq!((a[1] >> 12) & 0xF, 4);
     }
