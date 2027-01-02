@@ -261,7 +261,7 @@ fn find_spot(game: &Game<'_>, feet: [i32; 3], taken: &[[i32; 3]]) -> Option<[i32
     best.map(|(_, p)| p)
 }
 fn skull_state(game: &Game<'_>, yaw: f32) -> Option<BlockStateId> {
-    let reg = game.pack.assets.registry;
+    let reg = &game.pack.assets.registry.clone();
     let mut st = reg.state(reg.default_state(GRAVE_BLOCK)?)?.clone();
     // RotationSegment.convertToSegment(yRot + 180), as a placed skull faces.
     let r = (((yaw + 180.0) / 22.5).round() as i32).rem_euclid(16);
