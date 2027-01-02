@@ -6,7 +6,7 @@
 # lumber axe does) and listens to player_tick_post for the Abacus HUD.
 id = "tokimistoolshed"
 name = "Tokimi's Toolshed"
-version = "0.5.2"
+version = "0.5.3"
 description = "Hammers, excavators, scythes, clippers, lumber axes, copper buckets, trowel, chisels, abacus (Tokimi's Toolshed 1.8 by Cozy Studios)"
 authors = []
 api = "0.2"
@@ -15,7 +15,7 @@ capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
-horizon = "a397caeaceaf33013856fcc42e439022effa5edb"
+horizon = "0632bb989214233e82dcd837950a521c15d97d02"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
@@ -53,7 +53,7 @@ bindings = [
 id = "till"
 kind = "HEAD"
 cancellable = true
-target = "horizon_client::game::Game<'_>::use_block_transformer"
+target = "horizon_client::game::game_block_tools::Game<'_>::use_block_transformer"
 helper = "src/mixins/till.rs"
 bindings = [
   { name = "game", ty = "&mut Game<'_>", value = "&mut *self" },
@@ -66,7 +66,7 @@ bindings = [
 id = "bucket"
 kind = "HEAD"
 cancellable = true
-target = "horizon_client::game::Game<'_>::use_tool"
+target = "horizon_client::game::game_block_tools::Game<'_>::use_tool"
 helper = "src/mixins/bucket.rs"
 bindings = [
   { name = "game", ty = "&mut Game<'_>", value = "&mut *self" },
@@ -106,7 +106,7 @@ bindings = [
 id = "loot"
 kind = "HEAD"
 cancellable = true
-target = "horizon_client::game::Game<'_>::block_loot_at"
+target = "horizon_client::game::game_level_bridge::Game<'_>::block_loot_at"
 helper = "src/mixins/loot.rs"
 bindings = [
   { name = "game", ty = "&mut Game<'_>", value = "&mut *self" },

@@ -283,7 +283,7 @@ fn detect(game: &Game<'_>, start: [i32; 3], log: &str) -> Vec<[i32; 3]> {
     let Some(top) = logs.iter().map(|p| p[1]).max() else {
         return Vec::new();
     };
-    let reg = game.pack.assets.registry;
+    let reg = &game.pack.assets.registry.clone();
     let mut leaves = 0;
     for p in logs.iter().filter(|p| p[1] >= top - 1) {
         for d in SIDES {
