@@ -36,7 +36,7 @@ fn facing(game: &Game<'_>, side: [i32; 3]) -> &'static str {
 }
 
 fn state_of(game: &Game<'_>, name: &str, facing: &str) -> Option<horizon_world::registry::BlockStateId> {
-    let reg = game.pack.assets.registry;
+    let reg = &game.pack.assets.registry.clone();
     let d = reg.default_state(name)?;
     let mut st = reg.state(d)?.clone();
     st.properties.insert("facing".into(), facing.into());
@@ -103,7 +103,7 @@ pub(crate) fn left_click(game: &mut Game<'_>, at: [i32; 3], side: [i32; 3]) -> h
         (-1, 0) => "west".to_owned(),
         (1, 0) => "east".to_owned(),
         _ => {
-            let reg = game.pack.assets.registry;
+            let reg = &game.pack.assets.registry.clone();
             reg.state(game.world.block(at[0], at[1], at[2]))
                 .and_then(|st| st.properties.get("facing").map(|f| f.to_string()))
                 .unwrap_or_else(|| "north".to_owned())
