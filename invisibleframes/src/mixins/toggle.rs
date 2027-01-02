@@ -20,9 +20,13 @@ fn toggle(game: &mut Game<'_>, target: Option<InteractTarget>) -> core::ops::Con
     if !game.may_interact_at(BlockPos::new(p[0], p[1], p[2])) {
         return core::ops::ControlFlow::Continue(());
     }
+    let used = game.held().cloned();
     let f = &mut game.item_frames[i];
     f.invisible = !f.invisible;
+    let id = f.id;
     game.world.modified.insert((p[0] >> 4, p[2] >> 4));
+    // The click counts for advancements, as vanilla counts one the frame takes itself.
+    game.entity_took_click(super::commands::Target::Frame(id), used.as_ref());
     game.swing_arm();
     core::ops::ControlFlow::Break(true)
 }
