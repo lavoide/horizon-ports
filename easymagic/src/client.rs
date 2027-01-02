@@ -213,7 +213,7 @@ pub(crate) fn power(game: &Game<'_>, pos: [i32; 3]) -> i32 {
 /// block half way.
 pub(crate) fn chiseled_power(game: &Game<'_>, pos: [i32; 3]) -> i32 {
     let facts = game.res.facts();
-    let reg = game.pack.assets.registry;
+    let reg = &game.pack.assets.registry.clone();
     let mut books = 0;
     for o in horizon_client::stations::bookshelf_offsets() {
         let p = [pos[0] + o[0], pos[1] + o[1], pos[2] + o[2]];

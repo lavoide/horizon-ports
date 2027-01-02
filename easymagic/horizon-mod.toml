@@ -12,7 +12,7 @@
 # on the table, hoppers and comparators, the hint list option.
 id = "easymagic"
 name = "easymagic"
-version = "0.4.4"
+version = "0.4.5"
 description = ""
 authors = []
 # A native mod: Rust in src/, compiled by the launcher against the game build [native] pins, beside data/ and assets/.
@@ -23,7 +23,7 @@ capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
-horizon = "a397caeaceaf33013856fcc42e439022effa5edb"
+horizon = "0632bb989214233e82dcd837950a521c15d97d02"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.module]]
